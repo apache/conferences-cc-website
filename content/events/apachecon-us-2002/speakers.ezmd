@@ -70,7 +70,7 @@ The Apache XML Project was Andy's first introduction to Open Source development 
 
 Sessions: Closing/Wrapup Session (PL02), Getting Set Up with Apache (T02), Opening plenary (PL01)
 
-Ken Coar is a director and vice president of the Apache Software Foundation, a director and vice president of the Open Software Initiative, and a Senior Software Engineer with IBM. He has over two decades of experience with software engineering and system administration. Ken has worked with the Web since 1992, and in addition to working on Apache and PHP he was one of the authors of RFC 3874 (the CGI specification). He is the author of 'Apache Server for Dummies', a lead author of '[[]Apache Server Unleashed](http://apacheunleashed.com/)', and a co-author of '[[]Apache Cookbook](http://web.archive.org/web/20011022003229/http://apache-cookbook.com:80/)'.
+Ken Coar is a director and vice president of the Apache Software Foundation, a director and vice president of the Open Software Initiative, and a Senior Software Engineer with IBM. He has over two decades of experience with software engineering and system administration. Ken has worked with the Web since 1992, and in addition to working on Apache and PHP he was one of the authors of RFC 3874 (the CGI specification). He is the author of 'Apache Server for Dummies', a lead author of '[[]Apache Server Unleashed](http://apacheunleashed.com/)', and a co-author of '[[]Apache Cookbook](http://web.archive.org/web/20021126172855/http://apache-cookbook.com:80/)'.
 
 <a id="u3047"></a>
 
@@ -84,7 +84,7 @@ Roger has been developing software professionally for 15 years and recently taug
 
 ### Ben Collins-Sussman
 
-Ben is an employee of Collabnet, and is one of the principal designers and authors of [[]Subversion](http://web.archive.org/web/20020121132650/http://subversion.tigris.org:80/), an open-source version control system built on apache/mod_dav. He is also one of the authors of an upcoming O'Reilly book about Subversion. Personal information can be found [[]here.](http://www.red-bean.com/sussman/)
+Ben is an employee of Collabnet, and is one of the principal designers and authors of [[]Subversion](http://web.archive.org/web/20021126000034/http://subversion.tigris.org:80/), an open-source version control system built on apache/mod_dav. He is also one of the authors of an upcoming O'Reilly book about Subversion. Personal information can be found [[]here.](http://www.red-bean.com/sussman/)
 
 <a id="u16"></a>
 
@@ -92,7 +92,7 @@ Ben is an employee of Collabnet, and is one of the principal designers and autho
 
 Sessions: Apache Security Secrets Revealed (TU04)
 
-[[]Mark Cox](http://web.archive.org/web/20020210141821/http://www.awe.com:80/mark/) is the lead for the Security Response Team at [[]Red Hat](http://www.redhat.com/). He has developed a number of free and open-source software products for more than 9 years; being a founding member of both the [[]OpenSSL group](http://www.openssl.org/) and the Mozilla Crypto Group, a core Apache developer since 1995, and the editor of [[]Apache Week](http://www.apacheweek.com/). He currently is a member of the Apache Software Foundation board of directors.
+[[]Mark Cox](http://web.archive.org/web/20021204212539/http://www.awe.com:80/mark/) is the lead for the Security Response Team at [[]Red Hat](http://www.redhat.com/). He has developed a number of free and open-source software products for more than 9 years; being a founding member of both the [[]OpenSSL group](http://www.openssl.org/) and the Mozilla Crypto Group, a core Apache developer since 1995, and the editor of [[]Apache Week](http://www.apacheweek.com/). He currently is a member of the Apache Software Foundation board of directors.
 
 <a id="u3623"></a>
 
@@ -202,7 +202,7 @@ Jim's been active on the 'Net since the early 80's, starting as editor of the A/
 
 ### Ben Laurie
 
-Ben has been programming free software since 1992. He is on the board of directors of the Apache Software Foundation, and is a member of the Apache core team and the [[]OpenSSL](http://www.openssl.org/) core team. As such, he contributes to a wide variety of free software projects and is the author of [[]Apache-SSL](http://web.archive.org/web/20020124215628/http://www.apache-ssl.org:80/). Together with his father Peter, he is also the author of [[]Apache: The Definitive Guide](http://www.ora.com/catalog/apache2/). Ben is a director of [[]A.L. Digital](http://web.archive.org/web/20010923220829/http://www.aldigital.co.uk:80/), a company specialising in web and security solutions and the owners of [[]The Bunker](http://www.thebunker.net/), an ex-RAF nuclear bunker now fully redeployed as the ultimate in secure hosting.
+Ben has been programming free software since 1992. He is on the board of directors of the Apache Software Foundation, and is a member of the Apache core team and the [[]OpenSSL](http://www.openssl.org/) core team. As such, he contributes to a wide variety of free software projects and is the author of [[]Apache-SSL](http://web.archive.org/web/20021120163323/http://www.apache-ssl.org:80/). Together with his father Peter, he is also the author of [[]Apache: The Definitive Guide](http://www.ora.com/catalog/apache2/). Ben is a director of [[]A.L. Digital](http://web.archive.org/web/20021122225450/http://www.aldigital.co.uk:80/), a company specialising in web and security solutions and the owners of [[]The Bunker](http://www.thebunker.net/), an ex-RAF nuclear bunker now fully redeployed as the ultimate in secure hosting.
 
 <a id="u3129"></a>
 
@@ -226,7 +226,7 @@ Rasmus Lerdorf is known for having gotten the PHP project off the ground in 1995
 
 Sessions: Everything you always wanted to know about XML parsing (WE12)
 
-Ted Leung is an engineering manager at the [[]Open Source Applications Foundation](http://www.osafoundation.org/), where he is working on the [[]Chandler Project](http://chandlerproject.org/). He is the author of [[]"Professional XML Development with Apache Tools"](http://www.amazon.com/exec/obidos/ASIN/0764543555). Ted was the technical lead for the IBM XML4J parser which served as the initial code base for the Java version of xml.apache.org's Xerces parser. He is a member of the Apache Software Foundation, co-maintainer of the [[]PlanetApache](http://web.archive.org/web/20040126010659/http://www.planetapache.org:80/) group blog, and a [[]pyblosxom](http://web.archive.org/web/20021014021331/http://roughingit.subtlehints.net:80/pyblosxom/) developer. During his career, Ted has also worked on handheld computing, compound document architectures, and object-oriented databases. You can read his [[]weblog](http://www.sauria.com/blog) to keep up with his latest adventures
+Ted Leung is an engineering manager at the [[]Open Source Applications Foundation](http://www.osafoundation.org/), where he is working on the [[]Chandler Project](http://chandlerproject.org/). He is the author of [[]"Professional XML Development with Apache Tools"](http://www.amazon.com/exec/obidos/ASIN/0764543555). Ted was the technical lead for the IBM XML4J parser which served as the initial code base for the Java version of xml.apache.org's Xerces parser. He is a member of the Apache Software Foundation, co-maintainer of the [[]PlanetApache](http://web.archive.org/web/20040126010659/http://www.planetapache.org:80/) group blog, and a [[]pyblosxom](http://web.archive.org/web/20021204204907/http://roughingit.subtlehints.net:80/pyblosxom) developer. During his career, Ted has also worked on handheld computing, compound document architectures, and object-oriented databases. You can read his [[]weblog](http://www.sauria.com/blog) to keep up with his latest adventures
 
 <a id="u3312"></a>
 
@@ -324,7 +324,7 @@ William's contributions to Apache include numerous enhancements to the Win32 por
 
 Sessions: High Performance PHP (WE09), Scalable Internet Architectures (TU13)
 
-George Schlossnagle is the author of [[]mod_log_spread](http://www.backhand.org/mod_log_spead/) - a distributed logging module for Apache, [[]APC](http://web.archive.org/web/20011126204409/http://apc.communityconnect.com:80/) - a compiler cache for PHP, and [[]APD](http://web.archive.org/web/20020121095333/http://apd.communityconnect.com:80/) - a profiler/debugger for PHP. When not working on open-source projects, George is a Principal and co-owner of [[]Omn TI](http://www.omniti.com/), Inc where he designs and maintains systems and database architectures for some of the web's largest sites.
+George Schlossnagle is the author of [[]mod_log_spread](http://www.backhand.org/mod_log_spead/) - a distributed logging module for Apache, [[]APC](http://web.archive.org/web/20021121180559/http://apc.communityconnect.com:80/) - a compiler cache for PHP, and [[]APD](http://web.archive.org/web/20021124202759/http://apd.communityconnect.com:80/) - a profiler/debugger for PHP. When not working on open-source projects, George is a Principal and co-owner of [[]Omn TI](http://www.omniti.com/), Inc where he designs and maintains systems and database architectures for some of the web's largest sites.
 
 <a id="u51"></a>
 
@@ -332,7 +332,7 @@ George Schlossnagle is the author of [[]mod_log_spread](http://www.backhand.org/
 
 Sessions: Backhand: understanding and building HA/LB clusters (T04), Scalable Internet Architectures (TU13)
 
-[[]Theo Schlossnagle](http://web.archive.org/web/20020125124908/http://www.omniti.com:80/~jesus/) is a Principal Consultant at [[]OmniTI Computer Consulting](http://www.omniti.com/) where he designs and implements scalable solutions for highly trafficked sites and other clients in need of sound, scalable architectural engineering. He is author of Scalable Internet Architecture published by Sams. Theo is the author and maintainer of the [[]mod_backhand](http://www.backhand.org/mod_backhand/) load-balancing module for Apache, an author and maintainer of the [[]Wackamole](http://www.backhand.org/wackamole/) IP failover tool, and the initiator of the [[]Backhand Project](http://www.backhand.org/) and an active participant in a plethora of open source projects.
+[[]Theo Schlossnagle](http://web.archive.org/web/20020930194122/http://www.omniti.com:80/~jesus/) is a Principal Consultant at [[]OmniTI Computer Consulting](http://www.omniti.com/) where he designs and implements scalable solutions for highly trafficked sites and other clients in need of sound, scalable architectural engineering. He is author of Scalable Internet Architecture published by Sams. Theo is the author and maintainer of the [[]mod_backhand](http://www.backhand.org/mod_backhand/) load-balancing module for Apache, an author and maintainer of the [[]Wackamole](http://www.backhand.org/wackamole/) IP failover tool, and the initiator of the [[]Backhand Project](http://www.backhand.org/) and an active participant in a plethora of open source projects.
 
 <a id="u3074"></a>
 
@@ -364,7 +364,7 @@ Peter Simons discovered the Internet in 1992 and was fascinated by it immediatel
 
 Sessions: Using WebDAV with Apache (T06), WebDAV and Apache (TH01)
 
-[[]Greg Stein](http://web.archive.org/web/20011201033201/http://www.lyra.org:80/greg/) is an engineering manager at [[]Google](http://www.google.com/), where he manages the [[]Blogger](http://www.blogger.com/) development team. Outside of work, he is the current Chairman of the [[]Apache Software Foundation](http://www.apache.org/), and spends a lot of time with [[]Subversion](http://web.archive.org/web/20020121132650/http://subversion.tigris.org:80/), [[]WebDAV](http://www.webdav.org/), and [[]Python](http://www.python.org/) projects. Previously, Greg worked as a director of engineering at [[]CollabNet](http://web.archive.org/web/20011217200158/http://www.collab.net:80/) where he managed the Subversion project and releases of CollabNet's SourceCast product. Prior to that, Greg worked at Microsoft on the commerce server and site server products.
+[[]Greg Stein](http://web.archive.org/web/20021201170753/http://www.lyra.org:80/greg/) is an engineering manager at [[]Google](http://www.google.com/), where he manages the [[]Blogger](http://www.blogger.com/) development team. Outside of work, he is the current Chairman of the [[]Apache Software Foundation](http://www.apache.org/), and spends a lot of time with [[]Subversion](http://web.archive.org/web/20021126000034/http://subversion.tigris.org:80/), [[]WebDAV](http://www.webdav.org/), and [[]Python](http://www.python.org/) projects. Previously, Greg worked as a director of engineering at [[]CollabNet](http://web.archive.org/web/20021124004829/http://www.collab.net:80/) where he managed the Subversion project and releases of CollabNet's SourceCast product. Prior to that, Greg worked at Microsoft on the commerce server and site server products.
 
 <a id="u2293"></a>
 
