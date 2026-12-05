@@ -56,7 +56,7 @@ Stig Bakken works for Fast Search & Transfer in Trondheim, Norway, is married an
 
 Sessions: Apache and Frontpage extensions (TH01)
 
-Suso Banderas has been working at [[]Kiva Networking](http://web.archive.org/web/20011218074822/http://www.kiva.net:80/) in Bloomington, Indiana for the past four years. Over the past two years he has worked on several webserver related projects including defining a new method to setup Frontpage extensions on shared customer servers. He also runs a non-profit web hosting network, [[]suso.org](http://web.archive.org/web/20020121212140/http://suso.org:80/). For further information, check out [[]http://suso.suso.org/](http://web.archive.org/web/20011127184054/http://suso.suso.org:80/).
+Suso Banderas has been working at [[]Kiva Networking](http://web.archive.org/web/20010404234935/http://www.kiva.net:80/) in Bloomington, Indiana for the past four years. Over the past two years he has worked on several webserver related projects including defining a new method to setup Frontpage extensions on shared customer servers. He also runs a non-profit web hosting network, [[]suso.org](http://web.archive.org/web/20010401162635/http://www.suso.org:80/). For further information, check out [[]http://suso.suso.org/](http://web.archive.org/web/20010414030919/http://suso.suso.org:80/).
 
 <a id="u2146"></a>
 
@@ -102,7 +102,7 @@ Rich Bowen is the Web Database Programmer for Asbury College in Wilmore, Kentuck
 
 Sessions: Probing For Quicksand: How We Peer a Bit Ahead, Into Tomorrow's World. (KN05)
 
-David Brin is known as a "futurist" noted for speculating plausibly and entertainingly about trends in science and technology... including a wide range of daunting challenges that may confront our rambunctious civilization across the decades and years ahead. His novels have won Hugo Awards and his nonfiction book -- The Transparent Society: Will Technology Force Us to Choose Between Freedom and Privacy? -- won the 1999 Obeler Freedom of Speech Award. More information about hi can be found at [[]http://www.kithrup.com/brin/](http://web.archive.org/web/20020124101752/http://www.kithrup.com:80/brin/).
+David Brin is known as a "futurist" noted for speculating plausibly and entertainingly about trends in science and technology... including a wide range of daunting challenges that may confront our rambunctious civilization across the decades and years ahead. His novels have won Hugo Awards and his nonfiction book -- The Transparent Society: Will Technology Force Us to Choose Between Freedom and Privacy? -- won the 1999 Obeler Freedom of Speech Award. More information about hi can be found at [[]http://www.kithrup.com/brin/](http://web.archive.org/web/20010424110326/http://www.kithrup.com:80/brin/).
 
 <a id="u2126"></a>
 
@@ -444,7 +444,7 @@ William's contributions to Apache include numerous enhancements to the Win32 por
 
 Sessions: Scalable Internet Architectures (F21)
 
-George Schlossnagle is the author of [[]mod_log_spread](http://www.backhand.org/mod_log_spead/) - a distributed logging module for Apache, [[]APC](http://web.archive.org/web/20011126204409/http://apc.communityconnect.com:80/) - a compiler cache for PHP, and [[]APD](http://web.archive.org/web/20020121095333/http://apd.communityconnect.com:80/) - a profiler/debugger for PHP. When not working on open-source projects, George is a Principal and co-owner of [[]Omn TI](http://www.omniti.com/), Inc where he designs and maintains systems and database architectures for some of the web's largest sites.
+George Schlossnagle is the author of [[]mod_log_spread](http://www.backhand.org/mod_log_spead/) - a distributed logging module for Apache, [[]APC](http://web.archive.org/web/20010402004422/http://apc.communityconnect.com:80/) - a compiler cache for PHP, and [[]APD](http://web.archive.org/web/20020121095333/http://apd.communityconnect.com:80/) - a profiler/debugger for PHP. When not working on open-source projects, George is a Principal and co-owner of [[]Omn TI](http://www.omniti.com/), Inc where he designs and maintains systems and database architectures for some of the web's largest sites.
 
 <a id="u51"></a>
 
@@ -452,7 +452,7 @@ George Schlossnagle is the author of [[]mod_log_spread](http://www.backhand.org/
 
 Sessions: mod_backhand: internals explained (TH06), Scalable Internet Architectures (F21)
 
-[[]Theo Schlossnagle](http://web.archive.org/web/20020125124908/http://www.omniti.com:80/~jesus/) is a Principal Consultant at [[]OmniTI Computer Consulting](http://www.omniti.com/) where he designs and implements scalable solutions for highly trafficked sites and other clients in need of sound, scalable architectural engineering. He is author of Scalable Internet Architecture published by Sams. Theo is the author and maintainer of the [[]mod_backhand](http://www.backhand.org/mod_backhand/) load-balancing module for Apache, an author and maintainer of the [[]Wackamole](http://www.backhand.org/wackamole/) IP failover tool, and the initiator of the [[]Backhand Project](http://www.backhand.org/) and an active participant in a plethora of open source projects.
+[[]Theo Schlossnagle](http://web.archive.org/web/20010404053319/http://www.omniti.com:80/~jesus/) is a Principal Consultant at [[]OmniTI Computer Consulting](http://www.omniti.com/) where he designs and implements scalable solutions for highly trafficked sites and other clients in need of sound, scalable architectural engineering. He is author of Scalable Internet Architecture published by Sams. Theo is the author and maintainer of the [[]mod_backhand](http://www.backhand.org/mod_backhand/) load-balancing module for Apache, an author and maintainer of the [[]Wackamole](http://www.backhand.org/wackamole/) IP failover tool, and the initiator of the [[]Backhand Project](http://www.backhand.org/) and an active participant in a plethora of open source projects.
 
 <a id="u812"></a>
 
@@ -476,7 +476,7 @@ Peter Simons discovered the Internet in 1992 and was fascinated by it immediatel
 
 Sessions: WebDAV and Apache (W10)
 
-[[]Greg Stein](http://web.archive.org/web/20011201033201/http://www.lyra.org:80/greg/) is an engineering manager at [[]Google](http://www.google.com/), where he manages the [[]Blogger](http://www.blogger.com/) development team. Outside of work, he is the current Chairman of the [[]Apache Software Foundation](http://www.apache.org/), and spends a lot of time with [[]Subversion](http://web.archive.org/web/20020121132650/http://subversion.tigris.org:80/), [[]WebDAV](http://www.webdav.org/), and [[]Python](http://www.python.org/) projects. Previously, Greg worked as a director of engineering at [[]CollabNet](http://web.archive.org/web/20011217200158/http://www.collab.net:80/) where he managed the Subversion project and releases of CollabNet's SourceCast product. Prior to that, Greg worked at Microsoft on the commerce server and site server products.
+[[]Greg Stein](http://web.archive.org/web/20010416232903/http://www.lyra.org:80/greg/) is an engineering manager at [[]Google](http://www.google.com/), where he manages the [[]Blogger](http://www.blogger.com/) development team. Outside of work, he is the current Chairman of the [[]Apache Software Foundation](http://www.apache.org/), and spends a lot of time with [[]Subversion](http://web.archive.org/web/20010405033709/http://subversion.tigris.org:80/), [[]WebDAV](http://www.webdav.org/), and [[]Python](http://www.python.org/) projects. Previously, Greg worked as a director of engineering at [[]CollabNet](http://web.archive.org/web/20010405025924/http://www.collab.net:80/) where he managed the Subversion project and releases of CollabNet's SourceCast product. Prior to that, Greg worked at Microsoft on the commerce server and site server products.
 
 <a id="u2293"></a>
 
