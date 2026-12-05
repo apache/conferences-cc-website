@@ -1,0 +1,71 @@
+title: ApacheCon US 2003 Agenda
+template: page-event-default
+ref: apachecon-us-2003
+
+This is the agenda for ApacheCon 2003. Session codes (T = tutorial, MO = Monday, TU = Tuesday, WE = Wednesday, KN = keynote, PL = plenary, BOF = birds of a feather) match the codes on the [[]speakers](speakers) page. Abstracts are on the [[]session details](session-details) page.
+
+### Sunday, 16 November 2003 - Tutorials
+
+| Time | Sessions |
+|---|---|
+| 09:00 - 12:00 | **T01** Generating beautiful PDF files with FOP<br>**T02** PHP inside-out<br>**T03** Apache 2 mod_ssl tutorial<br>**T04** Introduction to the Apache Web Server<br>**T05** Apache 2.0 modules: development and debugging<br>T06 TBD |
+| 12:00 - 13:00 | Lunch Break |
+| 13:00 - 16:00 | **T07** Mangling data with XSLT<br>**T08** mod_perl 2.0 By Example<br>T09 TBD<br>**T10** Scalable Internet Architectures<br>**T11** Writing a web application with Jakarta Turbine 2.3<br>T06 TBD |
+| Lunch is only included for those who are attending both morning **and** afternoon tutorial sessions. |  |
+
+### Monday, 17 November 2003
+
+| Time | Sessions |
+|---|---|
+| 07:30 | Expo open |
+| 08:30 - 09:00 | **PL01** Opening plenary |
+| 09:00 - 10:00 | **PL02** How the Apache Software Foundation works |
+| 10:00 - 11:00 | **KN01** Looking Ahead: Challenges for Open Software |
+| 11:00 - 12:00 | **MO01** XML at the ASF: The XML, WS, and Cocoon projects (Parthenon 4)<br>**MO02** Tomcat Performance Tuning and Troubleshooting (Parthenon 3)<br>**MO03** XML in PHP 5 (Apollo 1)<br>**MO04** Beginning Tapestry: Java Web Components (Apollo 3) |
+| 12:00 - 13:30 | Lunch Break |
+| 13:30 - 14:30 | **MO05** Everything you always wanted to know about XML parsing (Parthenon 4)<br>**MO06** JavaServer Pages 2.0 Technology: The Community Delivers! (Parthenon 3)<br>**MO07** The State of Apache Geronimo (Apollo 1)<br>**MO08** Java Applications with Apache Batik (Apollo 3) |
+| 14:30 - 15:30 | **MO09** Inside Apache XMLBeans (Parthenon 4)<br>**MO10** Jasper, the JSP compiler in Tomcat 5 (Parthenon 3)<br>**MO11** Virtual Community Dynamics (Apollo 1)<br>**MO12** Shoehorning Apache Onto Your Box: System Sizing Tips (Apollo 3) |
+| 15:30 - 16:00 | Coffee Break |
+| 16:00 - 17:00 | **MO13** Introducing Apache Cocoon (Parthenon 4)<br>**MO14** Tomcat 5 new features. (Parthenon 3)<br>**MO15** Torque and OJB - the Apache persistence frameworks (Apollo 1)<br>**MO16** The Atom API (Apollo 3) |
+| 17:00 - 18:00 | **MO17** Past, present and future of the Apache Cocoon project (Parthenon 4)<br>**MO18** Using Tomcat to build Desktop Applications (Parthenon 3)<br>**MO19** Apache XML Parser: Xerces2 and Xerces C++ (Apollo 1)<br>**MO20** Extending HTTP Authentication (Apollo 3) |
+| 18:00 - 20:00 | Welcoming Reception |
+| 20:00 - 21:00 | BOF TBD<br>BOF TBD<br>BOF TBD<br>BOF TBD |
+| 21:00 - 22:00 | BOF TBD<br>BOF TBD<br>BOF TBD<br>BOF TBD |
+| Lunch is **not** included in conference registration. |  |
+
+### Tuesday, 18 November 2003
+
+| Time | Sessions |
+|---|---|
+| 07:30 | Expo open |
+| 08:30 - 09:30 | **TU01** Apache authentication (Parthenon 4)<br>**TU02** Advanced Topics in Module Design: Threadsafety and Portability (Parthenon 3)<br>**TU03** What's new in the Jakarta Turbine 2.3 Web application Framework (Apollo 1)<br>**TU04** Jakarta POI or "Maybe we shouldn't ingore the 10,000 lb Gorilla" (Apollo 3) |
+| 09:30 - 10:00 | Coffee Break |
+| 10:00 - 11:00 | **TU05** Apache performance (Parthenon 4)<br>**TU06** Content Management with Apache Lenya (Parthenon 3)<br>**TU07** What is new in log4j version 1.3? (Apollo 1)<br>**TU08** MySQL Clustering and Replication for the Web (Apollo 3) |
+| 11:00 - 12:00 | **KN02** The Death of Email Marketing |
+| 12:00 - 13:30 | Lunch Break |
+| 13:30 - 14:30 | **TU09** Securing Apache (Parthenon 4)<br>**TU10** Apache and Zeroconf Networking (Parthenon 3)<br>**TU11** Using Xalan to achieve application interoperability. (Apollo 1)<br>**TU12** Cocoon control flow (Apollo 3) |
+| 14:30 - 15:30 | **TU13** Apache Security Secrets Revealed (Parthenon 4)<br>**TU14** Building smart markup-aware applications with Apache modules (Parthenon 3)<br>**TU15** Building a Web service from SOAP to Nuts (Apollo 1)<br>**TU16** Porting CMS applications to WebDAV and Cocoon (Apollo 3) |
+| 15:30 - 16:00 | Coffee Break |
+| 16:00 - 17:00 | **TU17** WebDAV and Apache (Parthenon 4)<br>**TU18** Scalable Apache for Beginners (Parthenon 3)<br>**TU19** The Cocoon Portal: More than the Portlet API (JSR 168) (Apollo 1)<br>**TU20** Open Source Web Single Sign On (Apollo 3) |
+| 17:00 - 18:00 | **TU21** URL Mapping (Parthenon 4)<br>**TU22** ASP.NET on Unix with mod_mono (Parthenon 3)<br>**TU23** Building Web Applications with the Struts Framework (Apollo 1)<br>**TU24** WebDAV server implementation with Apache and PHP (Apollo 3) |
+| 18:00 - 19:00 | BOF TBD<br>BOF TBD<br>BOF TBD<br>BOF TBD |
+| 19:00 - 20:00 | BOF TBD<br>BOF TBD<br>BOF TBD<br>BOF TBD |
+| 20:00 - 21:00 | BOF TBD<br>BOF TBD<br>BOF TBD<br>BOF TBD |
+| 21:00 - 22:00 | BOF TBD<br>BOF TBD<br>BOF TBD<br>BOF TBD |
+| Lunch is **not** included in conference registration. |  |
+
+### Wednesday, 19 November 2003
+
+| Time | Sessions |
+|---|---|
+| 07:30 | Expo open |
+| 08:30 - 09:30 | **WE01** Creating Dynamic PDFs using PHP (Parthenon 4)<br>**WE02** Writing Tests with Apache-Test (Parthenon 3)<br>**WE03** Troubleshooting Apache configurations (Apollo 1)<br>**WE04** Parallel Development and Hosting using Apache, Tomcat, and MySQL (Apollo 3) |
+| 09:30 - 10:00 | Coffee Break |
+| 10:00 - 11:00 | **WE05** Do you PHP? (Parthenon 4)<br>**WE06** Why mod_perl 2.0 Sucks, Why mod_perl 2.0 Rocks (Parthenon 3)<br>**WE07** HTML manipulation and data mining with Tidy (Apollo 1)<br>**WE08** ObjectWeb/JOnAS J2EE Application Server and Apache projects (Apollo 3) |
+| 11:00 - 12:00 | **KN03** Apache and Do-It-Yourself IT (DIY-IT) |
+| 12:00 - 13:30 | Lunch Break |
+| 13:30 - 14:30 | **WE09** PHP Attacks and Defense (Parthenon 4)<br>**WE10** Apache handlers with mod_perl (Parthenon 3)<br>**WE11** Apache mod_rewrite, the Swiss Army Knife of URL manipulation (Apollo 1)<br>**WE12** Mod_pubsub: asynchronous publish and subscribe messaging with httpd (Apollo 3) |
+| 14:30 - 15:30 | **WE13** Making the most of PEAR and PECL (Parthenon 4)<br>**WE14** Developing Web Applications with CGI::Application (Parthenon 3)<br>**WE15** RSS Elements and Versions (Apollo 1)<br>**WE16** Localising BBC News for a Global Audience (Apollo 3) |
+| 15:30 - 16:00 | Coffee Break |
+| 16:00 - 17:00 | **WE17** PHP 5 and databases (Parthenon 4)<br>**WE18** Advanced Apache Administration with Perl (Parthenon 3)<br>**WE19** Writing a PHP Extension (Apollo 1)<br>**WE20** Subversion: Version Control Rethought (Apollo 3) |
+| 17:00 - 18:00 | **PL03** Closing/Wrapup Session |

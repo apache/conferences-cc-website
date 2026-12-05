@@ -456,7 +456,7 @@ events:
   - name: ApacheCon US 2003
     nav:
     ref: apachecon-us-2003
-    href: http://archive.apachecon.com/2003/US/
+    href: /events/apachecon-us-2003
     registrationHref:
     startDate: 2003-11-16
     endDate: 2003-11-19
