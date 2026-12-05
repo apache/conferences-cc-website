@@ -1,0 +1,76 @@
+title: ApacheCon US 2001 Agenda
+template: page-event-default
+ref: apachecon-us-2001
+
+This is the agenda for ApacheCon 2001. Session codes (W = Wednesday, TH = Thursday, F = Friday, BOF = birds of a feather, VP = vendor presentation) match the codes on the [[]speakers](speakers) page.
+
+### Wednesday, April 4, 2001
+
+| Time | Sessions |
+|---|---|
+| 09:00am - 09:20am | **PL01** Opening plenary |
+| 09:30am - 10:00am | **W01** Apache projects overview (Theatre)<br>**W02** Rub-a-dub-dub-dubya: SOAP and the Web (203/204)<br>**W03** Writing multilingual sites with mod_perl and Template Toolkit (209/210)<br>**W04** Slashcode, the bender release (201) |
+| 10:00am - 11:00am | **BOF01** Spread as an Infrastructure for the Future of Clustered Apache Services. (206) |
+| 11:00am - 11:20am |  |
+| 11:30am - 12:20pm | **W05** State of Apache (Theatre)<br>**W06** An Introduction to Alexandria (201)<br>**W07** Web Application Technologies - Surveying The Landscape (203/204)<br>**W08** QoS management of Internet services (209/210) |
+| 12:30pm - 01:30pm | Lunch Sponsored by IBM |
+| 01:30pm - 02:15pm | **KN01** Bill and Larry: Both are right, and both are wrong |
+| 02:15pm - 02:30pm | Coffee Break |
+| 02:30pm - 03:00pm | **W09** Introduction to the Apache Web Server (203/204)<br>**W10** WebDAV and Apache (201)<br>**W11** Getting Started with mod_perl (Theatre)<br>**W12** Apache Cocoon 2 - What's new (209/210) |
+| 03:00pm - 04:00pm | **BOF03** Automated Java Testing at xml.apache.org (206) |
+| 04:00pm - 04:20pm |  |
+| 04:30pm - 05:00pm | **W13** Apache 2.0 (Theatre)<br>**W14** Introduction to the Batik Project (201)<br>**W15** Embperl - Building dynamic Websites with Perl (203/204)<br>**W16** Recommendations for Java-Based Web Application Architectures (209/210) |
+| 05:00pm - 05:50pm | **BOF05** Mod_proxy new design (206) |
+| 06:00pm - 06:15pm | Coffee Break |
+| 06:15pm - 07:05pm | **W17** Architecting an ASP on mod_perl (201)<br>**W18** Apache Distributed Authoring Environments (Theatre)<br>**W19** Introduction to Mason (203/204)<br>**W20** PKI Processing with OpenSSL (209/210) |
+| 07:15pm - 09:15pm | **W21** Building Web Services with Apache (203/204)<br>**W22** PHP: Hackers Paradise Revisited (201)<br>**W23** Improving script and handler performance under mod_perl (209/210)<br>**W24** Security Solutions with SSL (Theatre) |
+| 08:00pm - 09:00pm | **BOF07** javax.xml.transform in Xalan-J user discussion (206) |
+| 09:00pm - 09:15pm |  |
+
+### Thursday, April 5, 2001
+
+| Time | Sessions |
+|---|---|
+| 09:00am - 10:00am | **TH01** Apache and Frontpage extensions (201)<br>TH02 TBD<br>**TH03** Introduction to PHP (Theatre)<br>**TH04** AxKit - An XML Application Server for Apache (209/210)<br>**BOF09** mod_perl: world domination redux (206)<br>**BOF10** Apache 2.0 for multi protocol usage |
+| 10:00am - 10:50am |  |
+| 11:00am - 11:50am | **TH05** Writing Apache Filters (Theatre)<br>**TH06** mod_backhand: internals explained (203/204)<br>**TH07** The PHP Extension and Application Repository (209/210)<br>**TH08** Java API for XML Processing (JAXP) version 1.1 (201)<br>**BOF11** Crypto Hardware and OpenSSL (206)<br>**BOF12** Jakarta Jetspeed: evolution |
+| 12:00pm - 12:45pm | **KN02** Open Source and the Corporation |
+| 12:45pm - 01:15pm | Lunch Sponsored by Covalent<br>Expo open |
+| 01:15pm - 02:00pm | **VP01** Apache and Windows |
+| 02:00pm - 03:00pm | **TH09** Migrating Apache JServ Applications to Tomcat (Theatre)<br>**TH10** Taming Daemons - scaling your site (203/204)<br>**TH11** Building an Enterprise Information Portal with Jetspeed (201)<br>**TH12** mod_perl-2.0 (209/210)<br>**BOF13** ApacheModuleXSLT (206)<br>**VP02** SSL and beyond |
+| 03:00pm - 03:20pm |  |
+| 03:30pm - 03:45pm | Coffee Break Sponsored by Thawte<br>**VP03** PHP 4 Internals |
+| 03:45pm - 04:30pm | **TH13** The Tomcat Servlet Container (Theatre)<br>**TH14** Performance-tuning Apache (201)<br>**TH15** PHP 4 Internals (203/204)<br>**TH16** Building a Large-Scale E-Commerce Site with Apache and mod_perl (209/210) |
+| 04:30pm - 04:35pm |  |
+| 04:45pm - 05:30pm | Keynote TBD |
+| 05:30pm - 06:30pm | Welcome Reception Sponsored by IBM |
+| 06:30pm - 07:20pm | **TH17** Apache and Tomcat: Backbone of a Successful Application Service (203/204)<br>**TH18** Measuring and Enhancing Apache Performance (Theatre)<br>**TH19** Making efficient use of Oracle8i thru Apache and PHP 4. (201)<br>**TH20** Apache as WAP Server (209/210) |
+| 07:30pm - 08:20pm | **TH21** MySQL and Java Servlets - The Perfect Combination (201)<br>**TH22** Managing the Apache HTTP server with SNMP (Theatre)<br>**TH23** The PXP project, using reusable PHP components and XML to develop dynamic web sites (203/204)<br>**TH24** Using Cocoon to build Web sites for wireless devices (209/210) |
+
+### Friday, April 6, 2001
+
+| Time | Sessions |
+|---|---|
+| 09:00am - 10:00am | **F01** Ten Tough Questions to Ask Your Application Developers About Security and the Web (203/204)<br>**F02** Apache and LDAP (Theatre)<br>**F03** Tomcat Server and Application Security (209/210)<br>**F04** A look at the Apache 2.0 APR (201)<br>**BOF15** Managing User Groups (206) |
+| 10:00am - 10:20am |  |
+| 10:30am - 10:50am | **F05** An Architecture for Apache Install Management (209/210)<br>**F06** mod_autoindex meets XML (203/204)<br>**F07** Why Logging is a Complete Nightmare (Theatre)<br>**F08** mod_snake: Boosting productivity with Python (201) |
+| 11:00am - 11:15am | Coffee Break |
+| 11:15am - 12:00pm | Keynote TBD |
+| 12:00pm - 01:00pm | Lunch Sponsored by Thawte<br>Expo open |
+| 01:00pm - 01:50pm | **F09** Caching Dynamic Web Content to Increase Dependability and Performance (209/210)<br>**F10** Planning and programming for cross platform (203/204)<br>**F11** Log4j, A Logging Package for Java (201)<br>**F12** Open Source Database Rises to the Challenge (Theatre)<br>**BOF17** How the ApacheCon site works<br>**VP04** The Evolution of Apache 2.0 |
+| 02:00pm - 02:50pm | **F13** Web Application Security: Tying the Past and the Present Together (203/204)<br>**F14** Apache upon Win32 in the round (Theatre)<br>**F15** Apache (by itself) does not a Web site make (209/210)<br>**F16** WebDAV and Apache (201)<br>**BOF19** MySQL (206)<br>BOF20 TBD |
+| 03:00pm - 03:45pm | **KN05** Probing For Quicksand: How We Peer a Bit Ahead, Into Tomorrow's World. |
+| 03:45pm - 04:00pm | Coffee Break |
+| 04:00pm - 04:50pm | **F17** Audio and Apache (201)<br>**F18** FastCGI -- The Forgotten Treasure (203/204)<br>**F19** Using Ant to Build Java Code (209/210)<br>**F20** Running a Profitable Open-Source Company: A Case Study (Theatre)<br>**BOF21** PHP Users Unite<br>BOF22 TBD |
+| 05:00pm - 05:50pm | **F21** Scalable Internet Architectures (201)<br>**F22** Building a Web Development Environment with Apache, mod_perl, C (Theatre)<br>**F23** Running ASP & ASP.NET with Apache (203/204)<br>**F24** High-Profile, High Speed: Case study in using PHP to build Algore.Com (209/210)<br>**BOF23** Writing Apache 2.0 filters |
+| 06:00pm - 06:30pm | **PL02** Closing/Wrapup Session |
+
+- **Note:** The Expo Floor closes at 05:00pm on Friday.
+
+### Agenda Notes/Changes Since Publication
+
+The following list describes any changes to or notes about the conference agenda since it was printed. **Note that the online display already reflects any changes!**
+
+- Greg Stein's WebDAV session (W10) was very popular, so much so that the room overflowed. Since the licencing session on Friday (F16) was cancelled by the speaker, Greg will be repeating his WebDAV talk (or as much as he can do in one hour) in the Theatre on Friday in slot F16.
+- The 'Licensing Issues in Commercial OSS Products' session (F16) has been cancelled, and the slot is being used for a one-hour recap of Greg Stein's 'WebDAV and Apache' session from Wednesday (W10).
+- The 'Apache Upon Win32 -- In the Round' session (F14) has changed rooms. It is now scheduled in room 201 instead of in the Theatre.
