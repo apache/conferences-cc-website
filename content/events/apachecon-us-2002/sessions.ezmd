@@ -1,0 +1,64 @@
+title: ApacheCon US 2002 Agenda
+template: page-event-default
+ref: apachecon-us-2002
+
+This is the agenda for ApacheCon 2002. Session codes (T = tutorial, TU = Tuesday, WE = Wednesday, TH = Thursday, KN = keynote, PL = plenary, BOF = birds of a feather) match the codes on the [[]speakers](speakers) page.
+
+### Monday, 18 November 2002 - Tutorials
+
+| Time | Sessions |
+|---|---|
+| 09:00 - 12:00 | **T01** Introduction to PHP (Apollo 1)<br>**T02** Getting Set Up with Apache (Parthenon 3)<br>**T03** mod_perl 2.0 By Example (Parthenon 4)<br>**T04** Backhand: understanding and building HA/LB clusters (Athena) |
+| 12:00 - 13:00 | Lunch |
+| 13:00 - 16:00 | **T05** Advanced Development with Apache, MySQL and PHP (Parthenon 4)<br>**T06** Using WebDAV with Apache (Parthenon 3)<br>**T07** Writing Programs for Apache Jakarta (Apollo 1)<br>**T08** Mangling data with XSLT (Athena) |
+
+### Tuesday, 19 November 2002
+
+| Time | Sessions |
+|---|---|
+| 08:00 - 09:00 | Expo open |
+| 09:00 - 09:30 | **PL01** Opening plenary |
+| 09:30 - 10:15 | **KN01** Watching the Alpha Geeks |
+| 10:15 - 10:30 | Coffee Break |
+| 10:30 - 12:00 | **TU01** Apache Projects Overview (Parthenon 3)<br>**TU02** Managing Content using Apache Cocoon (Apollo 1)<br>**TU03** Apache 2.0 Filters (Athena)<br>**TU04** Apache Security Secrets Revealed (Parthenon 4) |
+| 12:00 - 13:30 | Lunch |
+| 13:30 - 14:30 | **TU05** Happy Trails: Migrating to Apache 2.0 (Parthenon 3)<br>**TU06** Developing Commercial Products on top of O-S Software (Athena)<br>**TU07** What's New in Struts 1.1 (Parthenon 4)<br>**TU08** XML and I18N (Apollo 1) |
+| 14:30 - 15:30 | **TU09** New mod_proxy features and uses for httpd 2.0 (Parthenon 3)<br>**TU10** The Top 7 Mistakes in PHP programming (Parthenon 4)<br>**TU11** FastCGI -- The Forgotten Treasure (Athena)<br>**TU12** waka: a replacement for HTTP (Apollo 1) |
+| 15:30 - 16:00 | Coffee Break |
+| 16:00 - 18:00 | **TU13** Scalable Internet Architectures (Parthenon 3)<br>**TU14** Ant - The Only Bug You Want Near Your Software (Apollo 1)<br>**TU15** Object-Oriented mod_perl (Parthenon 4)<br>**TU16** Advanced Web Services Using Axis (Athena) |
+| 18:00 - 20:00 | Welcoming Reception |
+| 20:00 - 21:00 | **BOF01** PHP-MySQL (Parthenon 3)<br>**BOF02** xml-commons Roundtable (Athena)<br>**BOF03** Struts After 1.1 -- Where Do We Go From Here? (Apollo 1)<br>**BOF04** Subversion (Parthenon 4) |
+| 21:00 - 22:00 | **BOF07** Apache Town Meeting (Parthenon 3)<br>BOF TBD<br>**BOF09** JSP New And Improved -- The JSP 2.0 Specification (Apollo 1)<br>**BOF10** Ant and Eclipse (Parthenon 4) |
+
+### Wednesday, 20 November 2002
+
+| Time | Sessions |
+|---|---|
+| 08:00 - 09:00 | **BOF13** Web Issues at Universities & Colleges (Apollo 1)<br>**BOF14** Authentication in Apache 2.1 (Parthenon 3)<br>**BOF15** Jetspeeders (Athena)<br>**BOF16** The open source job market: What's happening out there? (Parthenon 4)<br>Expo open |
+| 09:00 - 10:00 | **WE01** Audio and Apache (Apollo 1)<br>**WE02** An Introduction to the Bean Scripting Framework (Parthenon 3)<br>**WE03** Fast, Light, Easy - Apache Tcl Overview (Athena)<br>**WE04** Integrating Apache with Microsoft's .NET (Parthenon 4) |
+| 10:00 - 11:00 | **WE05** URL Mapping: Directory indexing, Content negotiation, and URL rewritin (Apollo 1)<br>**WE06** Building Web Applications with the Struts Framework (Parthenon 3)<br>**WE07** Multilingual Information Processing based on UTF-8 character encoding (Athena)<br>**WE08** Xerces2: The Sequel With No Equal (Parthenon 4) |
+| 11:00 - 11:15 | Coffee Break |
+| 11:15 - 12:00 | **KN02** Sun and Apache: A Bright Future |
+| 12:00 - 13:30 | Lunch |
+| 13:30 - 15:00 | **WE09** High Performance PHP (Apollo 1)<br>**WE10** Building a Web service from SOAP to Nuts (Parthenon 3)<br>**WE11** mod_perl 2.0 (Athena)<br>**WE12** Everything you always wanted to know about XML parsing (Parthenon 4) |
+| 15:00 - 15:30 | Coffee Break |
+| 15:30 - 17:00 | **WE13** Advanced Topics in Module Design: Threadsafety and Portability (Athena)<br>**WE14** Web Presence by 5pm (Parthenon 3)<br>**WE15** Embperl - Building dynamic Websites with Perl (Apollo 1)<br>**WE16** Tomcat Performance Tuning and Troubleshooting (Parthenon 4) |
+| 17:00 - 18:00 | **WE17** Apache 2.0 on Windows (Athena)<br>**WE18** Making efficient use of Oracle8i through Apache and PHP 4 (Apollo 1)<br>**WE19** 250M pageviews a month: a case study of a high traffic site (Parthenon 3)<br>**WE20** Securing Web Access with a Private Certificate Authority (Parthenon 4) |
+| 18:00 - 19:00 | BOF TBD<br>BOF TBD<br>BOF TBD<br>**BOF24** Cocoon (Parthenon 4) |
+
+### Thursday, 21 November 2002
+
+| Time | Sessions |
+|---|---|
+| 08:00 - 09:00 | **BOF17** PGP Keysigning (Parthenon 3)<br>BOF TBD<br>BOF TBD<br>BOF TBD<br>Expo open |
+| 09:00 - 10:00 | **TH01** WebDAV and Apache (Parthenon 3)<br>**TH02** Building Web Applications Using the Turbine Suite of Tools (Athena)<br>**TH03** PHP 5 Infrastructure Preview: Zend Engine 2 (Parthenon 4)<br>**TH04** Web Applications and Single Sign-on (Apollo 1) |
+| 10:00 - 11:00 | **TH05** Catacomb: A database backed WebDAV and DASL repository (Parthenon 3)<br>**TH06** Creating Commercial Software for Jakarta (Parthenon 4)<br>**TH07** mod_ruby: An Introduction and Overview (Athena)<br>**TH08** TAP: Building a Machine Web (Apollo 1) |
+| 11:00 - 11:15 | Coffee Break |
+| 11:15 - 12:00 | **KN03** New Ways of Thinking About Security: Open Source Thinking in a Bunged-up World |
+| 12:00 - 13:30 | Lunch |
+| 13:30 - 14:30 | **TH09** Apache handlers with mod_perl (Athena)<br>**TH10** Generating beautiful PDF files with FOP (Parthenon 3)<br>**TH11** Apache as a WAP Server (Apollo 1)<br>**TH12** Apache mod_rewrite, the Swiss Army Knife of URL manipulation (Parthenon 4) |
+| 14:30 - 15:30 | **TH13** Apache and LDAP (Apollo 1)<br>**TH14** Link Rot: How to sustain the dynamic web. (Parthenon 4) |
+| 15:30 - 15:45 | Coffee Break |
+| 15:45 - 16:45 | **TH15** Bucket Brigades: Data management for Apache 2.0 (Apollo 1)<br>**TH16** Setting up a secure server with Apache and mod_ssl (Parthenon 3)<br>**TH17** From ASP to PHP (Athena)<br>**TH18** Apache authentication (Parthenon 4) |
+| 16:45 - 18:15 | **TH19** Performance-tuning the Apache Web Server (Parthenon 3)<br>**TH20** Tomcat Server and Application Security (Parthenon 4)<br>**TH21** XML Publishing With AxKit (Apollo 1)<br>**TH22** Building an open source Service Oriented Architecture with WSIF (Athena) |
+| 18:15 - 18:45 | **PL02** Closing/Wrapup Session |
