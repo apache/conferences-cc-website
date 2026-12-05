@@ -1,0 +1,67 @@
+title: ApacheCon US 2002 Presentations
+template: page-event-default
+ref: apachecon-us-2002
+
+Notes and slides supplied by speakers. Files are PDF unless noted.
+
+| Session | Title | Material | Format | Download |
+|---|---|---|---|---|
+| KN01 | Watching the Alpha Geeks | Audio | MP3 | [[]LV817-audio.mp3](/slides/us-2002/LV817-audio.mp3) |
+| KN01 | Watching the Alpha Geeks | Slides | PDF | [[]LV817-slides.pdf](/slides/us-2002/LV817-slides.pdf) |
+| TU01 | Apache Projects Overview | Session notes | PDF | [[]LV780-notes.pdf](/slides/us-2002/LV780-notes.pdf) |
+| TU01 | Apache Projects Overview | Slides | PDF | [[]LV780-slides.pdf](/slides/us-2002/LV780-slides.pdf) |
+| TU03 | Apache 2.0 Filters | Slides | PDF | [[]LV808-slides.pdf](/slides/us-2002/LV808-slides.pdf) |
+| TU04 | Apache Security Secrets Revealed | Handout | PDF | [[]LV710-handout.pdf](/slides/us-2002/LV710-handout.pdf) |
+| TU08 | XML and I18N | Session notes | PDF | [[]LV650-notes.pdf](/slides/us-2002/LV650-notes.pdf) |
+| TU09 | New mod_proxy features and uses for httpd 2.0 | Session notes | PDF | [[]LV693-notes.pdf](/slides/us-2002/LV693-notes.pdf) |
+| TU09 | New mod_proxy features and uses for httpd 2.0 | Slides | PDF | [[]LV693-slides.pdf](/slides/us-2002/LV693-slides.pdf) |
+| TU11 | FastCGI -- The Forgotten Treasure | Session notes | PDF | [[]LV643-notes.pdf](/slides/us-2002/LV643-notes.pdf) |
+| TU13 | Scalable Internet Architectures | Session notes | PDF | [[]LV736-notes.pdf](/slides/us-2002/LV736-notes.pdf) |
+| TU13 | Scalable Internet Architectures | Slides | PDF | [[]LV736-slides.pdf](/slides/us-2002/LV736-slides.pdf) |
+| TU14 | Ant - The Only Bug You Want Near Your Software | Session notes | PDF | [[]LV687-notes.pdf](/slides/us-2002/LV687-notes.pdf) |
+| TU15 | Object-Oriented mod_perl | Session notes | PDF | [[]LV669-notes.pdf](/slides/us-2002/LV669-notes.pdf) |
+| WE01 | Audio and Apache | Session notes | PDF | [[]LV649-notes.pdf](/slides/us-2002/LV649-notes.pdf) |
+| WE02 | An Introduction to the Bean Scripting Framework | Session notes | PDF | [[]LV655-notes.pdf](/slides/us-2002/LV655-notes.pdf) |
+| WE02 | An Introduction to the Bean Scripting Framework | Slides | PDF | [[]LV655-slides.pdf](/slides/us-2002/LV655-slides.pdf) |
+| WE03 | Fast, Light, Easy - Apache Tcl Overview | Session notes | PDF | [[]LV648-notes.pdf](/slides/us-2002/LV648-notes.pdf) |
+| WE04 | Integrating Apache with Microsoft's .NET | Session notes | PDF | [[]LV642-notes.pdf](/slides/us-2002/LV642-notes.pdf) |
+| WE05 | URL Mapping: Directory indexing, Content negotiation, and URL rewritin | Session notes | PDF | [[]LV675-notes.pdf](/slides/us-2002/LV675-notes.pdf) |
+| WE05 | URL Mapping: Directory indexing, Content negotiation, and URL rewritin | Slides | PDF | [[]LV675-slides.pdf](/slides/us-2002/LV675-slides.pdf) |
+| WE07 | Multilingual Information Processing based on UTF-8 character encoding | Session notes | PDF | [[]LV651-notes.pdf](/slides/us-2002/LV651-notes.pdf) |
+| WE08 | Xerces2: The Sequel With No Equal | Slides | PDF | [[]LV644-slides.pdf](/slides/us-2002/LV644-slides.pdf) |
+| WE09 | High Performance PHP | Session notes | PDF | [[]LV738-notes.pdf](/slides/us-2002/LV738-notes.pdf) |
+| WE09 | High Performance PHP | Slides | PDF | [[]LV738-slides.pdf](/slides/us-2002/LV738-slides.pdf) |
+| WE10 | Building a Web service from SOAP to Nuts | Slides | PDF | [[]LV803-slides.pdf](/slides/us-2002/LV803-slides.pdf) |
+| WE12 | Everything you always wanted to know about XML parsing | Session notes | PDF | [[]LV662-notes.pdf](/slides/us-2002/LV662-notes.pdf) |
+| WE13 | Advanced Topics in Module Design: Threadsafety and Portability | Session notes | PDF | [[]LV709-notes.pdf](/slides/us-2002/LV709-notes.pdf) |
+| WE14 | Web Presence by 5pm | Session notes | PDF | [[]LV663-notes.pdf](/slides/us-2002/LV663-notes.pdf) |
+| WE16 | Tomcat Performance Tuning and Troubleshooting | Session notes | PDF | [[]LV681-notes.pdf](/slides/us-2002/LV681-notes.pdf) |
+| WE18 | Making efficient use of Oracle8i through Apache and PHP 4 | Session notes | PDF | [[]LV816-notes.pdf](/slides/us-2002/LV816-notes.pdf) |
+| WE20 | Securing Web Access with a Private Certificate Authority | Paper | PDF | [[]LV742-paper.pdf](/slides/us-2002/LV742-paper.pdf) |
+| WE20 | Securing Web Access with a Private Certificate Authority | Session notes | PDF | [[]LV742-notes.pdf](/slides/us-2002/LV742-notes.pdf) |
+| WE20 | Securing Web Access with a Private Certificate Authority | Slides | PDF | [[]LV742-slides.pdf](/slides/us-2002/LV742-slides.pdf) |
+| TH02 | Building Web Applications Using the Turbine Suite of Tools | Session notes | PDF | [[]LV716-notes.pdf](/slides/us-2002/LV716-notes.pdf) |
+| TH03 | PHP 5 Infrastructure Preview: Zend Engine 2 | Slides | PDF | [[]LV746-slides.pdf](/slides/us-2002/LV746-slides.pdf) |
+| TH04 | Web Applications and Single Sign-on | Session notes | PDF | [[]LV799-notes.pdf](/slides/us-2002/LV799-notes.pdf) |
+| TH04 | Web Applications and Single Sign-on | Slides | PDF | [[]LV799-slides.pdf](/slides/us-2002/LV799-slides.pdf) |
+| TH05 | Catacomb: A database backed WebDAV and DASL repository | Session notes | PDF | [[]LV792-notes.pdf](/slides/us-2002/LV792-notes.pdf) |
+| TH05 | Catacomb: A database backed WebDAV and DASL repository | Slides | PDF | [[]LV792-slides.pdf](/slides/us-2002/LV792-slides.pdf) |
+| TH06 | Creating Commercial Software for Jakarta | Session notes | PDF | [[]LV641-notes.pdf](/slides/us-2002/LV641-notes.pdf) |
+| TH08 | TAP: Building a Machine Web | Slides | PDF | [[]LV749-slides.pdf](/slides/us-2002/LV749-slides.pdf) |
+| KN03 | New Ways of Thinking About Security: Open Source Thinking in a Bunged-up World | Audio | MP3 | [[]LV818-audio.mp3](/slides/us-2002/LV818-audio.mp3) |
+| TH09 | Apache handlers with mod_perl | Session notes | PDF | [[]LV672-notes.pdf](/slides/us-2002/LV672-notes.pdf) |
+| TH09 | Apache handlers with mod_perl | Slides | PDF | [[]LV672-slides.pdf](/slides/us-2002/LV672-slides.pdf) |
+| TH10 | Generating beautiful PDF files with FOP | Slides | PDF | [[]LV804-slides.pdf](/slides/us-2002/LV804-slides.pdf) |
+| TH11 | Apache as a WAP Server | Slides | PDF | [[]LV819-slides.pdf](/slides/us-2002/LV819-slides.pdf) |
+| TH12 | Apache mod_rewrite, the Swiss Army Knife of URL manipulation | Session notes | PDF | [[]LV755-notes.pdf](/slides/us-2002/LV755-notes.pdf) |
+| TH12 | Apache mod_rewrite, the Swiss Army Knife of URL manipulation | Slides | PDF | [[]LV755-slides.pdf](/slides/us-2002/LV755-slides.pdf) |
+| TH13 | Apache and LDAP | Session notes | PDF | [[]LV714-notes.pdf](/slides/us-2002/LV714-notes.pdf) |
+| TH13 | Apache and LDAP | Slides | PDF | [[]LV714-slides.pdf](/slides/us-2002/LV714-slides.pdf) |
+| TH15 | Bucket Brigades: Data management for Apache 2.0 | Session notes | PDF | [[]LV645-notes.pdf](/slides/us-2002/LV645-notes.pdf) |
+| TH16 | Setting up a secure server with Apache and mod_ssl | Session notes | PDF | [[]LV706-notes.pdf](/slides/us-2002/LV706-notes.pdf) |
+| TH16 | Setting up a secure server with Apache and mod_ssl | Slides | PDF | [[]LV706-slides.pdf](/slides/us-2002/LV706-slides.pdf) |
+| TH17 | From ASP to PHP | Slides | PDF | [[]LV731-slides.pdf](/slides/us-2002/LV731-slides.pdf) |
+| TH18 | Apache authentication | Session notes | PDF | [[]LV674-notes.pdf](/slides/us-2002/LV674-notes.pdf) |
+| TH18 | Apache authentication | Slides | PDF | [[]LV674-slides.pdf](/slides/us-2002/LV674-slides.pdf) |
+| TH19 | Performance-tuning the Apache Web Server | Session notes | PDF | [[]LV661-notes.pdf](/slides/us-2002/LV661-notes.pdf) |
+| TH20 | Tomcat Server and Application Security | Session notes | PDF | [[]LV659-notes.pdf](/slides/us-2002/LV659-notes.pdf) |
