@@ -1,0 +1,76 @@
+title: ApacheCon US 2004 Agenda
+template: page-event-default
+ref: apachecon-us-2004
+
+This is the agenda for ApacheCon 2004. Session codes (T = tutorial, MO = Monday, TU = Tuesday, WE = Wednesday, KN = keynote, PL = plenary, BOF = birds of a feather) match the codes on the [[]speakers](speakers) page. 
+
+### Saturday, 13 November 2004 - Tutorials
+
+| Time | Sessions |
+|---|---|
+| 09:00 - 12:00 | **T01** Introduction to the Apache Web Server<br>**T02** mod_perl 2.0 by Example<br>**T03** Apache Portable Runtime 1.0 Tutorial<br>T04 TBD |
+| 12:00 - 13:30 | Lunch Break |
+| 13:30 - 16:30 | T05 TBD<br>**T06** Mangling data with XSLT<br>**T07** Test-Driven Apache Module Development<br>**T08** Tapestry In Action |
+
+### Sunday, 14 November 2004 - Tutorials
+
+| Time | Sessions |
+|---|---|
+| 09:00 - 12:00 | **T09** SpamAssassin Tutorial<br>T10 TBD<br>**T11** Scalable Internet Architectures<br>**T12** Apache Derby/Cloudscape: Embed This! (FREE TUTORIAL)<br>**T13** Struts: the good, the bad, and the ugly |
+| 12:00 - 13:30 | Lunch Break |
+| 13:30 - 16:30 | **T14** Subversion Tutorial<br>**T15** Digging deep into XML Schema with Apache XMLBeans<br>**T16** PHP Security<br>**T17** Taming Apache Cocoon<br>**T18** Lucene in Action |
+
+### Monday, 15 November 2004
+
+| Time | Sessions |
+|---|---|
+| 07:30 | Expo open |
+| 08:30 - 09:00 | **PL01** Opening Plenary |
+| 09:00 - 09:45 | **KN01** Opening Keynote: The Re-Enfranchisement of the Masses |
+| 09:45 - 10:00 | Break |
+| 10:00 - 11:00 | **MO01** Behind the Scenes of the Apache Software Foundation (Parthenon 3)<br>**MO02** Apache 2.0 on Windows (Parthenon 4)<br>**MO03** The State of Apache Geronimo (Apollo 1)<br>**MO04** Advanced Topics in Module Design: Threadsafety and Portability (Apollo 2) |
+| 11:00 - 12:00 | **MO05** The Incubator: Starting a Successful Apache Open Source Project (Parthenon 3)<br>**MO06** Apache authentication (Parthenon 4)<br>**MO07** Comparing Web Frameworks: Struts, Spring MVC, WebWork, Tapestry & JSF (Apollo 1)<br>**MO08** WebDAV and Apache (Apollo 2) |
+| 12:00 - 13:30 | Lunch Break |
+| 13:30 - 14:30 | **MO09** New and upcoming features in SpamAssassin v3 (Parthenon 3)<br>**MO10** What's so great about Apache 2.0? (Parthenon 4)<br>**MO11** Embedding Tomcat 5 into Applications Servers (Apollo 1)<br>**MO12** Logging and Configuration - Demystifying the banes of App development (Apollo 2) |
+| 14:30 - 15:30 | **MO13** Storing SpamAssassin User Data in SQL Databases (Parthenon 3)<br>**MO14** Shoehorning Apache Onto Your Box: System Sizing Tips (Parthenon 4)<br>**MO15** Highly available web sites with Tomcat and Clustered JDBC (Apollo 1)<br>**MO16** Building Web Apps with Beehive (Apollo 2) |
+| 15:30 - 16:00 | Coffee Break |
+| 16:00 - 17:00 | **MO17** Documenting Open Source: A Guide for Reaching Your Audience (Parthenon 3)<br>**MO18** Apache 2 mod_ssl by example (Parthenon 4)<br>**MO19** Assimilating the HiveMind (Apollo 1)<br>**MO20** Introducing the Eve (LDAP) Directory Server (Apollo 2) |
+| 17:00 - 18:00 | **MO21** Crossplatform ASP.NET with Mono (Parthenon 3)<br>**MO22** Locking down your Apache Web Server with mod_security (Parthenon 4)<br>**MO23** Continuations revolutionizing webapp development (Apollo 1)<br>**MO24** Mysteries of Mod_Auth_LDAP Uncovered (Apollo 2) |
+| 18:00 - 20:00 | Welcoming Reception |
+| 20:00 - 21:00 | **BOF01** Collaborating Communities: Geronimo, ObjectWeb, more<br>**BOF02** Legal BOF<br>**BOF03** Getting a job in the crazy open-source world! Part 2<br>**BOF04** Struts Fireside Chat |
+| 21:00 - 22:00 | **BOF05** Geronimo Q&A<br>**BOF06** Building Effective Open Source Communities<br>**BOF07** Apollo, Hermes, and Muse Projects - Implementations of WS-ResourceFramework, WS-Notification, and WSDM Management using WS (-- None assigned --)<br>**BOF08** Cocoon Fireside Chat With Stefano |
+
+### Tuesday, 16 November 2004
+
+| Time | Sessions |
+|---|---|
+| 07:30 | Expo open |
+| 08:30 - 09:30 | **TU01** Apache handlers with mod_perl (Parthenon 3)<br>**TU02** Apache as a Reverse Proxy (Parthenon 4)<br>**TU03** The Next Wave of PHP: Introducing PHP 5 (Apollo 1)<br>**TU04** Introducing Apache Derby/Cloudscape (Apollo 2) |
+| 09:30 - 10:00 | Coffee Break |
+| 10:00 - 11:00 | **TU05** Building Scalable Websites with Perl (Parthenon 3)<br>**TU06** URL Mapping (Parthenon 4)<br>**TU07** XML at the ASF: The XML, WS, and Cocoon projects (Apollo 1)<br>**TU08** Perform with Apache Derby/Cloudscape (Apollo 2) |
+| 11:00 - 12:00 | **KN02** Miguel Predicts |
+| 12:00 - 13:30 | Lunch Break |
+| 13:30 - 14:30 | **TU09** mod_perl 2.0 at Warp Speed (Parthenon 3)<br>**TU10** mod_proxy multi protocol framework for httpd-2.0 (Parthenon 4)<br>**TU11** Why PHP 5 Sucks! Why PHP 5 Rocks! (Apollo 1)<br>**TU12** Securing Data with Apache Derby/Cloudscape (Apollo 2) |
+| 14:30 - 15:30 | **TU13** Feedster at 18 Months Old : Dumb Mistakes We Made (Parthenon 3)<br>**TU14** Creating Print on Demand solutions with Cocoon, FOP, and Lucene (Parthenon 4)<br>**TU15** Easy to Use Apache (Apollo 1)<br>**TU16** Web Services for Remote Portlets (WSRP4J) Introduction/Demo (Apollo 2) |
+| 15:30 - 16:00 | Coffee Break |
+| 16:00 - 17:00 | **TU17** Migrating the BBC website to Apache 2 (Parthenon 3)<br>**TU18** Apache mod_rewrite, the Swiss Army Knife of URL manipulation (Parthenon 4)<br>**TU19** Using XSL and mod_transform in Apache Applications (Apollo 1)<br>**TU20** Flashifying an Apache Axis Application (Apollo 2) |
+| 17:00 - 18:00 | **TU21** Testing PHP with Perl: Two Great Tastes that Taste Great Together (Parthenon 3)<br>**TU22** mod_rewrite as Business Logic: A Case Study of The Register (Parthenon 4)<br>**TU23** Search, Lucene & Beyond (Apollo 1)<br>**TU24** Revving up Turbine (Apollo 2) |
+| 18:00 - 20:00 | Keynote TBD |
+| 20:00 - 21:00 | **BOF09** Subversion Tips and Tricks<br>**BOF10** Growing a Small Software Business<br>**BOF11** Semantic Web Services with Apache Products<br>**BOF12** mod_perl BOF |
+| 21:00 - 22:00 | **BOF13** J2EE Clustering<br>**BOF14** eBay Web Services<br>**BOF15** SpamAssassin<br>**BOF16** Beehive Web Services Metadata (WSM) |
+
+### Wednesday, 17 November 2004
+
+| Time | Sessions |
+|---|---|
+| 07:30 | Expo open |
+| 08:30 - 09:30 | **WE01** Jakarta Velocity - An Overview (Parthenon 3)<br>**WE02** Clustered logging with mod_log_spread (Parthenon 4)<br>**WE03** LAMP and the REST architecture. Step by step analysis of best practice (Apollo 1)<br>**WE04** Troubleshooting Apache configurations (Apollo 2) |
+| 09:30 - 10:00 | Coffee Break |
+| 10:00 - 11:00 | **WE05** Hacking Velocity (Parthenon 3)<br>**WE06** Building WebApps with MyFaces (Parthenon 4)<br>**WE07** Subversion: Building a better CVS (Apollo 1)<br>**WE08** Apache Performance (Apollo 2) |
+| 11:00 - 12:00 | **KN03** The Modularity Movement: Open Source in a Maturing Market |
+| 12:00 - 13:30 | Lunch Break |
+| 13:30 - 14:30 | **WE09** High-speed ObjectWeb Logger (HOWL) for J2EE Application Servers (Parthenon 3)<br>**WE10** Real World Scalability (Parthenon 4)<br>**WE11** Using the Apache Portable Runtime in a Non-httpd Application (Apollo 1)<br>**WE12** ApacheCon Lightning Lottery Talks (Apollo 2) |
+| 14:30 - 15:30 | **WE13** Apache XMLBeans 2, Accessing the full power of XML in Java (Parthenon 3)<br>**WE14** XML on Crack - The hidden beauties of XML in PHP (Parthenon 4)<br>**WE15** httpd, APR and LDAP - authentication, authorization and beyond (Apollo 1)<br>**WE16** HTTP Caching and Cache-busting for Content Publishers (Apollo 2) |
+| 15:30 - 16:00 | Coffee Break |
+| 16:00 - 17:00 | **WE17** Introduction to Beehive Controls (Parthenon 3)<br>**WE18** XML on Speed - How to write fast and scalable PHP/XML code (Parthenon 4)<br>**WE19** Powering High-volume web sites with Lenya/Cocoon and mod_cache (Apollo 1)<br>**WE20** Mass Virtual Hosting with Apache 2.0 (Apollo 2) |
+| 17:00 - 18:00 | **PL03** Closing/Wrapup Session |

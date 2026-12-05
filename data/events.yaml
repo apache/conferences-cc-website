@@ -446,7 +446,7 @@ events:
   - name: ApacheCon US 2004
     nav:
     ref: apachecon-us-2004
-    href: http://archive.apachecon.com/2004/US/
+    href: /events/apachecon-us-2004
     registrationHref:
     startDate: 2004-11-13
     endDate: 2004-11-17
