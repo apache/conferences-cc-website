@@ -436,7 +436,7 @@ events:
   - name: ApacheCon EU 2005
     nav:
     ref: apachecon-eu-2005
-    href: http://archive.apachecon.com/2005/EU/
+    href: /events/apachecon-eu-2005
     registrationHref:
     startDate: 2005-07-18
     endDate: 2005-07-22
