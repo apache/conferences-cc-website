@@ -1,0 +1,75 @@
+title: ApacheCon Europe 2005 Agenda
+template: page-event-default
+ref: apachecon-eu-2005
+
+This is the agenda for ApacheCon Europe 2005. Session codes (T = tutorial, WE = Wednesday, TH = Thursday, FR = Friday) match the codes in the table. The original site showed each session's abstract in a pop-up window; those abstracts were not archived. Speaker bios are on the [[]speakers](speakers) page.
+
+### Monday, 18 July 2005 - Tutorials
+
+| Time | Sessions |
+|---|---|
+| 10h00 - 13h00 | **T01** <a id="s1362"></a>Introduction to the Apache Web Server (Karlsruhe)<br>**T02** <a id="s1286"></a>Writing Apache Modules (Mannheim)<br>**T03** <a id="s1201"></a>Open Standards/Open Source Java Web Services with Apache Geronimo (Bertha Benz Saal)<br>**T04** <a id="s1231"></a>Lenya Hands-On Tutorial (Reutlingen)<br>**T05** <a id="s1287"></a>Applied Web Services: Google, Ebay, Yahoo, and Amazon (Studio A) |
+| 13h00 - 14h30 | Lunch Break |
+| 14h30 - 17h30 | **T06** <a id="s1262"></a>Developing with LAMP (Karlsruhe)<br>**T07** <a id="s1253"></a>Subversion Tutorial (Mannheim)<br>**T08** <a id="s1178"></a>Taming Apache Cocoon (Bertha Benz Saal)<br>**T09** <a id="s1193"></a>Rapid application development with Maven and Turbine (Reutlingen)<br>**T10** TBD |
+
+### Tuesday, 19 July 2005 - Tutorials
+
+| Time | Sessions |
+|---|---|
+| 10h00 - 13h00 | **T11** TBD<br>**T12** <a id="s1357"></a>Portlet Development using JSR-168 (Karlsruhe)<br>**T13** <a id="s1255"></a>The next generation: PHP 5.1 and MySQL 5.0 (Mannheim)<br>**T14** <a id="s1343"></a>Developing Applications and Extensions of Axis2 (Reutlingen)<br>**T15** <a id="s1207"></a>e-Commerce 101 (Studio A) |
+| 13h00 - 14h30 | Lunch Break |
+| 14h30 - 17h30 | **T11** TBD (continued)<br>**T12** Portlet Development using JSR-168 (Karlsruhe) (continued)<br>**T18** <a id="s1180"></a>PHP Security (Mannheim)<br>**T19** <a id="s1269"></a>Deep Comprehension of XPath and XSLT (Reutlingen)<br>**T20** <a id="s1177"></a>Scalable Internet Architectures (Studio A) |
+
+### Wednesday, 20 July 2005
+
+| Time | Sessions |
+|---|---|
+| 08h00 | Expo open |
+| 08h45 - 09h30 | *Plenary*: <a id="s1318"></a>Opening Plenary |
+| 09h30 - 10h30 | *Keynote*: <a id="s1372"></a>The Origins of the Computer |
+| 10h30 - 11h30 | **WE01** <a id="s1363"></a>Apache authentication (König Karl Halle)<br>**WE02** <a id="s1220"></a>(A) Maven is Your Friend (Bertha Benz Saal)<br>**WE03** <a id="s1348"></a>Tools for Content Management and Publishing in Apache: An Overview (Karlsruhe)<br>**WE04** <a id="s1305"></a>QoS management of Internet services (Mannheim) |
+| 11h30 - 12h30 | **WE05** <a id="s1176"></a>Shoehorning Apache Onto Your Box: System Sizing Tips (König Karl Halle)<br>**WE06** <a id="s1200"></a>Getting Up to Speed with Apache Geronimo (Bertha Benz Saal)<br>**WE07** <a id="s1261"></a>Crossplatform ASP.NET with Mono (Karlsruhe)<br>**WE08** <a id="s1354"></a>Introducing Apache Derby/Cloudscape (Mannheim) |
+| 12h30 - 14h00 | Lunch Break |
+| 14h00 - 15h00 | **WE09** <a id="s1198"></a>Troubleshooting Apache configurations (König Karl Halle)<br>**WE10** <a id="s1189"></a>Jakarta Velocity - An Overview (Bertha Benz Saal)<br>**WE11** <a id="s1175"></a>Behind the Scenes of the Apache Software Foundation (Karlsruhe)<br>**WE12** <a id="s1251"></a>Building Highly Available Database Applications for Apache Derby (Mannheim) |
+| 15h00 - 16h00 | **WE13** <a id="s1364"></a>URL Mapping (König Karl Halle)<br>**WE14** <a id="s1314"></a>Introducing Axis2 (Bertha Benz Saal)<br>**WE15** <a id="s1268"></a>The Incubator: Starting a Successful Apache Open Source Project (Karlsruhe)<br>**WE16** <a id="s1258"></a>Single Source Publishing with Apache Forrest (Mannheim) |
+| 16h00 - 16h30 | Coffee Break |
+| 16h30 - 17h30 | **WE17** <a id="s1199"></a>Apache mod_rewrite, the Swiss Army Knife of URL manipulation (König Karl Halle)<br>**WE18** <a id="s1279"></a>Introduction to Lucene (Bertha Benz Saal)<br>**WE19** <a id="s1270"></a>Licensing: What Every Apache Committer Should Know (Karlsruhe)<br>**WE20** <a id="s1373"></a>When one assassin ain't enough: Clustering SpamAssassin (Mannheim) |
+| 17h30 - 18h30 | **WE21** <a id="s1245"></a>mod_rewrite as Business Logic: A Case Study of The Register (König Karl Halle)<br>**WE22** <a id="s1311"></a>Advanced J2ME Web Services - Mirae and JSR-172 (Bertha Benz Saal)<br>**WE23** <a id="s1366"></a>Panel: Inside the Wigwam (Karlsruhe)<br>**WE24** <a id="s1280"></a>Introducing Apache Gump (Mannheim) |
+| 18h30 - 20h30 | Welcoming Reception |
+| 20h30 - 21h30 | BOF TBD (4 parallel slots) |
+| 21h30 - 22h30 | BOF TBD (4 parallel slots) |
+
+### Thursday, 21 July 2005
+
+| Time | Sessions |
+|---|---|
+| 08h00 | Expo open |
+| 09h00 - 10h00 | **TH01** <a id="s1320"></a>Scaling Apache 2.x to > 20,000 concurrent downloads (König Karl Halle)<br>**TH02** <a id="s1206"></a>Developing Web Applications with CGI::Application (Bertha Benz Saal)<br>**TH03** <a id="s1185"></a>Migrating from PHP 4 to PHP 5 (Karlsruhe)<br>**TH04** <a id="s1221"></a>Cocoon - One Hour Portal (Studio A) |
+| 10h00 - 10h30 | Coffee Break |
+| 10h30 - 11h30 | **TH05** <a id="s1395"></a>XML Technologies in the Apache Webserver (König Karl Halle)<br>**TH06** <a id="s1208"></a>Server-Side Input Validation with Data::FormValidator (Bertha Benz Saal)<br>**TH07** <a id="s1222"></a>Now in a new flavour - XML in PHP 5.1 (Karlsruhe)<br>**TH08** <a id="s1244"></a>Developing Enterprise Web Applications with Cocoon and Spring (Studio A) |
+| 11h30 - 12h30 | *Keynote*: <a id="s1375"></a>Strategic Commons: Open Source in the Developing World |
+| 12h30 - 14h00 | Lunch Break |
+| 14h00 - 15h00 | **TH09** <a id="s1289"></a>Coding With Jakarta Commons (König Karl Halle)<br>**TH10** <a id="s1367"></a>Intro to WebDAV (Studio B)<br>**TH11** <a id="s1290"></a>Advanced Object Oriented Database Access using PDO (Karlsruhe)<br>**TH12** <a id="s1295"></a>Managing Open Source: Getting the Most from an Investment (Studio A) |
+| 15h00 - 16h00 | **TH13** <a id="s1197"></a>Apache 2 mod_ssl by example (König Karl Halle)<br>**TH14** <a id="s1225"></a>What's new in httpd 2.2 (Studio B)<br>**TH15** <a id="s1181"></a>PHP Security Briefing (Karlsruhe)<br>**TH16** <a id="s1322"></a>Enhancing ESA's Earth Observation Portal with GIS Features (Studio A) |
+| 16h00 - 16h30 | Coffee Break |
+| 16h30 - 17h30 | **TH17** <a id="s1353"></a>Caching, tips for improving performance (König Karl Halle)<br>**TH18** <a id="s1219"></a>Mysteries of Mod_Auth_LDAP Uncovered (Studio B)<br>**TH19** <a id="s1242"></a>What time is it? PHP time handling (Karlsruhe)<br>**TH20** <a id="s1284"></a>Creating Print on Demand solutions with Cocoon, FOP, and Lucene (Studio A) |
+| 17h30 - 18h30 | **TH21** <a id="s1272"></a>Powering High-volume web sites with Lenya/Cocoon and mod_cache (König Karl Halle)<br>**TH22** <a id="s1312"></a>Developing Applications with APR (Studio B)<br>**TH23** <a id="s1188"></a>PHP Web Services (Karlsruhe)<br>**TH24** <a id="s1307"></a>Apache FOP: Optimizing speed and memory consumption (Studio A) |
+| 18h30 - 20h30 | *Plenary*: <a id="s1235"></a>ApacheCon Lightning Lottery Talks |
+| 20h30 - 21h30 | BOF TBD (4 parallel slots) |
+| 21h30 - 22h30 | BOF TBD (4 parallel slots) |
+
+### Friday, 22 July 2005
+
+| Time | Sessions |
+|---|---|
+| 08h00 | Expo open |
+| 09h00 - 10h00 | **FR01** <a id="s1299"></a>Cheap, Fast, and Good: You can have it all with Ruby on Rails (König Karl Halle)<br>**FR02** <a id="s1321"></a>Apache Beehive (Bertha Benz Saal)<br>**FR03** <a id="s1203"></a>Spam-proof homepage design. Methods and results of a study. (Bertha Benz Foyer)<br>**FR04** <a id="s1238"></a>Installing and Configuring Apache 2.0 on MacOS X (Studio A) |
+| 10h00 - 10h30 | Coffee Break |
+| 10h30 - 11h30 | **FR05** <a id="s1306"></a>Improving Web Performance with Dynamic Compression (König Karl Halle)<br>**FR06** <a id="s1209"></a>Apache MyFaces - Open Source JavaServer Faces (Bertha Benz Saal)<br>**FR07** <a id="s1223"></a>XSLTAL - Instant XSLT for everyone (Bertha Benz Foyer)<br>**FR08** <a id="s1224"></a>Apache and Zeroconf Networking (Studio A) |
+| 11h30 - 12h30 | *Keynote*: <a id="s1374"></a>Software Patents in Europe - Where we are, where we are heading |
+| 12h30 - 14h00 | Lunch Break |
+| 14h00 - 15h00 | **FR09** <a id="s1240"></a>Clustering and load balancing using mod_proxy (König Karl Halle)<br>**FR10** <a id="s1194"></a>Apache James - The Java Mail Server (Bertha Benz Saal)<br>**FR11** <a id="s1243"></a>PHP: Localization and Internationalization (Bertha Benz Foyer)<br>**FR12** <a id="s1288"></a>The Future of Web Services Using REST (Studio A) |
+| 15h00 - 16h00 | **FR13** <a id="s1252"></a>Subversion: Building a better CVS (König Karl Halle)<br>**FR14** <a id="s1282"></a>Meeting New Challenges with Ant 1.7 (Bertha Benz Saal)<br>**FR15** <a id="s1187"></a>PHPEE? The PHP Enterprise Architecture (Bertha Benz Foyer)<br>**FR16** <a id="s1296"></a>Introduction to Rules Engines using Drools (Studio A) |
+| 16h00 - 16h30 | Coffee Break |
+| 16h30 - 17h30 | **FR17** <a id="s1254"></a>From CVS to SVN: Case studies in migrating your team to a new tool (König Karl Halle)<br>**FR18** <a id="s1351"></a>Developing mobile applications with Tomcat and Sync4j (Bertha Benz Saal)<br>**FR19** <a id="s1179"></a>Testing PHP with Perl (Bertha Benz Foyer)<br>**FR20** <a id="s1341"></a>Replication and Clustering for MySQL (Studio A) |
+| 17h30 - 18h30 | *Plenary*: <a id="s1335"></a>Closing Session |

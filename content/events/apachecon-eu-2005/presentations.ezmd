@@ -1,0 +1,33 @@
+title: ApacheCon Europe 2005 Presentations
+template: page-event-default
+ref: apachecon-eu-2005
+
+## Presentations
+
+Slides and notes that speakers handed in for 15 of the tutorials, plus one keynote. Most conference sessions have no archived slides.
+
+### Tutorials
+
+| Code | Tutorial | Files |
+|---|---|---|
+| T01 | [[]Introduction to the Apache Web Server](sessions#s1362) | [[]t01-slides.tar.gz](/slides/eu-2005/t01-slides.tar.gz) (tar.gz archive, 0.6 MB) |
+| T02 | [[]Writing Apache Modules](sessions#s1286) | [[]t02-notes.pdf](/slides/eu-2005/t02-notes.pdf) (PDF, 0.6 MB)<br>[[]t02-a.pdf](/slides/eu-2005/t02-a.pdf) (PDF, 0.3 MB)<br>[[]t02-b.pdf](/slides/eu-2005/t02-b.pdf) (PDF, 0.2 MB)<br>[[]t02-c.pdf](/slides/eu-2005/t02-c.pdf) (PDF, 0.1 MB)<br>[[]t02-d.pdf](/slides/eu-2005/t02-d.pdf) (PDF, 0.2 MB)<br>[[]t02-e.pdf](/slides/eu-2005/t02-e.pdf) (PDF, 0.2 MB)<br>[[]t02-f.pdf](/slides/eu-2005/t02-f.pdf) (PDF, 0.2 MB) |
+| T03 | [[]Open Standards/Open Source Java Web Services with Apache Geronimo](sessions#s1201) | [[]t03.zip](/slides/eu-2005/t03.zip) (ZIP archive, 4.9 MB) |
+| T04 | [[]Lenya Hands-On Tutorial](sessions#s1231) | [[]t04.ppt](/slides/eu-2005/t04.ppt) (PowerPoint, 0.1 MB) |
+| T05 | [[]Applied Web Services: Google, Ebay, Yahoo, and Amazon](sessions#s1287) | [[]t05.ppt](/slides/eu-2005/t05.ppt) (PowerPoint, 0.3 MB) |
+| T06 | [[]Developing with LAMP](sessions#s1262) | [[]t06.pdf](/slides/eu-2005/t06.pdf) (PDF, 2.0 MB) |
+| T07 | [[]Subversion Tutorial](sessions#s1253) | [[]t07.pdf](/slides/eu-2005/t07.pdf) (PDF, 0.3 MB) |
+| T08 | [[]Taming Apache Cocoon](sessions#s1178) | [[]t08.ppt](/slides/eu-2005/t08.ppt) (PowerPoint, 2.0 MB) |
+| T09 | [[]Rapid application development with Maven and Turbine](sessions#s1193) | [[]t09.pdf](/slides/eu-2005/t09.pdf) (PDF, 0.4 MB) |
+| T13 | [[]The next generation: PHP 5.1 and MySQL 5.0](sessions#s1255) | [[]t13.pdf](/slides/eu-2005/t13.pdf) (PDF, 0.3 MB) |
+| T14 | [[]Developing Applications and Extensions of Axis2](sessions#s1343) | [[]t14-notes.pdf](/slides/eu-2005/t14-notes.pdf) (PDF, 0.9 MB)<br>[[]t14-slides.ppt](/slides/eu-2005/t14-slides.ppt) (PowerPoint, 0.1 MB) |
+| T15 | [[]e-Commerce 101](sessions#s1207) | [[]t15.pdf](/slides/eu-2005/t15.pdf) (PDF, 0.4 MB) |
+| T18 | [[]PHP Security](sessions#s1180) | [[]t18.pdf](/slides/eu-2005/t18.pdf) (PDF, 0.4 MB) |
+| T19 | [[]Deep Comprehension of XPath and XSLT](sessions#s1269) | [[]t19.zip](/slides/eu-2005/t19.zip) (ZIP archive, 10.8 MB) |
+| T20 | [[]Scalable Internet Architectures](sessions#s1177) | [[]t20.pdf](/slides/eu-2005/t20.pdf) (PDF, 8.2 MB) |
+
+### Keynote
+
+| Keynote | Files |
+|---|---|
+| Software Patents in Europe - Where we are, where we are heading (Jan Wildeboer) | [[]apachecon-europe-2005-keynote-jan-wildeboer.pdf](/slides/eu-2005/apachecon-europe-2005-keynote-jan-wildeboer.pdf) (PDF, 0.5 MB) |
