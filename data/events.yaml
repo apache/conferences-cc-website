@@ -426,7 +426,7 @@ events:
   - name: ApacheCon US 2005
     nav:
     ref: apachecon-us-2005
-    href: http://archive.apachecon.com/2005/US/
+    href: /events/apachecon-us-2005
     registrationHref:
     startDate: 2005-12-10
     endDate: 2005-12-14
