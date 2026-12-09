@@ -423,6 +423,7 @@ events:
     displayDate: June 26-30, 2006
     year: 2006
     location: Dublin, Ireland
+    image: /images/events/event-card-apachecon-eu-2006.webp
   - name: ApacheCon US 2005
     nav:
     ref: apachecon-us-2005
