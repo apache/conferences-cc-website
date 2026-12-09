@@ -1,0 +1,72 @@
+title: ApacheCon Europe 2006 Schedule
+template: page-event-default
+ref: apachecon-eu-2006
+
+This is the schedule of ApacheCon Europe 2006 (Dublin, 26-30 June 2006). Monday and Tuesday were tutorial days; Wednesday to Friday were the main conference. Click a session code for its description on the [[]sessions](sessions) page.
+
+## Tutorials
+
+Codes below are as shown on the original schedule grid. The tutorial detail pages used different numbers for some tutorials (for example the OSGi tutorial is TUH2 here and TUH1 on the sessions page), so match by title.
+
+| Day | Time | Code | Tutorial | Speaker | Room |
+|---|---|---|---|---|---|
+| Monday, June 26 | 10:00-13:00 and 14:30-17:30 | MOF2 | Hands-on MyFaces (full day) | Matthias Weßendorf, Gerald Müllan | Munster Room |
+| Monday, June 26 | 10:00-13:00 and 14:30-17:30 | MOF1 | Apache Module Development (full day) | Nick Kew | Leinster Room |
+| Monday, June 26 | 10:00-13:00 | MOH2 | Advanced Production Troubleshooting Techniques (half day) | Theo Schlossnagle | Lansdowne Room |
+| Tuesday, June 27 | 10:00-13:00 and 14:30-17:30 | TUF3 | Portlet Development using JSR-168 (full day) | Noel Bergman | Lansdowne Room |
+| Tuesday, June 27 | 10:00-13:00 and 14:30-17:30 | TUF2 | An XSLT Tutorial (full day) | Doug Tidwell | Leinster Room |
+| Tuesday, June 27 | 10:00-13:00 and 14:30-17:30 | TUF1 | Using Maven Effectively (full day) | Jason van Zyl | O'Connell Room |
+| Tuesday, June 27 | 10:00-13:00 | TUH7 | Proxy and load balancing in Apache (half day) | Muhammad Hammad | Ulster Room |
+| Tuesday, June 27 | 10:00-13:00 | TUH5 | Essential PHP Security (half day) | Chris Shiflett | Munster Room |
+| Tuesday, June 27 | 14:30-17:30 | TUH9 | Scalable Internet Architecture (half day) | Theo Schlossnagle | Ulster Room |
+| Tuesday, June 27 | 14:30-17:30 | TUH2 | Dynamic Component Programming with OSGi (half day) | Peter Kriens | Munster Room |
+
+## Wednesday, June 28
+
+| Time | Sessions |
+|---|---|
+| 9:00-10:15 | *Opening Plenary*<br>*Keynote Free Software - looking 5 years ahead* |
+| 10:15-10:30 | *Coffee Break* |
+| 10:30-11:20 | [[]WE1](sessions#we1) Behind the Scenes of the Apache Software Foundation (Part 1) (Lars Eilebrecht, Cliff Schmidt), Ulster Room<br>[[]WE11](sessions#we11) Apache Woden WSDL 2.0 Processor (John Kaputin), Munster Room<br>[[]WE5](sessions#we5) Apache Roller: an Open Source Java Blog Server (Dave Johnson), Leinster Room<br>[[]BTS6](sessions#bts6) Ubuntu: Improving Collaboration in the Free Software World (Mark Shuttleworth), Lansdowne Room |
+| 11:30-12:20 | [[]WE2](sessions#we2) Behind the Scenes of the Apache Software Foundation (Part 2) (Lars Eilebrecht, Cliff Schmidt), Ulster Room<br>[[]WE12](sessions#we12) REST in peace with WebServices (Eran Chinthaka, Samisa Abeysinghe), Munster Room<br>[[]WE16](sessions#we16) Building High Performance Scalable TCP/IP Servers with Apache MINA (Peter Royal), Leinster Room<br>[[]BTS5](sessions#bts5) Challenges of Corporate Involvement in Open Source (Danese Cooper), Lansdowne Room |
+| 12:20-13:30 | *Lunch* |
+| 13:30-14:20 | [[]WE4](sessions#we4) Securing Web Access with a Private Certificate Authority (Paul Weinstein), Ulster Room<br>[[]WE7](sessions#we7) Apache Synapse - A Web Services ESB (Paul Fremantle, Asankha Perera), Munster Room<br>[[]WE17](sessions#we17) Integrating database legacy and JMS transactions with XMLBeans (Pedro Nevado), Leinster Room<br>[[]BTS1](sessions#bts1) Breaking Through the Noise: Visibility for your Open Source Project (Sally Khudairi), Lansdowne Room |
+| 14:30-15:20 | [[]WE3](sessions#we3) Secure Single-Sign-On with Apache Directory and Apache Kerberos (Enrique Rodriguez), Ulster Room<br>[[]WE13](sessions#we13) Simplifying SOA Applications with Apache Tuscany (Jeremy Boynes), Munster Room<br>[[]WE18](sessions#we18) The Future of OSGi and Felix at Apache (Richard Hall), Leinster Room<br>[[]BTS2](sessions#bts2) Apache: When the Code Just isn’t Enough (Brian W. Fitzpatrick), Lansdowne Room |
+| 15:20-16:00 | *Coffee Break* |
+| 16:00-16:50 | [[]WE9](sessions#we9) New (and Old) Trends in Web Application Security (Christian Wenz), Ulster Room<br>[[]WE14](sessions#we14) Reliable web services with Apache Sandesha2 (Chamikara Jayalath), Munster Room<br>[[]WE6](sessions#we6) JSR 277, 291 and OSGi, Oh My! - OSGi and Java Modularity (Richard Hall), Leinster Room<br>[[]BTS3](sessions#bts3) Your Open Source Strategy Sucks! (Gianugo Rabellino), Lansdowne Room |
+| 17:00-17:50 | [[]WE10](sessions#we10) The Truth about XSS (Chris Shiflett), Ulster Room<br>[[]WE15](sessions#we15) Subversion Best Practices (Brian W. Fitzpatrick), Munster Room<br>[[]WE19](sessions#we19) Using Apache Felix: OSGi best practices (Marcel Offermans), Leinster Room<br>[[]BTS4](sessions#bts4) Open Source Project Tools for Corporate Projects? (Bertrand Delacretaz), Lansdowne Room |
+| 18:00-20:00 | *Welcome Reception* |
+
+## Thursday, June 29
+
+| Time | Sessions |
+|---|---|
+| 9:00-9:50 | [[]TH8](sessions#th8) Agile PHP Testing (Chris Shiflett), Lansdowne Room<br>[[]TH10](sessions#th10) Troubleshooting Apache configurations (Mads Toftum), Ulster Room<br>[[]TH3](sessions#th3) WebWork and Struts: an Open Source Merger (Patrick Lightbody), Leinster Room<br>[[]TH18](sessions#th18) From CGI to mod_perl 2.0, Fast! (Philippe M. Chiasson), Munster Room<br>[[]TH24](sessions#th24) Intellectual Property Law: Fundamentals (Cliff Schmidt), O´Connell Room |
+| 9:50-10:30 | *Coffee Break* |
+| 10:30-11:20 | [[]TH13](sessions#th13) PHP 6 & Unicode: The Tower of Babel - Next Generation (Andrei Zmievski), Lansdowne Room<br>[[]TH1](sessions#th1) Introduction to mod_rewrite (Rich Bowen), Ulster Room<br>[[]TH23](sessions#th23) Apache MyFaces - Open Source Java Server Faces (Matthias Weßendorf, Gerald Müllan, Mario Ivankovits), Leinster Room<br>[[]TH19](sessions#th19) mod_perl for Speed Freaks! (Philippe M. Chiasson), Munster Room<br>[[]TH25](sessions#th25) Overview of Open Source Licenses (Cliff Schmidt), O´Connell Room |
+| 11:30-12:15 | *Sponsored Keynote Atlas Robert Burke* |
+| 12:15-13:30 | *Lunch* |
+| 13:30-14:20 | [[]TH14](sessions#th14) Provide and Consume: PHP Web Services (Christian Wenz), Lansdowne Room<br>[[]TH6](sessions#th6) Content Transformation with Apache: Filters and Proxies (Nick Kew), Ulster Room<br>[[]TH17](sessions#th17) Integrating AJAX and JSF and its Usage inside Apache MyFaces (Gerald Müllan, Matthias Weßendorf), Leinster Room<br>[[]TH20](sessions#th20) Is the Apache Directory Server the new challenger to FDS and Open LDAP? (Emmanuel Lecharny), Munster Room<br>[[]TH27](sessions#th27) License Reviews: Apache, GPL/LGPL, EPL, and CeCILL (Cliff Schmidt), O´Connell Room |
+| 14:30-15:20 | [[]TH15](sessions#th15) Apps made easy with Zend Framework (John Coggeshall), Lansdowne Room<br>[[]TH5](sessions#th5) New Modular Authentication Architecture in Apache 2.2 and Beyond (Brad Nicholes), Ulster Room<br>[[]TH12](sessions#th12) 5 Easy Ways to Breath AJAX Life Into an Existing Application (Michael Peters), Leinster Room<br>[[]TH11](sessions#th11) Building Highly Available Multi-Tier Applications (Emmanuel Cecchet), Munster Room |
+| 15:20-16:00 | *Coffee Break* |
+| 16:00-16:50 | [[]TH9](sessions#th9) Building a Fast and Rich Web App with PHP 5 (Rasmus Lerdorf), Lansdowne Room<br>[[]TH4](sessions#th4) Using LDAP Authentication in Apache 2.2 (Brad Nicholes), Ulster Room<br>[[]WE21](sessions#we21) Slicing and dicing REST with Apache Cocoon (Gianugo Rabellino), Leinster Room<br>[[]TH21](sessions#th21) No dark Magic - Byte Code engineering in the Real World (Torsten Curdt), Munster Room<br>[[]TH26](sessions#th26) Advanced IP Law and Best Practices of Open Source Projects (Cliff Schmidt), O´Connell Room |
+| 17:00-17:50 | [[]TH16](sessions#th16) PHP Meets WS-* (Nabeel Yoosuf, Damitha Kumarage), Lansdowne Room<br>[[]WE20](sessions#we20) Apache 2.2 and mod_proxy_balancer (Paul Weinstein), Ulster Room<br>[[]TH7](sessions#th7) Apache Solr, a Full-Text Search Server Based on Lucene (Yonik Seeley), Leinster Room<br>[[]TH22](sessions#th22) Garbage Collection tuning for Java Server Processes (Danny Angus), Ulster Room |
+| 18:00-20:00 | [[]TH2](sessions#th2) Lighting Lottery Talks (Wilfredo Sánchez, Brian W. Fitzpatrick), Lansdowne Room |
+
+## Friday, June 30
+
+| Time | Sessions |
+|---|---|
+| 9:00-9:50 | [[]FR23](sessions#fr23) Introduction to WebDAV (Rich Bowen), Ulster Room<br>[[]FR11](sessions#fr11) Scalable Group Communication for Heterogeneous Clusters (Filip Hanik), Munster Room<br>[[]FR2](sessions#fr2) The Apache DBD Framework: a Foundation for Truly Scalable LAMP (Nick Kew), Leinster Room<br>[[]FR21](sessions#fr21) Best Practices for Apache Cocoon (Carsten Ziegeler), Lansdowne Room |
+| 9:50-10:30 | *Coffee Break* |
+| 10:30-11:20 | [[]FR8](sessions#fr8) Cosmo Sharing Server and Calendar Standards (CalDAV) (Lisa Dusseault), Ulster Room<br>[[]FR12](sessions#fr12) Getting everything out of Apache Derby Database (Satheesh Bandaram), Munster Room<br>[[]FR7](sessions#fr7) Apache 2 On Windows (William A Rowe Jr), Leinster Room<br>[[]FR20](sessions#fr20) Portals@Apache: Standards and the Portals Projects (Carsten Ziegeler), Lansdowne Room |
+| 11:30-12:20 | *Plenary Panel: Inside Apache Lars Eilebrecht* |
+| 12:20-13:30 | *Lunch* |
+| 13:30-14:20 | [[]FR5](sessions#fr5) Beyond Unit Testing (Steve Loughran, Julio Guijarro), Ulster Room<br>[[]FR13](sessions#fr13) Apache Harmony: Implementing Java SE in Open Source (Geir Magnusson Jr), Munster Room<br>[[]FR1](sessions#fr1) Scaling httpd 2.x to 50,000 Concurrent Downloads (Colm MacCarthaigh), Leinster Room<br>[[]FR19](sessions#fr19) Developing with Apache Lenya 1.4 (Andreas Hartmann), Lansdowne Room |
+| 14:30-15:20 | [[]FR6](sessions#fr6) Maven in the Wild: An introduction to Maven (Jason van Zyl), Ulster Room<br>[[]FR14](sessions#fr14) Apache Geronimo Overview, Roadmap and Positioning (Matt Hogstrom), Munster Room<br>[[]FR3](sessions#fr3) Apache Performance Tuning Part 1: Scaling Up (Sander Temme), Leinster Room<br>[[]FR17](sessions#fr17) Single Source Publishing with Apache Forrest (Ferdinand Soethe), Lansdowne Room |
+| 15:20-16:00 | *Coffee Break* |
+| 16:00-16:50 | [[]FR9](sessions#fr9) Jakarta Commons - don't reinvent the wheel (Torsten Curdt), Ulster Room<br>[[]FR16](sessions#fr16) Apache O/R Mappers (Henning Schmiedehausen), Munster Room<br>[[]FR4](sessions#fr4) Apache Performance Tuning Part 2: Scaling Out (Sander Temme), Leinster Room<br>[[]FR18](sessions#fr18) Getting started with Apache FOP (Jeremias Märki), Lansdowne Room |
+| 17:00-17:50 | [[]FR10](sessions#fr10) Using JAVA in Services and Daemons (Jean-Frederic Clere), Ulster Room<br>[[]FR15](sessions#fr15) Java Persistence Landscape (Craig Russell), Munster Room<br>[[]FR22](sessions#fr22) Portlets with Python: Dynamic Languages using Portals Bridges (Santiago Gala), Leinster Room<br>[[]FR24](sessions#fr24) PHP and MySQL Best Practices 2.0 (Laura Thomson), Lansdowne Room |
+| 18:00-18:30 | *Closing Session* |
+
+Sessions BTS1 to BTS6 on Wednesday were the Business Track, held in the Lansdowne Room.

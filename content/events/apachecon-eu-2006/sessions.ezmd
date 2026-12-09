@@ -1,0 +1,924 @@
+title: ApacheCon Europe 2006 Sessions and Tutorials
+template: page-event-default
+ref: apachecon-eu-2006
+
+Session and tutorial descriptions from the ApacheCon Europe 2006 program. The schedule grid with times and rooms is on the [[]schedule](schedule) page, and speaker bios are on the [[]speakers](speakers) page.
+
+## Monday, June 26 (Half Day)
+
+### MOH2: Advanced Production Troubleshooting Techniques <a id="moh2"></a>
+
+**Speaker:** Theo Schlossnagle ( OmniTI )  
+**Type:** Tutorial (half day, 3 hours)  
+Level: Expert
+
+Today’s web environments are complex creatures. Users’ requests go through a jungle of networking equipment servers, application services and custom code to obtain the simplest of responses. As architectures grow in complexity the need for quick and accurate identification of problems is crucial. In this tutorial we will dig deep into complex web architectures in order to improve our production troubleshooting skills and focus intently on the quick and accurate identification of pain-points and briefly on the correction of the problem.
+
+## Tuesday, June 27 (Half Day)
+
+### TUH1: Dynamic Component Programming with OSGi <a id="tuh1"></a>
+
+**Speaker:** Peter Kriens  
+**Type:** Tutorial (half day, 3 hours)  
+Level: Experienced
+
+Apache Felix is an incubator for the OSGi specifications (JSR 232/291). These specifications provide a dynamic component model to Eclipse, Nokia phones, Enterprise servers (Apache Directory Server), BMWs, and numerous embedded and desktop applications. Many OSS groups are evaluating the use of OSGi. Components provide services that are dynamically discovered and bound to services from other components. This model allows for very efficient dynamic software architectures which are easily deployed and managed: dynamically without reboot. There are three open source implementations and many commercial ones. This tutorial teaches you how to leverage the OSGi dynamic component model in real world applications. Attendants should bring a laptop with Eclipse 3.2 to do a number of exercises with OSGi.
+
+### TUH4: Essential PHP Security <a id="tuh4"></a>
+
+**Speaker:** Chris Shiflett ( OmniTI )  
+**Type:** Tutorial (half day, 3 hours)  
+Level: Experienced
+
+This tutorial teaches you how to develop secure web applications with PHP. You'll see attacks such as Cross-Site Scripting (XSS) and SQL Injection demonstrated, and you'll learn effective safeguards that you can use to prevent such attacks. Other topics covered include:
+
+1. Session Hijacking
+
+2. Session Fixation
+
+3. Cross-Site Request Forgeries
+
+4. HTTP Response Splitting
+
+5. Email Injection
+
+6. Security Principles
+
+7. Best Practices
+
+This tutorial is a must for PHP developers who need to be aware of web application security concerns.
+
+### TUH5: Proxy and load balancing in Apache <a id="tuh5"></a>
+
+**Speaker:** Muhammad Hammad ( PSEB, SN )  
+**Type:** Tutorial (half day, 3 hours)  
+Level: Experienced
+
+A practical production environment requires more than just setting up the web server. Some advanced and useful configurations require accessing a server, sitting maybe behind a firewall, or only allowed to be accessed by local machines, through tunneling requests via a proxy server. Moreover, it is also desirable to balance the load among a cluster of web servers. This short tutorial session will demonstrate Apache built-in capabilities to achieve such tasks by mod_proxy and other related modules such as mod_proxy_balancer and mod_proxy_ajp. The demonstration will be targeted towards medium level techies and will include practical exercises and scenarios where the users may practice them at their own.
+
+### TUH7: Scalable Internet Architecture <a id="tuh7"></a>
+
+**Speaker:** Theo Schlossnagle ( OmniTI )  
+**Type:** Tutorial (half day, 3 hours)  
+Level: Experienced
+
+We will discuss both good and bad design methodologies for building new sites, scaling growing sites up and scaling shrinking sites down. Primarily example-based, the presentation will show the progression from anecdotal conclusions to real-world practical results and how often the two are askew. We will discuss in detail three distinct but related problems in clustered web architectures:
+
+  1. high availability and load balancing
+
+  2. caching static and dynamic content
+
+  3. distributed logging and troubleshooting.
+
+## Wednesday, June 28
+
+### WE1: Behind the Scenes of the Apache Software Foundation (Part 1) <a id="we1"></a>
+
+**Speaker:** Lars Eilebrecht ( The Apache Software Foundation ); Cliff Schmidt  
+**Type:** Session  
+Level: Novice \| Room: Ulster Room
+
+This presentation will give you everything
+
+you always wanted to know about the Apache
+
+Software Foundation (ASF), but were afraid to ask.
+
+It will show you that there is more than just
+
+the Apache webserver, and provide you with
+
+information on how the ASF works. It will show you the difference
+
+between membership and committership, point out who
+
+decides what, how elections take place, the
+
+technical infrastructure, project management
+
+committees, and the philosophy behind the incubator.
+
+Come and see behind the scenes of the Apache
+
+Software Foundation and its many projects.
+
+### WE2: Behind the Scenes of the Apache Software Foundation (Part 2) <a id="we2"></a>
+
+**Speaker:** Lars Eilebrecht ( The Apache Software Foundation ); Cliff Schmidt  
+**Type:** Session  
+Level: Novice \| Room: Ulster Room
+
+This presentation will give you everything you always
+
+wanted to know about the Apache Software Foundation
+
+(ASF), but were afraid to ask. It will show
+
+you that there is more than just the Apache webserver, and provide you with information on how the ASF works. The difference between
+
+membership and committership, who decides what, how
+
+elections take place, the technical
+
+infrastructure, project management committees, and the
+
+philosophy behind the incubator will all be dealt with. Come and see
+
+behind the scenes of the Apache Software
+
+Foundation and its many projects.
+
+### WE3: Secure Single-Sign-On with Apache Directory and Apache Kerberos <a id="we3"></a>
+
+**Speaker:** Enrique Rodriguez ( Independent )  
+**Type:** Session  
+Level: Expert \| Room: Ulster Room
+
+The lead developer of the Kerberos protocol provider for the Apache Directory will discuss the use of Apache Directory as a "realm controller" for Linux and Windows machines. This talk will provide an overview of the Kerberos and Change Password protocol workflow. Significant time will be spent on the configuration of trust relationships and the configuration of both Linux and Windows machines to use Apache Directory as a Key Distribution Center (KDC). Prior experience with Kerberos is recommended.
+
+### WE4: Securing Web Access with a Private Certificate Authority <a id="we4"></a>
+
+**Speaker:** Paul Weinstein ( Kepler Solutions, Inc. )  
+**Type:** Session  
+Level: Experienced \| Room: Ulster Room
+
+This presentation reviews the concepts of digital certificates and certificate authorities, covers the creation and maintenance of a private certificate authority using Apache, mod_ssl and OpenSSL, and how a private certificate authority can be used to secure access to an organization’s Intranet or Extranet. Aspects of implementing a private certificate authority which will be discussed include: creating root-certificate for private certificate authority, creating digital certificates for clients and servers, installing digital certificates and certificate revocation lists.
+
+### WE5: Apache Roller: an Open Source Java Blog Server <a id="we5"></a>
+
+**Speaker:** Dave Johnson ( Sun Microsystems )  
+**Type:** Session  
+Level: Experienced \| Room: Leinster Room
+
+www.blogs.sun.com
+
+, IBM developerWorks blogs, 
+
+www.JRoller.com
+
+ and numerous other blog sites. Currently making its way through the Apache incubation process, Roller is built on a host of Apache technologies including Struts, Velocity, Lucene, Jakarta Commons, XML-RPC and more. This overview, a primer for Roller users and contributors, covers the Roller feature set, architecture, lessons learned, project status and future plans.
+
+### WE6: JSR 277, 291 and OSGi, Oh My! - OSGi and Java Modularity <a id="we6"></a>
+
+**Speaker:** Richard Hall ( LSR - Grenoble University )  
+**Type:** Session  
+Level: Experienced \| Room: Leinster Room
+
+OSGi technology for Java was originally envisioned as a dynamic service platform for home gateways, but has spread to all forms of Java development, as witnessed by Eclipse adoption and the Apache Felix incubator project. OSGi technology fills a void in the Java platform as a dynamic modularity and component layer. Recently, the JCP has introduced two different JSRs (277 and 291) that are intimately related to OSGi. This presentation will provide an overview of OSGi, introduce the Apache Felix incubator project, and discuss the relationship and issues surrounding JSRs 277 and 291.
+
+### WE7: Apache Synapse - A Web Services ESB <a id="we7"></a>
+
+**Speaker:** Paul Fremantle; Asankha Perera  
+**Type:** Session  
+Level: Novice \| Room: Munster Room
+
+The Enterprise Service Bus - or ESB - is an approach for integrating
+
+different systems across a network. This session will cover the Apache
+
+Synapse project, which is building a pure open source ESB based on Web
+
+Services, XML and SOAP. It will deal with how to achieve the three major aspects
+
+of an ESB: connectivity, mediation, and management making use of Apache Synapse. The session will explore how Synapse uses Apache projects such as Axis2, AXIOM,
+
+Sandesha and WSS4J as the core of a high-performance, lightweight integration
+
+framework. The session will cover how to integrate disparate systems; how
+
+to mediate messages, including the use of XSLT, XPath, scripting, and Java; how
+
+to manage and monitor ESBs; how to support security, reliability, and
+
+transactions; and how to create an ESB using the Synapse codebase.
+
+### WE8: Panel: Inside Apache <a id="we8"></a>
+
+**Speaker:** Lars Eilebrecht ( The Apache Software Foundation )  
+**Type:** Session  
+Level: Novice \| Room: Lansdowne Room
+
+A panel discussion among various officers and directors of the Apache Software Foundation.
+
+Topics discussed will include the current status of the Apache Software Foundation as well as recent news about the ASF and its many projects.
+
+The panel will start with a short presentation by the chairman of the Apache Software Foundation.
+
+### WE9: New (and Old) Trends in Web Application Security <a id="we9"></a>
+
+**Speaker:** Christian Wenz ( Hauser & Wenz )  
+**Type:** Session  
+Level: Experienced \| Room: Ulster Room
+
+Bored of lame demos on web application security that make you wonder if this is really dangerous and whether you should care about security or not? Then come to this session. New and upcoming attacks, old attacks in a new or surprising form, lots of war stories and, of course, countermeasures.
+
+### WE10: The Truth about XSS <a id="we10"></a>
+
+**Speaker:** Chris Shiflett ( OmniTI )  
+**Type:** Session  
+Level: Experienced \| Room: Ulster Room
+
+Cross-Site Scripting (XSS) persists as one of the most common web application security vulnerabilities, yet many web developers still don't appreciate the danger. This talk focuses on why you should care - you'll see demonstrations of real-world XSS attacks, including some that use Ajax technologies to deliver devastating blows to your security. You'll also learn how to apply simple techniques and practices that can eliminate XSS from your list of worries.
+
+### WE11: Apache Woden WSDL 2.0 Processor <a id="we11"></a>
+
+**Speaker:** John Kaputin ( IBM UK Ltd )  
+**Type:** Session  
+Level: Experienced \| Room: Munster Room
+
+The Woden project has developed a WSDL 2.0 processor which will also support WSDL 1.1 applications and convert WSDL 1.1 to WSDL 2.0. This session will introduce the Woden project and describe how to use the Woden processor. 
+
+Topics include:
+
+* Overview of WSDL 2.0 and how it differs from WSDL 1.1
+
+* The Woden API and how it differs from WSDL4J. 
+
+* WSDL 2.0 extensions
+
+* WSDL 2.0 validation
+
+* WSDL 1.1 to 2.0 conversion issues
+
+* Extending Woden to support user-specific requirements such as error handling or XML parser choice.
+
+* Runtime and tooling user roles and how Woden supports them.
+
+### WE12: REST in peace with WebServices <a id="we12"></a>
+
+**Speaker:** Eran Chinthaka ( WSO2 ); Samisa Abeysinghe ( WSO2 Inc. )  
+**Type:** Session  
+Level: Novice \| Room: Munster Room
+
+REST (REpresentational State Transfer) is becoming an alternative for Web Services in accessing remote services. There is an ongoing battle on deciding which one to use. 
+
+But recent efforts, including WSDL 2.0, have tried to put REST and WebServices together with special bindings enabled in the WSDL itself. 
+
+This talk will first concentrate on how REST is married to WebService in WSDL 2.0 and how that is being implemented in the Apache WebServices project.
+
+### WE13: Simplifying SOA Applications with Apache Tuscany <a id="we13"></a>
+
+**Speaker:** Jeremy Boynes  
+**Type:** Session  
+Level: Experienced \| Room: Munster Room
+
+Amid all the arm waving around Service Oriented Architecture, basic questions like "how do I actually develop an application using this?" are often overlooked. This talk provides an introduction to developing service oriented applications using Apache Tuscany and shows how easy it can be to integrate web services into multi-language applications written in PHP, Java and C++.
+
+### WE14: Reliable web services with Apache Sandesha2 <a id="we14"></a>
+
+**Speaker:** Chamikara Jayalath ( WSO2 )  
+**Type:** Session  
+Level: Experienced \| Room: Munster Room
+
+Using simple code samples and a demo of reliable messaging, this session will give a detailed intro to building reliable Web services and messaging with the Apache Sandesha2 project.
+
+Sandesha2 implements the WSRM specs (the existing and the new OASIS spec) and provides many useful features to support reliable web services. Key features of Sandesha2 include in-order exactly-once delivery assurance, policy support, durability through Apache Derby and sequence status reports. Sandesha2 has successfully interoperated with many other WSRM systems, including Microsoft WCF and IBM WebSphere.
+
+### WE15: Subversion Best Practices <a id="we15"></a>
+
+**Speaker:** Brian W. Fitzpatrick ( Google, Inc. )  
+**Type:** Session  
+Level: Experienced \| Room: Munster Room
+
+You've been to the Subversion tutorial session, or maybe you're already using Subversion. Enough of the basics. Instead of learning the mechanics of usage, come and learn about best practices for deploying Subversion as a central tool in your open source project. Should you have one big repository or many small ones? How should you lay out your repository? What should your branching and release policies be?
+
+Who should be able to commit where? What should log messages look like? How should your team configure commit emails? How should you deal with file-locking and backups? These questions and others will be discussed in detail.
+
+### WE16: Building High Performance Scalable TCP/IP Servers with Apache MINA <a id="we16"></a>
+
+**Speaker:** Peter Royal ( Radar Networks )  
+**Type:** Session  
+Level: Experienced \| Room: Leinster Room
+
+This session will provide an introduction to Apache MINA (Multipurpose Infrastructure for Network Applications). After a brief overview of MINA, attendees will be walked through the process of converting a blocking-IO based Java server application in one using non-blocking IO utilizing MINA. Attendees will learn how to use MINA’s facilities to create custom protocols, unit-test the protocols for correctness, utilize MINA’s IoFilter mechanism for adding logging, traffic shaping, compression and SSL-based encryption.
+
+### WE17: Integrating database legacy and JMS transactions with XMLBeans <a id="we17"></a>
+
+**Speaker:** Pedro Nevado ( Free lance J2EE architect )  
+**Type:** Session  
+Level: Experienced \| Room: Leinster Room
+
+Recently I was working in a mission critical platform for one of the most important Spanish logistic operators.
+
+The architecture problem was to integrate legacy data base transactions with new JMS transactions into a XA setting. The preexisting architecture was based on Java2EE 1.3 (Struts actions, SessionEJB, service managers, dao's and vo's). Two requirements of the client were to avoid reflection and to guarantee that all the application outbound messages should be in XML format.
+
+The session is dedicated to show how we used XMLBeans in the development of the final solution.
+
+### WE18: The Future of OSGi and Felix at Apache <a id="we18"></a>
+
+**Speaker:** Richard Hall ( LSR - Grenoble University )  
+**Type:** Session  
+Level: Experienced \| Room: Leinster Room
+
+Apache Felix has focused more attention on OSGi technology within Apache. Interest started in projects that needed the dynamic modularity and component mechanisms which OSGi provides, for example, Apache Directory. The use of OSGi/Felix has been discussed in other Apache projects like Harmony and Cocoon. This raises interesting questions: Where in Apache can OSGi technology be useful? How should it be used? What are the limitations for Apache? This session is a panel discussion composed of several key individuals from the OSGi Alliance and Apache community to debate these and related issues.
+
+### WE19: Using Apache Felix: OSGi best practices <a id="we19"></a>
+
+**Speaker:** Marcel Offermans ( luminis )  
+**Type:** Session  
+Level: Experienced \| Room: Leinster Room
+
+With over four years of experience of using OSGi in complex applications, we have learned a few lessons that we would like to share. This session will elaborate on some OSGi best practices and our experiences with the Apache Felix OSGi implementation that will cover areas like:
+
+* partitioning a software design into bundles;
+
+* dependency management at compile- and run-time;
+
+* unit and integration testing;
+
+* remote management;
+
+* using SOAP to provide connectivity;
+
+* how to use standard OSGi services to speed up development;
+
+* embedding OSGi in other environments.
+
+### WE20: Apache 2.2 and mod_proxy_balancer <a id="we20"></a>
+
+**Speaker:** Paul Weinstein ( Kepler Solutions, Inc. )  
+**Type:** Session  
+Level: Experienced \| Room: Ulster Room
+
+This presentation reviews the concepts of web proxies and load balancing, covers the creation and maintenance of a reverse web proxy using Apache and mod_proxy, and how the new proxy_balancer module for Apache 2.2 can be used to provide a basic load balancing solution to an organization's Intranet or Extranet. Aspects of implementing a reverse proxy and load balancer will be discussed included; configuring mod_proxy for reverse proxy, configuring mod_proxy_balancer for one or more backend web servers and touch on other options and limitations of using Apache, mod_proxy and mod_proxy_balancer.
+
+### WE21: Slicing and dicing REST with Apache Cocoon <a id="we21"></a>
+
+**Speaker:** Gianugo Rabellino ( Sourcesense )  
+**Type:** Session  
+Level: Novice \| Room: Leinster Room
+
+REST is becoming more and more important as the down-to-earth web services alternative that "just works". The REST world is generally built upon web based infrastructures that produce and consume XML, and Cocoon is a top notch web application leveraging all the latest and greatest in XML technologies. As a result, REST and Cocoon fit like hand in glove. This talk will guide the audience through theory and practice in using REST technology, including a number of real life examples showing how powerful the Cocoon/REST combination can be.
+
+## Thursday, June 29
+
+### TH1: Introduction to mod_rewrite <a id="th1"></a>
+
+**Speaker:** Rich Bowen ( Asbury College )  
+**Type:** Session  
+Level: Experienced \| Room: Ulster Room
+
+mod_rewrite is the most powerful and least understood module that comes with the Apache webserver. In this talk I’ll try to remove some of the mystery and confusion surrounding this important module, so that it will be more science, and less magic.
+
+### TH2: Lighting Lottery Talks <a id="th2"></a>
+
+**Speaker:** Wilfredo Sánchez ( Apache Software Foundation ); Brian W. Fitzpatrick ( Google, Inc. )  
+**Type:** Session  
+Level: Experienced \| Room: Lansdowne Room
+
+Speakers are given 30 seconds notice to give a five minute talk on a topic of their choice. Topics can be of any sort so long as there is a relation to the ASF or to ASF projects and are submitted at the beginning of the session to be drawn at random.
+
+### TH3: WebWork and Struts: an Open Source Merger <a id="th3"></a>
+
+**Speaker:** Patrick Lightbody ( Autoriginate, Inc. )  
+**Type:** Session  
+Level: Experienced \| Room: Leinster Room
+
+In the fall of 2005, something very unique in the open source world happened: two competing frameworks decided that they could best serve the community by working together. The result: Apache Struts and OpenSymphony WebWork merged both technology and community. The upcoming Struts Action Framework 2.0 release will be the first result of that merger. In this presentation we will look at the history and details of the merger and then dig deep in to WebWork 2.2, the base code in the merger, and finally the roadmap for Struts.
+
+### TH4: Using LDAP Authentication in Apache 2.2 <a id="th4"></a>
+
+**Speaker:** Brad Nicholes ( Novell, Inc. )  
+**Type:** Session  
+Level: Experienced \| Room: Ulster Room
+
+One new feature of Apache 2.2 is the transition of LDAP authentication from experimental status to a standard Apache module set. This presentation will show how the LDAP authentication provider and authorization methods can be mixed with other auth types to provide a much more powerful and robust service. Discover how mod_authnz_ldap can be used to authenticate users through LDAP filters and attribute matching. See how mod_ldap’s connection and credential caching is used to improve LDAP performance. Finally learn how to configure mod_authnz_ldap in ways that were previously not possible.
+
+### TH5: New Modular Authentication Architecture in Apache 2.2 and Beyond <a id="th5"></a>
+
+**Speaker:** Brad Nicholes ( Novell, Inc. )  
+**Type:** Session  
+Level: Experienced \| Room: Ulster Room
+
+Although Apache 2.2 appears to include a number of new auth modules, in reality the modules have just been rearchitected to provide much more power and flexibility. Rather than being confined to a single auth module, you can now mix and match the type of authentication with various providers and authorization methods. Recently, authorization went through a similar transformation and added AND/OR logic so that 'Require' rules could be applied in ways that were previously not possible. This session will discuss the new auth architecture of Apache 2.2 and peek into the future of authorization.
+
+### TH6: Content Transformation with Apache: Filters and Proxies <a id="th6"></a>
+
+**Speaker:** Nick Kew ( WebThing )  
+**Type:** Session  
+Level: Novice \| Room: Ulster Room
+
+The Apache 2 filter architecture enables content transformation. Combined with the proxy framework, it has led to a new class of applications: the content-transforming proxy. This can serve to adapt the web, e.g.:
+
+- to improve accessibility
+
+- to transform content formats
+
+- to reduce content size for slow mobile devices
+
+Similarly, in a server or reverse proxy, it can publish by collecting and transforming data from internal formats and multiple data sources.
+
+This talk will review the capabilities of Apache, and present examples of content-transforming proxies.
+
+### TH7: Apache Solr, a Full-Text Search Server Based on Lucene <a id="th7"></a>
+
+**Speaker:** Yonik Seeley ( CNET Networks )  
+**Type:** Session  
+Level: Experienced \| Room: Leinster Room
+
+An introduction to Apache Solr, a Lucene based full-text search server, with XML/HTTP interfaces, declarative specification of data types and text analysis with a schema, extensive caching, index replication, and a web admin interface.
+
+Solr is optimized for high volume low latency web traffic and has support for faceted browsing and dynamic results grouping.
+
+### TH8: Agile PHP Testing <a id="th8"></a>
+
+**Speaker:** Chris Shiflett ( OmniTI )  
+**Type:** Session  
+Level: Experienced \| Room: Lansdowne Room
+
+Most PHP testing frameworks don’t seem to follow the "PHP way" of solving problems as simply and directly as possible. Isn’t there a better way? I think so. You won’t learn a lot of testing theory in this talk - there’s no time for that. Instead, I show you how to get right down to business and test your PHP applications with a simple PHP testing library and some straightforward testing practices.
+
+### TH9: Building a Fast and Rich Web App with PHP 5 <a id="th9"></a>
+
+**Speaker:** Rasmus Lerdorf ( Yahoo Inc. )  
+**Type:** Session  
+Level: Experienced \| Room: Lansdowne Room
+
+PHP has become amazingly popular due to its simple, pragmatic approach to solving the web problem. As the web evolves and users demand even more dynamic web applications, the need for PHP keeps growing. People want richer web applications, they want AJAX, JSON and client-side magic to turn what used to be a series of linked pages into something resembling a desktop application.
+
+In this talk Rasmus will cover the basic building blocks PHP 5 provides for building
+
+rich web applications and show how to use these features to build a very rich and
+
+very fast web app.
+
+### TH10: Troubleshooting Apache configurations <a id="th10"></a>
+
+**Speaker:** Mads Toftum  
+**Type:** Session  
+Level: Novice \| Room: Ulster Room
+
+Common configuration errors and how to track them down. A set of often used techniques that will help you to get your server up and running as soon as possible. Where should you start looking in case of an error, and how do you get the information you need to determine what went wrong.
+
+### TH11: Building Highly Available Multi-Tier Applications <a id="th11"></a>
+
+**Speaker:** Emmanuel Cecchet ( Continuent )  
+**Type:** Session  
+Level: Experienced \| Room: Munster Room
+
+In web application the database usually becomes the performance bottleneck and a single point of failure. In this talk we will show how to build end-to-end highly available multi-tier web applications using Sequoia 
+
+http://sequoia.continuent.org
+
+ with Apache HTTP web server, Tomcat, Geronimo and Derby. Sequoia provides database clustering techniques for both JDBC and ODBC clients. We will also introduce the new Apache-licensed Appia group communication library 
+
+http://appia.continuent.org
+
+ which can be used to cluster any tier in a highly available system.
+
+### TH12: 5 Easy Ways to Breath AJAX Life Into an Existing Application <a id="th12"></a>
+
+**Speaker:** Michael Peters ( Plus Three, LP )  
+**Type:** Session  
+Level: Experienced \| Room: Leinster Room
+
+With all the buzz about AJAX and rich user interfaces on the web, does
+
+your current project feel left out? Is your project being overlooked
+
+because of the flash of your competitors? Is it too late in the game to
+
+play catch-up? Are you worried that your project can't use AJAX
+
+techniques because your clients use Stone Age browsers?
+
+This presentation will look at 5 Simple and Backwards compatible ways to add some AJAX enhancements to an existing application without having to do a major overhaul and without forcing your users to upgrade their browsers. To show that these techniques work in real life we examine recent work done on Krang 
+
+http://krang.sourceforge.net
+
+, an Open Source CMS, using the Prototype and Script.aculo.us Javascript libraries. Krang is used in several large corporate organizations with required legacy browser support. This does not stop users with modern browsers from having a modern experience.
+
+Not only will your users' experience be enhanced but your application will run faster and use less bandwidth. And it’s easier than you think.
+
+### TH13: PHP 6 & Unicode: The Tower of Babel - Next Generation <a id="th13"></a>
+
+**Speaker:** Andrei Zmievski ( Yahoo! Inc. )  
+**Type:** Session  
+Level: Novice \| Room: Lansdowne Room
+
+Native Unicode support is the main feature in the upcoming PHP 6. Come to this session and find out what this
+
+means for you and how you can take advantage of it.
+
+This talk will provide an overview of the most salient features of the Unicode support and illustrate the new
+
+internationalization features with a variety of demos on topics such as:
+
+ * Character set conversion
+
+ * Text boundary analysis
+
+ * Working with international dates and calendars
+
+ * Transliteration and text normalization
+
+ * Working with character sets and properties
+
+### TH14: Provide and Consume: PHP Web Services <a id="th14"></a>
+
+**Speaker:** Christian Wenz ( Hauser & Wenz )  
+**Type:** Session  
+Level: Novice \| Room: Lansdowne Room
+
+PHP manages to be used both by hobbyists, small businesses, and large enterprises. These groups are all using Web Services, but with different needs and questions. (Almost) all of them will be answered in this session, including providing and consuming web services, auto-generating WSDL, and so on.
+
+### TH15: Apps made easy with Zend Framework <a id="th15"></a>
+
+**Speaker:** John Coggeshall ( Zend Technologies )  
+**Type:** Session  
+Level: Experienced \| Room: Lansdowne Room
+
+The Zend Framework is an open source project backed by some of the more powerful companies on the Internet today, from Big Blue to Oracle. Lead by the experts at Zend, the Framework is quickly becoming the de facto standard platform for building enterprise class applications. Join John Coggeshall, Sr. Technical Consultant at Zend and Architect of the PayPal SDK for PHP, as he introduces you to this powerful new Framework for Enterprise PHP development.
+
+### TH16: PHP Meets WS-* <a id="th16"></a>
+
+**Speaker:** Nabeel Yoosuf ( WSO2 ); Damitha Kumarage ( WSO2 )  
+**Type:** Session  
+Level: Novice \| Room: Lansdowne Room
+
+PHP Axis2 Extension, an enterprise SOAP engine for PHP, combines the simplicity of PHP and the power of Apache Axis2 to consume and provide Web services in PHP. The next generation SOAP extension is positioned to meet quality of service requirements such as security, reliable messaging etc. making use of the features of the Axis2 SOAP engine. Development is almost completed to provide the core runtime functionality. This talk gives an overview of the features and the architecture of the PHP Axis2 extension and demonstrates different approaches of consuming and providing web services in PHP.
+
+### TH17: Integrating AJAX and JSF and its Usage inside Apache MyFaces <a id="th17"></a>
+
+**Speaker:** Gerald Müllan ( Irian Solutions GmbH ); Matthias Weßendorf ( Oracle Deutschland GmbH )  
+**Type:** Session  
+Level: Experienced \| Room: Leinster Room
+
+AJAX (Asynchronous JavaScript and XML) is a new, very interactive and dynamic techonology to build web applications. With AJAX, you load only parts of a page upon a request and leave the other parts of the page unchanged. This session covers the basics of AJAX and its inclusion in JavaServer Faces. It goes on demonstrating the AJAX components Apache MyFaces brings along and explains how to use them in highly interactive web applications. Finally, it outlines the technology to build your own AJAX components for JSF and Apache MyFaces.
+
+### TH18: From CGI to mod_perl 2.0, Fast! <a id="th18"></a>
+
+**Speaker:** Philippe M. Chiasson ( ActiveState )  
+**Type:** Session  
+Level: Novice \| Room: Munster Room
+
+This session will give Perl CGI writers a crash course in porting existing CGI code to mod_perl-2.0. Learn about the benefits of mod_perl vs. plain CGI scripts. Discover the differences and peculiarities of Perl code running under mod_perl. See the various ways in which CGI scripts can be made to run under mod_perl as well as the multiple new kinds of runtime-errors and common conversion pitfalls. Hear about ModPerl::Registry and ModPerl::PerlRun, 2 CGI accelerating modules. See how ab (?) can be used to quickly measure speed improvements.
+
+### TH19: mod_perl for Speed Freaks! <a id="th19"></a>
+
+**Speaker:** Philippe M. Chiasson ( ActiveState )  
+**Type:** Session  
+Level: Novice \| Room: Munster Room
+
+This session will provide mod_perl users with various ways to
+
+identify and solve performance problems with mod_perl 2.0
+
+application code. Covering a variety of tips and techniques including:
+
+persistent DB connections, cached DBI statements, reducing memory usage by
+
+deploying shared memory, module preloading techniques, avoiding
+
+importing of variables and global variables in general, forking and
+
+subprocess overhead, memory leakages detection and prevention,
+
+tuning Apache configuration directives for best performance by
+
+benchmarking the scripts, object method calls vs. functions, sending
+
+compressed HTML, performance of print calls and buffer flushing.
+
+### TH20: Is the Apache Directory Server the new challenger to FDS and Open LDAP? <a id="th20"></a>
+
+**Speaker:** Emmanuel Lecharny ( IKTEK )  
+**Type:** Session  
+Level: Experienced \| Room: Munster Room
+
+Learn the advantages of ADS compared to other OSS LDAP servers. Coded in JAVA, ADS is a standalone server that can also be embedded into other products such as Geronimo. All of this makes ADS a flexible and powerful server with high-level features and great performance. The first part of the presentation will provide you with an overview of the advantages of using ADS instead of other OSS LDAP servers. The second part will focus on comparing the performance level of the three products.
+
+### TH21: No dark Magic - Byte Code engineering in the Real World <a id="th21"></a>
+
+**Speaker:** Torsten Curdt  
+**Type:** Session  
+Level: Experienced \| Room: Munster Room
+
+Often byte code engineering is perceived as "black magic" and considered too low level. This session will not bore you with all the details of the JVM specification but provide you with a practical overview of how this byte code "swizzling" can be used in the real world instead. Several projects have sucessfully leveraged this technique to achieve some amazing things (e.g. AOP). This session will go through some of these examples and try to outline the differences between the two major libraries (BCEL and ASM). Maybe your next project can then benefit from some of this "magic".
+
+### TH22: Garbage Collection tuning for Java Server Processes <a id="th22"></a>
+
+**Speaker:** Danny Angus ( Student Loans Company Ltd. )  
+**Type:** Session  
+Level: Experienced \| Room: Ulster Room
+
+(To be)? based on a smaller presentation (attached) made to communicate lessons learned at the UK's Student Loans Company the author, who is also an ASF member, will bring together a number of techniques and insight gained in the wild for monitoring, predicting and tuning memory management in the Sun Java runtime. It contains real world examples, explanations of what some of the theory means in terms practitioners can understand, examination of the options including the "unsupported" features, and offers strategies for tackling issues in the wild.
+
+### TH23: Apache MyFaces - Open Source Java Server Faces <a id="th23"></a>
+
+**Speaker:** Matthias Weßendorf ( Oracle Deutschland GmbH ); Gerald Müllan ( Irian Solutions GmbH ); Mario Ivankovits ( OPS EDV Gmbh )  
+**Type:** Session  
+Level: Novice \| Room: Leinster Room
+
+JSF (JavaServer Faces) is now a well-known and widely accepted standard in the J2EE landscape. JSF is introduced with a discussion of what it is and how it works. You will understand both why we have JSF and how it works. We cover the Apache MyFaces implementation of JSF and some of the really cool extras you get from using MyFaces. These extras are fileupload, tree, Tiles support, calendar, scrollable and sortable table and custom validators, to name only a few. Since JSF is not bound to the servlet world, you’ll see how to use MyFaces applications inside of a JSR 168 portlet container.
+
+### TH24: Intellectual Property Law: Fundamentals <a id="th24"></a>
+
+**Speaker:** Cliff Schmidt  
+**Type:** Session  
+Room: O´Connell Room
+
+Basics of international copyright and patent laws, with a focus on U.S. laws, but also addressing European laws and the Berne Convention.  Talk will briefly address derivative and collective works (see "Advanced IP Law" talk for deeper discussion).
+
+### TH25: Overview of Open Source Licenses <a id="th25"></a>
+
+**Speaker:** Cliff Schmidt  
+**Type:** Session  
+Room: O´Connell Room
+
+Review of the Open Source Definition and a comparison and contrast of the dozen most significant open source licenses (see "License Reviews" talk for deeper review of five of these licenses).
+
+### TH26: Advanced IP Law and Best Practices of Open Source Projects <a id="th26"></a>
+
+**Speaker:** Cliff Schmidt  
+**Type:** Session  
+Room: O´Connell Room
+
+Detailed discussion of derivative/collective works, fair use, dynamic linking and interface case law, and how these issues are addressed in contribution and distribution policies by leading open source organizations, such as the Apache Software Foundation and the Eclipse Foundation.
+
+### TH27: License Reviews: Apache, GPL/LGPL, EPL, and CeCILL <a id="th27"></a>
+
+**Speaker:** Cliff Schmidt  
+**Type:** Session  
+Room: O´Connell Room
+
+In-depth review of five significant open source licenses showing a variety of conditions and approaches.
+
+## Friday, June 30
+
+### FR1: Scaling httpd 2.x to 50,000 Concurrent Downloads <a id="fr1"></a>
+
+**Speaker:** Colm MacCarthaigh ( HEAnet )  
+**Type:** Session  
+Level: Experienced \| Room: Leinster Room
+
+Updating on last years presentation, this session is an introduction to httpd ultra-scalability and benchmarking. Covering new developments such as pluggable IO schedulers on Linux, even more efficient and streamlined zero-copy performance and the new graceful-stop functionality, this session will show you how to get absolutely the most performance from httpd 2.2.
+
+### FR2: The Apache DBD Framework: a Foundation for Truly Scalable LAMP <a id="fr2"></a>
+
+**Speaker:** Nick Kew ( WebThing )  
+**Type:** Session  
+Level: Experienced \| Room: Leinster Room
+
+The DBD framework in Apache provides unified bindings for SQL databases. Instead of each module (PHP, Perl, Authentication, MyCustomApp, etc.) managing its own connections, Apache manages a pool of database connections. Even when there’s only one database application, connection pooling is a major improvement in efficiency compared to classic LAMP.
+
+This talk will introduce the DBD architecture, and summarise the APIs. It will point developers in the right direction for using the framework in their work, and will briefly explain how to add support for a new backend database.
+
+### FR3: Apache Performance Tuning Part 1: Scaling Up <a id="fr3"></a>
+
+**Speaker:** Sander Temme  
+**Type:** Session  
+Level: Novice \| Room: Leinster Room
+
+The Apache HTTP Server powers some of the busiest sites in the world, so when your web site takes off and becomes popular, you’re in good hands when you use Apache. This session covers tuning the Apache HTTP Server for performance. We will discuss server performance monitoring and benchmarking. Then we will cover configuration options that affect performance, system sizing and operating system tuning. Finally, we will discuss caching dynamic content with mod_cache.
+
+### FR4: Apache Performance Tuning Part 2: Scaling Out <a id="fr4"></a>
+
+**Speaker:** Sander Temme  
+**Type:** Session  
+Level: Novice \| Room: Leinster Room
+
+As your web site grows in popularity, you will get to the point when one server doesn’t cut it anymore. You need to add more boxes, and this session discusses several approaches to scaling out. We will cover webserver load balancing, SSL offload and separating application tiers. We will also discuss how to configure the Apache HTTP Server to front Apache Tomcat servers and how to load balance between Tomcat servers. Finally, we will deal with Java VM and database tuning.
+
+### FR5: Beyond Unit Testing <a id="fr5"></a>
+
+**Speaker:** Steve Loughran ( HP Laboratories ); Julio Guijarro ( HP Laboratories )  
+**Type:** Session  
+Level: Experienced \| Room: Ulster Room
+
+All modern applications have two things in common:
+
+They are distributed applications, and they all need to be tested.
+
+This talk looks at what can be done on top of JUnit 3.x. 
+
+Areas of interest will include installation testing, functional testing, 
+
+interoperability testing, test choreography, and testing large-scale 
+
+and distributed systems. 
+
+On the way, database setup, the black-hole of GUI testing, XML
+
+validation, and other problems will be examined.
+
+### FR6: Maven in the Wild: An introduction to Maven <a id="fr6"></a>
+
+**Speaker:** Jason van Zyl ( Mergere )  
+**Type:** Session  
+Level: Novice \| Room: Ulster Room
+
+This session provides an overview of Maven, a discussion of Maven’s principles, what Maven can provide for your development team and the benefits of using Maven. 
+
+This session will be a balance of theory and live demonstration starting with a description of Maven’s powerful project object model (POM) and show how the use of POM alleviates many of the traditional burdens in software development. By the end of this session you will have gained enough familiarity with Maven to create, build, and manage your own projects with Maven.
+
+### FR7: Apache 2 On Windows <a id="fr7"></a>
+
+**Speaker:** William A Rowe Jr ( Covalent Technologies )  
+**Type:** Session  
+Level: Novice \| Room: Leinster Room
+
+Apache 2 was the first version of the Apache HTTP Server designed to coexist happily in Windows and Unix-flavored operating systems. This session introduces users to run the Windows flavor of Apache and answers questions such as: How to install, then tune and secure the newest Apache 2.2 on Windows? How do Windows Services differ from Unix daemons? How to configure CGI, ISAPI, ASP and PHP on Apache Windows? Finally, this session presents the most common pitfalls encountered on Windows, and shows how to recover.
+
+### FR8: Cosmo Sharing Server and Calendar Standards (CalDAV) <a id="fr8"></a>
+
+**Speaker:** Lisa Dusseault ( OSAF )  
+**Type:** Session  
+Level: Experienced \| Room: Ulster Room
+
+Cosmo is both, OSAF’s general sharing server and a standards-compliant CalDAV calendar access server. Cosmo uses Jackrabbit, an Apache Incubator project, and other Apache components. This session explains how Cosmo works and how it communicates with clients like Chandler, Sunbird, and feed parsers, as well as with a WebUI. Also covered: IETF calendar standards, calendar interoperability, and related application standards development, status and plans.
+
+### FR9: Jakarta Commons - don't reinvent the wheel <a id="fr9"></a>
+
+**Speaker:** Torsten Curdt  
+**Type:** Session  
+Level: Novice \| Room: Ulster Room
+
+Many projects use at least some of them - the Jakarta Commons libraries. Small reusable libraries simplifying the day-to-day work of thousands of java programmers. But over time the jakarta commons project has grown and the number of components makes it harder and harder to keep track. This session will try to give an overview of the components available and how the Jakarta Commons community is organized.
+
+### FR10: Using JAVA in Services and Daemons <a id="fr10"></a>
+
+**Speaker:** Jean-Frederic Clere  
+**Type:** Session  
+Level: Experienced \| Room: Ulster Room
+
+Since its creation the JAVA programming language evolved and is now used in
+
+all performant server applications. Those applications often need to start
+
+with the machine. They start in privileged mode and then run in unprivileged mode. They also need to be stopped in a controlled way.
+
+Daemon is a small application that provides these feature and allows any JAVA 
+
+application to run as a Unix daemon or a windows service.
+
+Well-known applications like Tomcat uses it when started as service or daemon.
+
+### FR11: Scalable Group Communication for Heterogeneous Clusters <a id="fr11"></a>
+
+**Speaker:** Filip Hanik ( OS Group LLC/Covalent )  
+**Type:** Session  
+Level: Experienced \| Room: Munster Room
+
+Many group communication modules are built for a uniform communication model. In some cluster implementations this is often not the best solution to achieve the performance and scalability that is needed in heterogeneous clusters.
+
+This presentation will introduce a Tomcat module, nicknamed Apache Tribes, which has addressed the need to support messaging with different attributes per message and will be used in the next version of Tomcat Clustering.
+
+### FR12: Getting everything out of Apache Derby Database <a id="fr12"></a>
+
+**Speaker:** Satheesh Bandaram ( IBM Corp. )  
+**Type:** Session  
+Level: Experienced \| Room: Munster Room
+
+This presentation will highlight performance tuning issues that can significantly affect how your Apache Derby based system performs. Tips and tricks that will help you to avoid performance traps and get you maximum benefit out of the system will be presented. Attend this session to learn how simple yet often overlooked factors such as caching, locking, indexing, among others, can be tuned to alleviate common performance issues. Learn more about what kind of queries perform well in Derby and what are known weaknesses. Learn to decipher Derby optimizer plans and see how query rewrite improves.
+
+### FR13: Apache Harmony: Implementing Java SE in Open Source <a id="fr13"></a>
+
+**Speaker:** Geir Magnusson Jr  
+**Type:** Session  
+Level: Experienced \| Room: Munster Room
+
+The Apache Harmony project is building a compatible implementation of the Java SE platform. Founded with the intent of collaborating with other FLOSS Java SE communities the project has two primary goals: 
+
+- to create a full implementation of Java SE including JVM, class library and tools
+
+- to implement the above by using a modular and component-containing architecture for the JVM and class library
+
+This session will cover the  background of the project and describe the community and technical issues encountered to date, provide a status report, and demonstrate the current codebase.
+
+### FR14: Apache Geronimo Overview, Roadmap and Positioning <a id="fr14"></a>
+
+**Speaker:** Matt Hogstrom  
+**Type:** Session  
+Level: Experienced \| Room: Munster Room
+
+This session covers an overview of the Apache Geronimo server. This overview includes an architectural survey of the server which will show how the Geronimo server is put together as well as how other Open Source projects are included to create a fully functional J2EE server. We will also discuss the roadmap for Geronimo going forward as a server that supports a variety of deployments which include only the runtime components needed for their application. Finally, we will explore where users can position Geronimo today and in the future on the basis of the features current and planned.
+
+### FR15: Java Persistence Landscape <a id="fr15"></a>
+
+**Speaker:** Craig Russell  
+**Type:** Session  
+Level: Experienced \| Room: Munster Room
+
+With the release of JDO, Hibernate, TopLink, and EJB3 the landscape for persistence in Java has reached a critical point in history.
+
+It is now an accepted fact that the momentum of persistence in Java is away from container-bound entities and towards POJOs; away from proprietary solutions and towards open source solutions; and yet the choice among implementations remains as confusing as ever.
+
+This talk explores some of the key considerations for choosing a Java technology and an implementation for your persistence needs, focusing on the characteristics of several open source projects.
+
+### FR16: Apache O/R Mappers <a id="fr16"></a>
+
+**Speaker:** Henning Schmiedehausen  
+**Type:** Session  
+Level: Experienced \| Room: Munster Room
+
+With the arrival of Cayenne in the Apache Incubator, the ASF has now five different O/R mapping frameworks: Torque, OJB, iBatis, JDO and Cayenne. This talk introduces all of them and shows their strenghts and weaknesses.
+
+### FR17: Single Source Publishing with Apache Forrest <a id="fr17"></a>
+
+**Speaker:** Ferdinand Soethe  
+**Type:** Session  
+Level: Novice \| Room: Lansdowne Room
+
+Apache Forrest harnesses the power
+
+of Apache Cocoon to build a single
+
+source publishing framework, based on
+
+common standards (xml). It is easy to use and extend to suit a wide variety of
+
+publishing needs.
+
+Learn how to get started with
+
+Forrest in a few easy steps.
+
+Take a closer look at the design
+
+concepts behind Forrest.
+
+See that it can be easy to publish
+
+a single document to very different
+
+target media (Web, print, speech,
+
+presentation slides).
+
+Find out about 'smart' slide
+
+presentions that beat Powerpoint (and even Open Office).
+
+### FR18: Getting started with Apache FOP <a id="fr18"></a>
+
+**Speaker:** Jeremias Märki  
+**Type:** Session  
+Level: Novice \| Room: Lansdowne Room
+
+Apache FOP is the most popular XSL-FO implementation on the market. It is used to create documents in PDF, PostScript and other formats.
+
+This session will give an overview of what Apache FOP can do today. It will show you how to approach integrating FOP into an application best and point to the  existing tools around you that can help you with this task. You will get tips how best to organize the development of your documents/stylesheets, which editors can help you and what their limits are. Furthermore, you'll learn when the use of XSL-FO makes sense and when not.
+
+### FR19: Developing with Apache Lenya 1.4 <a id="fr19"></a>
+
+**Speaker:** Andreas Hartmann ( Wyona AG )  
+**Type:** Session  
+Level: Novice \| Room: Lansdowne Room
+
+The upcoming release 1.4 of the content management framework Apache Lenya introduces some powerful concepts and features to simplify the implementation of custom functionality. The session is directed to developers who are interested in building CMS-centered web applications. It covers the new usecase framework for user interaction, modules, and the new repository API. Basic knowledge of Java and XML is recommended.
+
+### FR20: Portals@Apache: Standards and the Portals Projects <a id="fr20"></a>
+
+**Speaker:** Carsten Ziegeler  
+**Type:** Session  
+Level: Novice \| Room: Lansdowne Room
+
+Two standards for developing portals are currently available: the JSR 168 (Java portlet API) and WSRP (Web Services for remote portlets). This session introduces these standards and shows their potential. The second part of this session presents an overview of several portal related projects at Apache: the Apache Portals Project is hosting most portal related projects like Jetspeed, Pluto, WSRP4J, Bridges - but of course other projects like Cocoon or Struts are included as well. You will get an overview helping you in choosing the best Apache open source solution for your portal project.
+
+### FR21: Best Practices for Apache Cocoon <a id="fr21"></a>
+
+**Speaker:** Carsten Ziegeler  
+**Type:** Session  
+Level: Novice \| Room: Lansdowne Room
+
+This session gives an overview of the Apache Cocoon web application framework. It demonstrates how to build complex web applications from the ground, but also covers the handling of the application flow and the creation of complex forms. The session also discusses important topics like managing and structuring your project.
+
+### FR22: Portlets with Python: Dynamic Languages using Portals Bridges <a id="fr22"></a>
+
+**Speaker:** Santiago Gala ( Universidad Francisco de Vitoria )  
+**Type:** Session  
+Level: Novice \| Room: Leinster Room
+
+Portlets bridges enable the use of legacy CGI scripts as portlets as well as the use of other languages than Java to interact with the portal server. The python bridge uses python to get tight python-java integration and includes python modules that enable writing process oriented portlets in a rather intuitive way. With python generators, the programmer can abstract away the request-response cycle of HTTP, and get a more intuitive flow of control for webapps.
+
+### FR23: Introduction to WebDAV <a id="fr23"></a>
+
+**Speaker:** Rich Bowen ( Asbury College )  
+**Type:** Session  
+Level: Experienced \| Room: Ulster Room
+
+WebDAV is like a network file share running on your Apache web server.
+
+You'll learn how to install, configure, and use mod_dav. DAV can be used as an FTP replacement, as a networked file server, or as part of calendaring with iCal.
+
+### FR24: PHP and MySQL Best Practices 2.0 <a id="fr24"></a>
+
+**Speaker:** Laura Thomson ( OmniTI )  
+**Type:** Session  
+Level: Experienced \| Room: Lansdowne Room
+
+In this session attendees will learn techniques for creating robust, maintainable, scalable PHP and MySQL applications on top of Apache.  In this 2.0 version of the tutorial I'll specifically look at the challenges of applying these principles in the Web 2.0 sphere.  Topics include best practice architectures for PHP and MySQL web apps, managing legacy applications and maintaining code, and testing and debugging in the Web 2.0 environment.  Attendees should walk away with a better understanding of engineering web applications.
+
+## Business Track
+
+| A new business track has been added to ApacheCon Europe this year, which focuses on how to make money from your Open Source projects. This track will be especially appealing to Management — CIOs, CTOs, project managers and others in the decision-making chain—who need to understand the considerations behind doing business with Open Source technologies. The Business Track at ApacheCon Europe 2006 offers two full days of sessions and tutorials that can be booked separately. |  |
+
+The descriptions of the six Business Track sessions (BTS1 to BTS6) were not archived. Their titles and speakers:
+
+- <a id="bts1"></a>**BTS1**: Breaking Through the Noise: Visibility for your Open Source Project (Sally Khudairi)
+- <a id="bts2"></a>**BTS2**: Apache: When the Code Just isn’t Enough (Brian W. Fitzpatrick)
+- <a id="bts3"></a>**BTS3**: Your Open Source Strategy Sucks! (Gianugo Rabellino)
+- <a id="bts4"></a>**BTS4**: Open Source Project Tools for Corporate Projects? (Bertrand Delacretaz)
+- <a id="bts5"></a>**BTS5**: Challenges of Corporate Involvement in Open Source (Danese Cooper)
+- <a id="bts6"></a>**BTS6**: Ubuntu: Improving Collaboration in the Free Software World (Mark Shuttleworth)
