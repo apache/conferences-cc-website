@@ -1,0 +1,31 @@
+title: Program
+template: page-event-default
+ref: apachecon-asia-2006
+
+## Conference
+
+| Time | Tue Aug 15, Track 1 | Tue Aug 15, Track 2 | Wed Aug 16, Track 1 | Wed Aug 16, Track 2 |
+|---|---|---|---|---|
+| 8:30-9:00am | Opening (both tracks) | | | |
+| 9:00-10:00am | Keynote: Ken Coar (both tracks) | | The World is Flat in Apache (both tracks) | |
+| 10:00-10:15am | BREAK | | BREAK | |
+| 10:15-11:15am | Apache Synapse ESB | AJAX and PHP | Practical Guide to Apache Axis2 | Inside Apache Geronimo 1.1 - What makes it special? |
+| 11:30-12:30pm | Identity-Enabling Your Applications | Building Highly Available Web Applications | BSF4Rexx: Camouflaging Java | Embedding Axis2/C in Your Application |
+| 12:30-1:30pm | LUNCH | | LUNCH | |
+| 1:30-2:30pm | AJAX in Apache MyFaces | Apache O/R Mappers | Portlets with Python: dynamic languages using portals bridges | Introduction to MINA |
+| 2:45-3:45pm | Antlibs - specifying custom tasks for apache ant | WebDAV | Using Velocity, XML and XSLT to develop a portable, efficient rule engine | Enhanced Single Sign-On |
+| 3:45-4:00pm | BREAK | | BREAK | |
+| 4:00-5:00pm | Lightning Talks (both tracks) | | Panel: Apache & Asia: Bridging the Gap (both tracks) | |
+| 5:00-6:00pm | | | Closing & Awards (both tracks) | |
+| 6:00-10:00pm | BOFs (both tracks) | | | |
+
+A cell marked "(both tracks)" spans both columns in the original grid. The original shows "Keynote: Ken Coar" under Tuesday and "The World is Flat in Apache" under Wednesday at 9:00am; these are most likely one keynote and its title, split across two cells by mistake.
+
+## Tutorials (Thursday, August 17)
+
+| Time | Track 1 | Track 2 | Track 3 | Track 4 |
+|---|---|---|---|---|
+| 8:30-9:00am | Opening (all tracks) | | | |
+| 9:00-12.00pm | Introduction to the Apache Web Server | Building Enterprise applications with Axis2 | Groovy and Grails Tutorial | JSF and Apache MyFaces in Action |
+| 12:00-1:00pm | Lunch (all tracks) | | | |
+| 1:00-4:00pm | Lightning Talks | Portlet development with JSR-168, Apache pluto and jetspeed | Securing J2EE Applications in Apache Geronimo | Web Application Security Bootcamp |

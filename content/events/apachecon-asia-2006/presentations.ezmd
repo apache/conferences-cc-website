@@ -1,0 +1,18 @@
+title: Presentations
+template: page-event-default
+ref: apachecon-asia-2006
+
+- [[]Building Highly Available Web Applications](/slides/asia-2006/2006-08-15_Cecchet_ApacheConAsia2006.ppt)
+- [[]antlibs-presentation](/slides/asia-2006/antlibs-presentation.zip)
+- [[]Apache Synapse ESB](/slides/asia-2006/Apache_Synapse_ESB.ppt)
+- [[]Inside Apache Geronimo 1.1 - What makes it special?](/slides/asia-2006/ApacheCon2006.ppt)
+- [[]Embedding Axis2/C in Your Application](/slides/asia-2006/ApacheCon_Asia_Axis2C.odp)
+- [[]BSF4Rexx: Camouflaging Java](/slides/asia-2006/ApacheConAsia2006-08-16-Flatscher-BSF4Rexx.pdf) :: [[]Code](/slides/asia-2006/ApacheConAsia2006-Flatscher-BSF4Rexx-Code.zip)
+- [[]Ajax in Apache MyFaces](/slides/asia-2006/ApacheConAsia2006_Ajax_in_Apache_MyFaces.pdf)
+- [[]JSF and Apache MyFaces in Action](/slides/asia-2006/ApacheConAsia2006_MyFaces_Tutorial.pdf)
+- [[]JAJAX and PHP](/slides/asia-2006/ApacheConAsia2006-AJAX.pdf)
+- [[]Web Application Security Bootcamp](/slides/asia-2006/ApacheConAsia2006-WebApplicationSecurity.pdf)
+- [[]Rule Engine based on Velocity, XML and XSLT technologies](/slides/asia-2006/ApacheCon-handout_omprakash.zip)
+- [[]Groovy And Grails](/slides/asia-2006/GroovyGrailsTutorial.pdf)
+- [[]Introduction to MINA](/slides/asia-2006/Introduction_to_MINA_-_Trustin_Lee.zip)
+- [[]Axis2 tutorial](/slides/asia-2006/Axis2_tutorial.ppt)
