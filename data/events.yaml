@@ -416,13 +416,14 @@ events:
   - name: ApacheCon EU 2006
     nav:
     ref: apachecon-eu-2006
-    href: http://archive.apachecon.com/2006/EU/
+    href: /events/apachecon-eu-2006
     registrationHref:
     startDate: 2006-06-26
     endDate: 2006-06-30
     displayDate: June 26-30, 2006
     year: 2006
     location: Dublin, Ireland
+    image: /images/events/event-card-apachecon-eu-2006.webp
   - name: ApacheCon US 2005
     nav:
     ref: apachecon-us-2005

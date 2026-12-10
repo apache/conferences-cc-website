@@ -1,0 +1,63 @@
+title: ApacheCon Europe 2006 Presentations
+template: page-event-default
+ref: apachecon-eu-2006
+
+Slide decks that were published on the original site, as zip files. Most zips hold PowerPoint, OpenOffice or PDF files. Each deck is matched to its session by the speaker's name in the file name.
+
+| Session | Speaker | Download |
+|---|---|---|
+| [[]TH22: Garbage Collection tuning for Java Server Processes](sessions#th22) | Danny Angus | [[]angus_GarbageCollection.zip](/slides/eu-2006/angus_GarbageCollection.zip) (0.2 MB zip) |
+| [[]TH1: Introduction to mod_rewrite](sessions#th1) | Rich Bowen | [[]bowen-mod-rewrite.zip](/slides/eu-2006/bowen-mod-rewrite.zip) (1.5 MB zip) |
+| [[]WE13: Simplifying SOA Applications with Apache Tuscany](sessions#we13) | Jeremy Boynes | [[]boynes-tuscany.zip](/slides/eu-2006/boynes-tuscany.zip) (0.1 MB zip) |
+| Keynote: Atlas (Robert Burke) | Robert Burke | [[]burke_atlas.zip](/slides/eu-2006/burke_atlas.zip) (0.0 MB zip) |
+| [[]TH11: Building Highly Available Multi-Tier Applications](sessions#th11) | Emmanuel Cecchet | [[]cecchet_ApacheCon2006.zip](/slides/eu-2006/cecchet_ApacheCon2006.zip) (2.3 MB zip) |
+| [[]TH18: From CGI to mod_perl 2.0, Fast!](sessions#th18) | Philippe M. Chiasson | [[]chiasson_mod_perl-2.0-from-cgi-fast.zip](/slides/eu-2006/chiasson_mod_perl-2.0-from-cgi-fast.zip) (0.5 MB zip) |
+| [[]TH19: mod_perl for Speed Freaks!](sessions#th19) | Philippe M. Chiasson | [[]chiasson_mod_perl-2.0-speed-freaks.zip](/slides/eu-2006/chiasson_mod_perl-2.0-speed-freaks.zip) (0.8 MB zip) |
+| [[]WE12: REST in peace with WebServices](sessions#we12) | Eran Chinthaka, Samisa Abeysinghe | [[]chinthaka_ApacheCon2006.zip](/slides/eu-2006/chinthaka_ApacheCon2006.zip) (0.4 MB zip) |
+| [[]FR10: Using JAVA in Services and Daemons](sessions#fr10) | Jean-Frederic Clere | [[]clere_daemon.zip](/slides/eu-2006/clere_daemon.zip) (0.2 MB zip) |
+| [[]TH21: No dark Magic - Byte Code engineering in the Real World](sessions#th21) | Torsten Curdt | [[]curdt_bytecode.zip](/slides/eu-2006/curdt_bytecode.zip) (3.4 MB zip) |
+| [[]FR9: Jakarta Commons - don't reinvent the wheel](sessions#fr9) | Torsten Curdt | [[]curdt_commons.zip](/slides/eu-2006/curdt_commons.zip) (2.1 MB zip) |
+| [[]BTS4: Open Source Project Tools for Corporate Projects?](sessions#bts4) | Bertrand Delacretaz | [[]delacretaz-open-source-project-tools.zip](/slides/eu-2006/delacretaz-open-source-project-tools.zip) (4.7 MB zip) |
+| [[]FR8: Cosmo Sharing Server and Calendar Standards (CalDAV)](sessions#fr8) | Lisa Dusseault | [[]dusseault-cosmo-sharing-server-and-calendar-standards.zip](/slides/eu-2006/dusseault-cosmo-sharing-server-and-calendar-standards.zip) (8.3 MB zip) |
+| [[]WE1: Behind the Scenes of the Apache Software Foundation (Part 1)](sessions#we1) | Lars Eilebrecht, Cliff Schmidt | [[]eilebrecht_apachecon2006eu-asf-intro-slides.zip](/slides/eu-2006/eilebrecht_apachecon2006eu-asf-intro-slides.zip) (0.7 MB zip) |
+| [[]WE7: Apache Synapse - A Web Services ESB](sessions#we7) | Paul Fremantle, Asankha Perera | [[]fremantle-apache-synapse.zip](/slides/eu-2006/fremantle-apache-synapse.zip) (0.3 MB zip) |
+| [[]FR22: Portlets with Python: Dynamic Languages using Portals Bridges](sessions#fr22) | Santiago Gala | [[]gala_PyPortlets.zip](/slides/eu-2006/gala_PyPortlets.zip) (0.1 MB zip) |
+| [[]WE18: The Future of OSGi and Felix at Apache](sessions#we18) | Richard Hall | [[]hall-future-of-osgi-and-felix-at-apache.zip](/slides/eu-2006/hall-future-of-osgi-and-felix-at-apache.zip) (0.1 MB zip) |
+| [[]WE6: JSR 277, 291 and OSGi, Oh My! - OSGi and Java Modularity](sessions#we6) | Richard Hall | [[]hall_osgi.zip](/slides/eu-2006/hall_osgi.zip) (0.6 MB zip) |
+| [[]FR11: Scalable Group Communication for Heterogeneous Clusters](sessions#fr11) | Filip Hanik | [[]hanik_ScalableGroupComm.zip](/slides/eu-2006/hanik_ScalableGroupComm.zip) (0.2 MB zip) |
+| [[]FR19: Developing with Apache Lenya 1.4](sessions#fr19) | Andreas Hartmann | [[]hartmann-apache-lenya.zip](/slides/eu-2006/hartmann-apache-lenya.zip) (0.9 MB zip) |
+| [[]WE14: Reliable web services with Apache Sandesha2](sessions#we14) | Chamikara Jayalath | [[]jayalath_sandesha2.zip](/slides/eu-2006/jayalath_sandesha2.zip) (0.5 MB zip) |
+| [[]WE5: Apache Roller: an Open Source Java Blog Server](sessions#we5) | Dave Johnson | [[]johnson_Roller.zip](/slides/eu-2006/johnson_Roller.zip) (1.4 MB zip) |
+| [[]WE11: Apache Woden WSDL 2.0 Processor](sessions#we11) | John Kaputin | [[]kaputin_WodenWSDL2Processor.zip](/slides/eu-2006/kaputin_WodenWSDL2Processor.zip) (0.8 MB zip) |
+| [[]FR2: The Apache DBD Framework: a Foundation for Truly Scalable LAMP](sessions#fr2) | Nick Kew | [[]kew_dbd.zip](/slides/eu-2006/kew_dbd.zip) (0.2 MB zip) |
+| [[]TH6: Content Transformation with Apache: Filters and Proxies](sessions#th6) | Nick Kew | [[]kew_filter.zip](/slides/eu-2006/kew_filter.zip) (0.3 MB zip) |
+| [[]BTS1: Breaking Through the Noise: Visibility for your Open Source Project](sessions#bts1) | Sally Khudairi | [[]khudairi_breaking-noise_sally.zip](/slides/eu-2006/khudairi_breaking-noise_sally.zip) (0.8 MB zip) |
+| [[]TH20: Is the Apache Directory Server the new challenger to FDS and Open LDAP?](sessions#th20) | Emmanuel Lecharny | [[]lecharny_ADS.zip](/slides/eu-2006/lecharny_ADS.zip) (0.5 MB zip) |
+| [[]TH9: Building a Fast and Rich Web App with PHP 5](sessions#th9) | Rasmus Lerdorf | [[]lerdorf-php5.zip](/slides/eu-2006/lerdorf-php5.zip) (0.1 MB zip) |
+| [[]TH3: WebWork and Struts: an Open Source Merger](sessions#th3) | Patrick Lightbody | [[]lightbody_Struts_WebWork.zip](/slides/eu-2006/lightbody_Struts_WebWork.zip) (0.3 MB zip) |
+| [[]FR5: Beyond Unit Testing](sessions#fr5) | Steve Loughran, Julio Guijarro | [[]loughran-beyond-unit-testing.zip](/slides/eu-2006/loughran-beyond-unit-testing.zip) (0.8 MB zip) |
+| [[]FR1: Scaling httpd 2.x to 50,000 Concurrent Downloads](sessions#fr1) | Colm MacCarthaigh | [[]macCarthaigh_scaling-06.zip](/slides/eu-2006/macCarthaigh_scaling-06.zip) (0.5 MB zip) |
+| [[]FR18: Getting started with Apache FOP](sessions#fr18) | Jeremias Märki | [[]maerki_FOP_Getting_Started_Presentation.zip](/slides/eu-2006/maerki_FOP_Getting_Started_Presentation.zip) (1.3 MB zip) |
+| [[]TH17: Integrating AJAX and JSF and its Usage inside Apache MyFaces](sessions#th17) | Gerald Müllan, Matthias Weßendorf | [[]muellan_ajax.zip](/slides/eu-2006/muellan_ajax.zip) (1.0 MB zip) |
+| [[]TH16: PHP Meets WS-*](sessions#th16) | Nabeel Yoosuf, Damitha Kumarage | [[]nabeel_PHP_Axis2.zip](/slides/eu-2006/nabeel_PHP_Axis2.zip) (0.4 MB zip) |
+| [[]WE17: Integrating database legacy and JMS transactions with XMLBeans](sessions#we17) | Pedro Nevado | [[]nevado_xmlbeans.zip](/slides/eu-2006/nevado_xmlbeans.zip) (0.2 MB zip) |
+| [[]TH5: New Modular Authentication Architecture in Apache 2.2 and Beyond](sessions#th5) | Brad Nicholes | [[]nicholes_autharch.zip](/slides/eu-2006/nicholes_autharch.zip) (0.1 MB zip) |
+| [[]TH4: Using LDAP Authentication in Apache 2.2](sessions#th4) | Brad Nicholes | [[]nicholes_authldap.zip](/slides/eu-2006/nicholes_authldap.zip) (0.5 MB zip) |
+| [[]WE19: Using Apache Felix: OSGi best practices](sessions#we19) | Marcel Offermans | [[]offermans_felix.zip](/slides/eu-2006/offermans_felix.zip) (0.4 MB zip) |
+| [[]TH12: 5 Easy Ways to Breath AJAX Life Into an Existing Application](sessions#th12) | Michael Peters | [[]peters_5-AJAX-Tips.zip](/slides/eu-2006/peters_5-AJAX-Tips.zip) (0.3 MB zip) |
+| [[]WE21: Slicing and dicing REST with Apache Cocoon](sessions#we21) | Gianugo Rabellino | [[]rabellino-rest-and-cocoon.zip](/slides/eu-2006/rabellino-rest-and-cocoon.zip) (4.1 MB zip) |
+| [[]WE21: Slicing and dicing REST with Apache Cocoon](sessions#we21) | Gianugo Rabellino | [[]rabellino_RESTandCocoon.zip](/slides/eu-2006/rabellino_RESTandCocoon.zip) (4.1 MB zip) |
+| [[]FR15: Java Persistence Landscape](sessions#fr15) | Craig Russell | [[]russel-JavaPersistence.zip](/slides/eu-2006/russel-JavaPersistence.zip) (0.1 MB zip) |
+| [[]TH24: Intellectual Property Law: Fundamentals](sessions#th24) | Cliff Schmidt | [[]schmidt-legal-tutorial-apacheconeu2006.zip](/slides/eu-2006/schmidt-legal-tutorial-apacheconeu2006.zip) (4.2 MB zip) |
+| [[]FR16: Apache O/R Mappers](sessions#fr16) | Henning Schmiedehausen | [[]schmiedehausen-apache-or-mappers.zip](/slides/eu-2006/schmiedehausen-apache-or-mappers.zip) (0.2 MB zip) |
+| [[]TH7: Apache Solr, a Full-Text Search Server Based on Lucene](sessions#th7) | Yonik Seeley | [[]seeley_Solr.zip](/slides/eu-2006/seeley_Solr.zip) (1.1 MB zip) |
+| [[]BTS6: Ubuntu: Improving Collaboration in the Free Software World](sessions#bts6) | Mark Shuttleworth | [[]shuttleworth-free-software-challenges-2006.zip](/slides/eu-2006/shuttleworth-free-software-challenges-2006.zip) (0.0 MB zip) |
+| [[]FR3: Apache Performance Tuning Part 1: Scaling Up](sessions#fr3) | Sander Temme | [[]temme_FR4_Performance_Up.zip](/slides/eu-2006/temme_FR4_Performance_Up.zip) (0.4 MB zip) |
+| [[]FR4: Apache Performance Tuning Part 2: Scaling Out](sessions#fr4) | Sander Temme | [[]temme_FR5_Performance_Out.zip](/slides/eu-2006/temme_FR5_Performance_Out.zip) (0.2 MB zip) |
+| [[]WE20: Apache 2.2 and mod_proxy_balancer](sessions#we20) | Paul Weinstein | [[]weinstein_lb.zip](/slides/eu-2006/weinstein_lb.zip) (0.1 MB zip) |
+| [[]WE4: Securing Web Access with a Private Certificate Authority](sessions#we4) | Paul Weinstein | [[]weinstein_pca.zip](/slides/eu-2006/weinstein_pca.zip) (1.3 MB zip) |
+| [[]TH14: Provide and Consume: PHP Web Services](sessions#th14) | Christian Wenz | [[]wenz_PHPWebServices.zip](/slides/eu-2006/wenz_PHPWebServices.zip) (0.2 MB zip) |
+| [[]WE9: New (and Old) Trends in Web Application Security](sessions#we9) | Christian Wenz | [[]wenz_WebSecurityTrends.zip](/slides/eu-2006/wenz_WebSecurityTrends.zip) (0.2 MB zip) |
+| [[]FR21: Best Practices for Apache Cocoon](sessions#fr21) | Carsten Ziegeler | [[]ziegeler_CocoonBestPractices.zip](/slides/eu-2006/ziegeler_CocoonBestPractices.zip) (0.7 MB zip) |
+| [[]FR20: Portals@Apache: Standards and the Portals Projects](sessions#fr20) | Carsten Ziegeler | [[]ziegeler_PortalsApache.zip](/slides/eu-2006/ziegeler_PortalsApache.zip) (0.6 MB zip) |
+| [[]TH13: PHP 6 & Unicode: The Tower of Babel - Next Generation](sessions#th13) | Andrei Zmievski | [[]zmievski_PHP_6.zip](/slides/eu-2006/zmievski_PHP_6.zip) (2.2 MB zip) |
