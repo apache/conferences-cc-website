@@ -478,7 +478,8 @@ events:
   - name: ApacheCon US 2001
     nav:
     ref: apachecon-us-2001
-    href: http://archive.apachecon.com/2001/US/
+    image: /images/events/event-card-apachecon-us-2001.webp
+    href: /events/apachecon-us-2001
     registrationHref:
     startDate: 2001-04-04
     endDate: 2001-04-06

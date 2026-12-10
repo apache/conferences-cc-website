@@ -1,0 +1,38 @@
+title: ApacheCon US 2001
+template: page-event-landing
+ref: apachecon-us-2001
+
+ApacheCon 2001 was held April 4–6, 2001 at the Santa Clara Convention Centre in Santa Clara, California, with the Westin Santa Clara as the headquarters hotel. It was organized by the [[]Apache Software Foundation](http://www.apache.org/) and produced by Camelot Communications. The program combined tutorials, technical sessions, birds-of-a-feather meetings, vendor presentations, and an exhibit hall.
+
+## Keynotes
+
+- **Jon 'maddog' Hall**, executive director of Linux International and a Linux advocate, was the guru keynote speaker.
+- **David Brin**, futurist and science fiction author (*Startide Rising*, *Sundiver*, *Earth*), was the visionary keynote speaker.
+
+The [[]agenda](sessions) also lists keynotes on Wednesday afternoon (*Bill and Larry: Both are right, and both are wrong*), Thursday (*Open Source and the Corporation*), and Friday (*Probing For Quicksand: How We Peer a Bit Ahead, Into Tomorrow's World*).
+
+## Sessions
+
+Sessions ran in parallel across four rooms from Wednesday to Friday. Topics included Apache 2.0, mod\_perl, PHP, Tomcat and Jakarta, Cocoon, WebDAV, SSL and security, and performance tuning. The [[]agenda](sessions) lists every session, and the [[]speakers](speakers) page has speaker bios and the sessions each person presented.
+
+## Exhibition
+
+The [[]exhibitors](expo) included ActiveState, Chili!Soft, Compaq, Covalent Technologies, Eliad, Halcyon Software, IBM, Synop, Thawte, and Zend Technologies.
+
+---
+
+## Archive
+
+- [[]Agenda](sessions)
+- [[]Speakers](speakers)
+- [[]Special Events](special-events)
+- [[]Sponsors](sponsors)
+- [[]Exhibitors](expo)
+- [[]Call for Papers](cfp)
+- [[]Registration](registration)
+- [[]Hotel and Travel](travel)
+- [[]Delegate brochure (PDF)](/slides/us-2001/delegate-brochure.pdf)
+- [[]Speaker book form (PDF)](/slides/us-2001/speaker-book-form.pdf)
+- [[]Original archive site](http://archive.apachecon.com/2001/US/)
+
+---
