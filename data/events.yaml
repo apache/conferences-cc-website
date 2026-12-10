@@ -406,7 +406,8 @@ events:
   - name: ApacheCon Asia 2006
     nav:
     ref: apachecon-asia-2006
-    href: http://archive.apachecon.com/2006/Asia/
+    href: /events/apachecon-asia-2006
+    image: /images/events/event-card-apachecon-asia-2006.webp
     registrationHref:
     startDate: 2006-08-14
     endDate: 2006-08-17
