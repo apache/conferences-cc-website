@@ -1,0 +1,55 @@
+title: ApacheCon US 2006
+template: page-event-landing
+ref: apachecon-us-2006
+
+ApacheCon US 2006 was held at the Hilton Hotel in Austin, Texas, October 9-13, 2006.
+
+The official conference of the Apache Software Foundation, ApacheCon drew ASF Members, innovators, developers, vendors, and users to experience the future of Open Source development, through informal networking, peer discussions, birds-of-a-feather sessions, and social events.
+
+## Keynotes
+
+| Wednesday 9:30 AM | Thursday 11:30 AM | Friday 11:30 AM |
+|---|---|---|
+| ![[]Cliff Stoll](/images/events/apachecon-us-2006/speakers/Cliff-Stoll-72.jpg) | | ![[]Howard Tayler](/images/events/apachecon-us-2006/speakers/howard1-72.jpg) |
+| [[]Cliff Stoll](speakers#stoll) presents: Let's Measure the Speed of Light | [[]Patrick Ball](sessions#KN-02), PhD, CTO and Director, Human Rights Programs, Benetech | [[]Howard Tayler](speakers#tayler), creator of [[]Schlock Mercenary](http://www.schlockmercenary.com/) |
+
+## Special Focus Presenters
+
+- ![[]Brian Behlendorf](/images/events/apachecon-us-2006/speakers/behlendorf.jpg) [[]Brian Behlendorf](speakers#behlendorf), one of the original founders of the Apache Software Foundation and Founder & CTO of CollabNet
+- ![[]Winston Damarillo](/images/events/apachecon-us-2006/speakers/damarillo.jpg) [[]Winston Damarillo](speakers#damarillo), CEO, Simula Labs
+
+## Highlights
+
+- Unparalleled educational opportunities over five days
+- Hugely popular projects: AJAX, Atom, Axis, Cocoon, Databases, Derby, FOP, Geronimo, Jakarta, MySQL, Perl, PHP, Python, SpamAssassin, Tapestry, WebDAV, XSLT, and more
+- Key programming issues: troubleshooting, testing, authentication, performance, and security, as well as momentum-building Apache projects such as Forrest, Maven, MyFaces, Shale, and Portals
+- Enterprise-grade case studies: CNN and Yahoo!, as well as insight on broader initiatives that include Semantic Web, Web Services, and Web 2.0
+- Tomorrow's technologies today: newly launched projects from the Apache Incubator, including Harmony, Roller, Synapse, Trinidad, and Tuscany
+- Expanded Business Track: dedicated presentations, tutorials, and case studies addressing core business, marketing, and legal/licensing issues over three conference days
+- A special sixth track on Open Source Legal & Licensing Issues
+- Technology showcase and "first-looks" of new products
+
+## Conference Snapshot
+
+- October 9-10: In-depth [[]Tutorials](schedule)
+- October 11-13: [[]ApacheCon Expo](exhibitors)
+- October 11-13: Five full tracks of hands-on [[]Sessions](sessions)
+- October 11-13: Expanded [[]Business Track](business-track)
+- October 13: Open Source Legal & Licensing Track (see the [[]Business Track](business-track))
+
+## Archive
+
+- [[]Schedule](schedule)
+- [[]Sessions and Tutorials](sessions)
+- [[]Business Track](business-track)
+- [[]Speakers](speakers)
+- [[]Presentations](presentations)
+- [[]Special Events](special-events)
+- [[]Sponsors](sponsors)
+- [[]Exhibitors](exhibitors)
+- [[]Hotel and Venue](travel)
+- [[]Resources](resources)
+- [[]Press Information](press)
+- [[]Press Release: June 6, 2006](press-release-june6)
+- [[]Press Release: July 26, 2006](press-release-july26)
+- [[]Original archive site](http://archive.apachecon.com/2006/US/)
