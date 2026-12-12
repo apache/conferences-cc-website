@@ -403,6 +403,7 @@ events:
     displayDate: October 9-13, 2006
     year: 2006
     location: Austin, TX
+    image: /images/events/event-card-apachecon-us-2006.webp
   - name: ApacheCon Asia 2006
     nav:
     ref: apachecon-asia-2006
