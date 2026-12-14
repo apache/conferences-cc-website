@@ -1,0 +1,47 @@
+title: Presentations
+template: page-event-default
+ref: apachecon-us-2006
+
+Slides and handouts made available by speakers after the conference.
+
+| Session | Title | Speaker | Slides |
+|---|---|---|---|
+| WE0 | WE0 - Opening Plenary - "State of the Feather" | Sander Striker, President of The Apache Software Foundation | [[]WE01-Sander.pdf](/slides/us-2006/WE01/WE01-Sander.pdf) |
+| WE6 | WE6 - Enterprise Maven | Rod Coffin, Brandon Burk | [[]WE6_-_Enterprise_Maven.ppt](/slides/us-2006/WE6/WE6_-_Enterprise_Maven.ppt) |
+| WE8 | WE8 - Hacking the Apache HTTP Server at Yahoo! | Ryan Troll | [[]WE8_-_Hacking_the_Apache_HTTP_Server_at_Yahoo!.ppt](/slides/us-2006/WE8/WE8_-_Hacking_the_Apache_HTTP_Server_at_Yahoo!.ppt) |
+| WE9 | WE9 - Struts 2.0 | Donald Brown | [[]WE9-struts-2.0.ppt](/slides/us-2006/WE9/WE9-struts-2.0.ppt) |
+| WE13 | WE13 - Apache as a Virus-Scanning Web Proxy | Jeremy Stashewsky | [[]WE13_-_Apache_as_a_Virus-Scanning_Web_Proxy.pdf](/slides/us-2006/WE13/WE13_-_Apache_as_a_Virus-Scanning_Web_Proxy.pdf) |
+| WE14 | WE14 - The Apache Shale Framework | Craig McClanahan, Gary VanMatre | [[]WE14-apachecon-2006-shale.pdf](/slides/us-2006/WE14/WE14-apachecon-2006-shale.pdf) |
+| WE15 | WE15 - Behind the Scenes of the Apache Software Foundation (part 1) | Cliff Schmidt, Lars Eilebrecht | [[]WE15-asf-intro-slides.pdf](/slides/us-2006/WE15/WE15-asf-intro-slides.pdf) |
+| WE18 | WE18 - Apache Performance Tuning Part 1: Scaling Up | Sander Temme | [[]WE18_Performance_Up2.ppt](/slides/us-2006/WE18/WE18_Performance_Up2.ppt) |
+| WE19 | WE19 - Shale And The Java Persistence Architecture | Craig McClanahan, Gary VanMatre | [[]WE19-apachecon-2006-shale-jpa.pdf](/slides/us-2006/WE19/WE19-apachecon-2006-shale-jpa.pdf) |
+| WE22 | WE22 - Enabling Web Services by Embedding Axis2/C | Samisa Abeysinghe, Malinda Kaushalye | [[]WE22-enabling_axis2c.pdf](/slides/us-2006/WE22/WE22-enabling_axis2c.pdf) |
+| WE23 | WE23 - Apache Performance Tuning Part 2: Scaling Out | Sander Temme | [[]WE23_Performance_Out-up.ppt](/slides/us-2006/WE23/WE23_Performance_Out-up.ppt) |
+| WE24 | WE24 - Essentials on Performant JavaServer™ Faces Apps: Client Versus Server Side | Ernst Fastl | [[]WE24-Essentials_on_performant_JSF_Apps.pdf](/slides/us-2006/WE24/WE24-Essentials_on_performant_JSF_Apps.pdf) |
+| WE29 | WE29 - AJAX in Apache MyFaces | Ernst Fastl | [[]WE29_Ajax_in_Apache_MyFaces.pdf](/slides/us-2006/WE29/WE29_Ajax_in_Apache_MyFaces.pdf) |
+| WE30 | WE30 - Open Source: The End of Ossification (or, Why I Love My Job) | Rebecca Hansen | [[]WE30-Hansen-updated.pdf](/slides/us-2006/WE30/WE30-Hansen-updated.pdf) |
+| TH4 | TH4 - mod_perl for Speed Freaks! | Philippe M. Chiasson | [[]th4-mod_perl-2.0-speed-freaks-9283.pdf](/slides/us-2006/TH4/th4-mod_perl-2.0-speed-freaks-9283.pdf) |
+| TH8 | TH8 - Getting started with Apache FOP | Patrick Paul | [[]TH8_Slides_-_FOP_Getting_Started_Presentation.pdf](/slides/us-2006/TH8/TH8_Slides_-_FOP_Getting_Started_Presentation.pdf), [[]TH8_Handout_-_FOP_Getting_Started_Presentation.pdf](/slides/us-2006/TH8/TH8_Handout_-_FOP_Getting_Started_Presentation.pdf) |
+| TH9 | TH9 - mod_perl-2.0: Advanced Profiling & Instrumenting Techniques | Philippe M. Chiasson | [[]th9-mod_perl-2.0-profiling-9285.pdf](/slides/us-2006/TH9/th9-mod_perl-2.0-profiling-9285.pdf) |
+| TH15 | TH15 - Breaking Through the Noise: Visibility for your Open Source Project | Sally Khudairi | [[]TH15_Austin-BreakingNoise.ppt](/slides/us-2006/TH15/TH15_Austin-BreakingNoise.ppt) |
+| TH16 | TH16 - New Modular Authentication Architecture in Apache 2.2 and Beyond | Brad Nicholes | [[]TH16_-_New_Modular_Authentication_Architecture_in_Apache_2.2.ppt](/slides/us-2006/TH16/TH16_-_New_Modular_Authentication_Architecture_in_Apache_2.2.ppt) |
+| TH17 | TH17 - Apache Derby 10.2 - New feature overview | Dan Debrunner | [[]TH17_-_Apache_Derby_10.2.ppt](/slides/us-2006/TH17/TH17_-_Apache_Derby_10.2.ppt) |
+| TH18 | TH18 - Apache Roller: an open source Java blog server | Dave Johnson | [[]TH18-Roller-ApacheCon-US-2006-Talk.pdf](/slides/us-2006/TH18/TH18-Roller-ApacheCon-US-2006-Talk.pdf) |
+| TH19 | TH19 - Securing myFaces Applications Against the OWASP Top Ten Attacks | David Chandler | [[]TH19-OWASP-updated.ppt](/slides/us-2006/TH19/TH19-OWASP-updated.ppt) |
+| TH20 | TH20 - Developing a Successful Open Source Consulting Business | Will Glass-Husain | [[]TH20_-_Developing_a_Successful_Open_Source_Consulting_Business.ppt](/slides/us-2006/TH20/TH20_-_Developing_a_Successful_Open_Source_Consulting_Business.ppt) |
+| TH21 | TH21 - Using LDAP Authentication in Apache 2.2 | Brad Nicholes | [[]TH21_-_Using_LDAP_Authentication_in_Apache_2.2.ppt](/slides/us-2006/TH21/TH21_-_Using_LDAP_Authentication_in_Apache_2.2.ppt) |
+| TH23 | TH23 - Atomized: How to consume and publish Atom using Open-Source Java tools | Ugo Cei | [[]TH23-Atomized-updated.pdf](/slides/us-2006/TH23/TH23-Atomized-updated.pdf) |
+| TH24 | TH24 - Introduction to the Cocoon Portal | Carsten Ziegeler | [[]TH24_-_Introduction_to_the_Cocoon_Portal.pdf](/slides/us-2006/TH24/TH24_-_Introduction_to_the_Cocoon_Portal.pdf) |
+| TH26 | TH26 - Kerberos and Single Sign-on with HTTP | Joe Orton | [[]TH26_-_Kerberos_and_Single_Sign-on_with_HTTP.pdf](/slides/us-2006/TH26/TH26_-_Kerberos_and_Single_Sign-on_with_HTTP.pdf) |
+| TH29 | TH29 - What's new in Cocoon? | Carsten Ziegeler | [[]TH29_-_What's_new_in_Cocoon.pdf](/slides/us-2006/TH29/TH29_-_What's_new_in_Cocoon.pdf) |
+| FR2 | FR2 - Portals@Apache: Standards and The Portals Project | Carsten Ziegeler | [[]FR2_-_Portals_at_Apache_Standards_and_The_Portals_Project.pdf](/slides/us-2006/FR2/FR2_-_Portals_at_Apache_Standards_and_The_Portals_Project.pdf) |
+| FR4 | FR4 - Apache Geronimo Unleashed | Jeff Genender | [[]FR4_-_Apache_Geronimo_Unleashed_small.pdf](/slides/us-2006/FR4/FR4_-_Apache_Geronimo_Unleashed_small.pdf) |
+| FR5 | FR5 - Extending Apache SpamAssassin Using Plugins | Michael Parker | [[]FR5_-_Extending_Apache_SpamAssassin_Using_Plugins.pdf](/slides/us-2006/FR5/FR5_-_Extending_Apache_SpamAssassin_Using_Plugins.pdf) |
+| FR8 | FR8 - JSR-286: Portlet Specification 2.0 - Upcoming enhancements and new features for Portal and Portlet Developers | Ate Douma | [[]FR8-JSR-286-updated.pdf](/slides/us-2006/FR8/FR8-JSR-286-updated.pdf) |
+| FR11 | FR11 - High Performance Apache SpamAssassin | Michael Parker | [[]FR11_-_High_Performance_Apache_SpamAssassin.pdf](/slides/us-2006/FR11/FR11_-_High_Performance_Apache_SpamAssassin.pdf) |
+| FR13 | FR13 - How Open Source Projects Survive Poisonous People (And You Can Too) | Brian W. Fitzpatrick, Google, Inc. | [[]FR13-Poisonous-people.pdf](/slides/us-2006/FR13/FR13-Poisonous-people.pdf) |
+| FR14 | FR14 - LDAP Stored Procedures and Triggers arrive in ApacheDS | Ersin Er | [[]FR14_-_LDAP_Stored_Procedures_and_Triggers_arrive_in_ApacheDS.pdf](/slides/us-2006/FR14/FR14_-_LDAP_Stored_Procedures_and_Triggers_arrive_in_ApacheDS.pdf) |
+| FR20 | FR20 - ApacheDS Access Control Administration; The X.500 Way | Ersin Er | [[]FR20_ApacheDS_Access_Control_Administration_The_X.500_Way.pdf](/slides/us-2006/FR20/FR20_ApacheDS_Access_Control_Administration_The_X.500_Way.pdf) |
+| FR26 | FR26 - Faceted Searching With Apache Solr | Chris Hostetter | [[]FR26_-_Faceted_Searching_With_Apache_Solr.pdf](/slides/us-2006/FR26/FR26_-_Faceted_Searching_With_Apache_Solr.pdf) |
+| FR28 | FR28 - Tapestry Components for Web 2.0 | Howard M. Lewis Ship | [[]FR28-Tapestry.ppt](/slides/us-2006/FR28/FR28-Tapestry.ppt) |
+| FR32 | FR32 - Using Apache WSS4J and Apache Axis to Secure Web Services for the United States Government | Kevin T. Smith | [[]fr32_WSS4j_Apache_and_Axis.ppt](/slides/us-2006/FR32/fr32_WSS4j_Apache_and_Axis.ppt) |

@@ -1,0 +1,101 @@
+title: Schedule
+template: page-event-default
+ref: apachecon-us-2006
+
+## Tutorials
+
+| Times and Locations | Salon D | 408 | 410 | 402 | 400 |
+|---|---|---|---|---|---|
+| <a id="tutorials-M"></a>Monday, October 9 |  |  |  |  |  |
+| 9:00 - 10:00 | Registration and coffee in the Austin Grand Ballroom Prefunction Area for Tutorials and Speakers only. Registration Desk will be open until 14:30. |  |  |  |  |
+| **Morning Tutorial Session** |  |  |  |  |  |
+| 10:00 - 13:00 | [[]T01 - Scalable Internet Architectures with Theo Schlossnagle](sessions#T01) | [[]T03 - Building Enterprise Applications with Axis2 with Deepal Jayasinghe & Afkham Azeez](sessions#T03) | [[]T04 - Building an AJAX Application with a Browser-embedded Database with David Van Couvering & Francois Orsini](sessions#T04) | [[]T06 - Hands-On HTTPd on Windows with Matt Lewandowsky](sessions#T06) |  |
+| 11:30 - 11:45 | Break with coffee in the Austin Grand Ballroom Prefunction Area |  |  |  |  |
+| 11:45 - 13:00 | Morning Tutorial Sessions continue |  |  |  |  |
+| 13:00 - 14:00 | Lunch served to both morning and afternoon students *location to be announced* |  |  |  |  |
+| **Afternoon Tutorial Session** |  |  |  |  |  |
+| 14:00 - 15:30 | [[]T08 - Adding Version Control to your Application with Subversion with Garrett Rooney](sessions#T08) | [[]T10 - Migrating to Struts 2 with Ted Husted](sessions#T10) | [[]T04 - con't](sessions#T04) | [[]T06 - con't](sessions#T06) | [[]T12 - OpenSolaris Zones with Narayana Janga](sessions#T12) |
+| 15:30 - 15:45 | Break with coffee in the Austin Grand Ballroom Prefunction Area |  |  |  |  |
+| 15:45 - 17:00 | Afternoon Tutorial Sessions continue |  |  |  |  |
+| <a id="tutorials-T"></a>Tuesday, October 10 |  |  |  |  |  |
+| 9:00 - 10:00 | Registration and coffee in the Austin Grand Ballroom Prefunction Area for Tutorials and Speakers only. Registration Desk will be open until 14:30. |  |  |  |  |
+| **Morning Tutorial Session** |  |  |  |  |  |
+| 10:00 - 13:00 | [[]TU1 - PHP Scalability Mistakes with John Coggeshall](sessions#TU1) | [[]TU5 - Portlet Development with JSR-168 with Noel J. Bergman](sessions#TU5) | [[]TU6 - Testing with Apache::Test with Geoff Young](sessions#TU6) | [[]TU2 - SF & Apache MyFaces IN Action](sessions#TU2) | [[]TU4 - Embedding ApacheDS with Alex Karasulu](sessions#TU4) |
+| 11:30 - 11:45 | Break with coffee in the Austin Grand Ballroom Prefunction Area |  |  |  |  |
+| 11:45 - 13:00 | Morning Tutorial Sessions continue |  |  |  |  |
+| 13:00 - 14:00 | Lunch served to both morning and afternoon students *location to be announced* |  |  |  |  |
+| **Afternoon Tutorial Session** |  |  |  |  |  |
+| 14:00 - 15:30 | [[]TU12 - Media & Analyst Training with Sally Khudairi](sessions#TU12) | [[]TU5 - con't](sessions#TU5) | [[]TU8 - PHP and MYSQL—Best Practices with Laura Thomson](sessions#TU8) | [[]TU2 - con't](sessions#TU2) |  |
+| 15:30 - 15:45 | Break with coffee in the Austin Grand Ballroom Prefunction Area |  |  |  |  |
+| 15:45 - 17:00 | Afternoon Tutorial Sessions continue |  |  |  |  |
+
+## Conference Registration Desk Hours
+
+| Times and Locations | Austin Grand Ballroom Foyer |  |
+|---|---|---|
+| Tuesday | 16:00 - 18:00 |  |
+| Wednesday | 8:00 - 18:30 |  |
+| Thursday | 8:00 - 18:00 |  |
+| Friday | 8:00 - 16:00 |  |
+
+## Sessions: Wednesday, October 11
+
+| Times and Locations | Sixth Floor Salon J & K | Fourth Floor Salon D | Fourth Floor Salon E | Fourth Floor Meeting Room 400 | Sixth Floor Salon G |
+|---|---|---|---|---|---|
+| 8:00 - 20:30 | Expo Hall is Open • Austin Grand Ballroom Salon H - Sixth Floor Registration is Open • Austin Grand Ballroom Foyer |  |  |  |  |
+| 9:00 | Opening Plenary: [[]WE0 - State of the Feather bySander Striker, President of The Apache SoftwareFoundation](sessions#WE0)Austin Grand Ballroom Salon J & K |  |  |  |  |
+| 9:30 | Keynote: [[]KN01 - Let's Measure the Speed of Light byCliff Stoll](speakers#stoll)Austin Grand Ballroom Salon J & K |  |  |  |  |
+| 10:30 | [[]WE1 - Maven in the Wild](sessions#WE1) | [[]WE2 - Apache Synapse—The ESB That Kills the ESB](sessions#WE2) | [[]WE3 - CNN.com Performance and Lessons Learned](sessions#WE3) | [[]WE4 - Apache MyFaces—Open Source Java Server Faces](sessions#WE4) | [[]WE5 - Opening Panel: The Business of Open Source with Winston Damarillo, Lee Thompson, and Thomas Van de Velde](sessions#WE5) |
+| 11:30 | [[]WE6 - Enterprise Maven](sessions#WE6) | [[]WE7 - ServiceMix](sessions#WE7) | [[]WE8 - Hacking the Apache HTTP Server at Yahoo!](sessions#WE8) | [[]WE9 - Struts 2.0](sessions#WE9) | [[]WE10 - Brian Behlendorf](sessions#WE10) |
+| 12:30 - 13:30 | Lunch On Your Own |  |  |  |  |
+| 14:00 | [[]WE11 - Apache Container 2.0](sessions#WE12) | [[]WE12 - Getting Rich with PHP 5](sessions#WE12) | [[]WE13 - Apache as a Virus-Scanning Web Proxy](sessions#WE13) | [[]WE14 - The Apache Shale Framework](sessions#WE14) | [[]WE15 - Behind the Scenes of the ASF (part 1)](sessions#WE15) |
+| 15:00 | [[]WE16 - Introduction to Apache Harmony](sessions#WE16) | [[]WE17 - Maintainable PHP](sessions#WE17) | [[]WE18 - Apache Performance Tuning Part 1: Scaling Up](sessions#WE18) | [[]WE19 - Shale and The Java Persistence Architecture](sessions#WE19) | [[]WE20 - Behind the Scenes of the ASF (part 2)](sessions#WE20) |
+| 16:00 | Coffee Break • Austin Grand Ballroom Salon H |  |  |  |  |
+| 16:30 | [[]WE21 - Single Source Publishing with Apache Forrest](sessions#WE21) | [[]WE22 - Enabling Web Services by Embedding Axis2/C](sessions#WE22) | [[]WE23 - Apache Performance Tuning Part 2: Scaling Out](sessions#WE23) | [[]WE24 - Essentials on Performant JavaServer™ Faces Apps: Client Versus Server Side](sessions#WE24) | [[]WE25 - ASF Sponsorships](sessions#WE25) |
+| 17:30 | [[]WE26 - The Ins and Outs of Clustered Logging](sessions#WE26) | [[]WE27 - PHP 6 & Unicode: Who Needs Berlizt?](sessions#WE26) | [[]WE28 - Writing Portable C Code with APR](sessions#WE28) | [[]WE29 - AJAX in Apache MyFaces](sessions#WE29) | [[]WE30 - Open Source: The End of Ossification](sessions#WE30) |
+| 18:30 – 20:30 | ![[]](/images/events/apachecon-us-2006/sponsors/IBM-55.jpg) | [[]Welcome Reception](special-events) • Austin Grand Ballroom Salon H Sponsored by IBM |  |  |  |
+| 19:30 | PGP Keysigning • Austin Grand Ballroom Salon G |  |  |  |  |
+
+## Sessions: Thursday, October 12
+
+| Times and Locations | Sixth Floor Salon J & K | Fourth Floor Salon D | Fourth Floor Salon E | Fourth Floor 410 | Sixth Floor Salon G |
+|---|---|---|---|---|---|
+| 8:00 - 18:30 | Expo Hall is Open • Austin Grand Ballroom Salon H - Sixth Floor Registration is Open • Austin Grand Ballroom Foyer |  |  |  |  |
+| 9:00 | [[]TH1 - Httpd Power Tools](sessions#TH1) | [[]TH2 - PHP 5's Magical Methods and ext/soap](sessions#TH2) | [[]TH3 - Intro to XSLT](sessions#TH3) | [[]TH4 - mod_perl for Speed Freaks!](sessions#TH4) | [[]TH5 - The Open Management Consortium and You](sessions#TH5) |
+| 10:00 | Coffee Break • Austin Grand Ballroom Salon H |  |  |  |  |
+| 10:30 | [[]TH11 - Introduction to mod_python](sessions#TH11) | [[]TH7 - 2.2 Rocks! Quit using 1.3 already!](sessions#TH7) | [[]TH8 - Getting Started with Apache FOP](sessions#TH8) | [[]TH9 - mod_perl-2.0: Advanced Profiling & Instrumenting Techniques](sessions#TH9) | [[]TH10 - Roadmap for Enterprise Adoption of Open Source](sessions#TH10) |
+| 11:30 | Keynote - [[]KN02 - Patrick Ball, PhD, CTO and Director, Human Rights Programs, Benetech](sessions#KN-02) Austin Grand Ballroom Salon J & K |  |  |  |  |
+| 12:30 - 13:30 | Lunch On Your Own |  |  |  |  |
+| 14:00 | [[]TH6 - Introduction to WebDav](sessions#TH6) | [[]TH12 - Java in the Database](sessions#TH12) | [[]TH13 - Apache Trinidad–First Class Citizens for Java Server Faces](sessions#TH13) | [[]TH14 - Output Filters with mod_perl 2.0](sessions#TH14) | [[]TH15 - Breaking Through the Noise: Visibility for Your Open Source Project](sessions#TH15) |
+| 15:00 | [[]TH16 - New Modular Authentication Architecture in Apache 2.2 and Beyond](sessions#TH16) | [[]TH17 - Apache Derby 10.2 -New feature Overview](sessions#TH17) | [[]TH18 - Apache Roller: An Open Source Java Blog Server](sessions#TH18) | [[]TH19 - Securing myFaces Applications Against the OWASP Top Ten Attacks](sessions#TH19) | [[]TH20 - Developing a Successful Open Source Consulting Business](sessions#TH20) |
+| 16:00 | Coffee Break • Austin Grand Ballroom Salon H |  |  |  |  |
+| 16:30 | [[]TH21 - Using LDAP Authentication in Apache 2.2](sessions#TH21) | [[]TH22 - Embedding Apache Derby in a Browser](sessions#TH22) | [[]TH23 - Atomized: How to Consume and Publish Atom Using Open-Source Java tools](sessions#TH23) | [[]TH24 - Introduction to the Cocoon Portal](sessions#TH24) | [[]TH25 - Incubator 15 Minute Talks](sessions#TH25) |
+| 17:30 | [[]TH26 - Kerberos and Single Sign-on with HTTP](sessions#TH26) | [[]TH27 - Configuring Apache Derby for Performance and Durability](sessions#TH27) | [[]TH28 - A no-nonsense Introduction to "Semantic Web" Technologies](sessions#TH28) | [[]TH29 - What's New in Cocoon?](sessions#TH29) | [[]TH25 - Incubator 15 Minute Talks](sessions#TH25) |
+| 18:30 | ![[]](/images/events/apachecon-us-2006/sponsors/google-75.jpg) | [[]TH30 - ApacheCon Lightning Lottery Talks Sponsored by Google](sessions#TH30)Austin Grand Ballroom Salon J & K |  |  |  |
+
+## Sessions: Friday, October 13
+
+| Times and Locations | Sixth Floor Salon J & K | Fourth Floor Salon D | Fourth Floor Salon E | Meeting Room 408 | Sixth Floor Salon G | Sixth Floor Meeting Room 602 |
+|---|---|---|---|---|---|---|
+| 8:00 - 18:30 | Expo Hall is Open • Austin Grand Ballroom Salon H - Sixth Floor Registration is Open • Austin Grand Ballroom Foyer |  |  |  |  |  |
+| 9:00 | [[]FR1 - URL Mapping— How to Avoid Using mod_Rewrite](sessions#FR1) | [[]FR2 - Portals@Apache: Standards and The Portals Project](sessions#FR2) | [[]FR3 - Cosmo and Scooby: Standards-based Open Source Calendaring](sessions#FR3) | [[]FR4 - Apache Geronimo Unleashed](sessions#FR4) | [[]FR5 - Extending Apache SpamAssassin Using Plugins](sessions#FR5) | [[]FR6 - Intellectual Property Law: Fundamentals](sessions#FR6) |
+| 10:00 | Coffee Break • Austin Grand Ballroom Salon H |  |  |  |  |  |
+| 10:30 | [[]FR7 - Introduction to mod_rewrite](sessions#FR7) | [[]FR8 - JSR-286: Portlet Specification 2.0](sessions#FR8) | [[]FR9 - 5 Easy Ways to Breathe AJAX Life Into an Existing Application](sessions#FR9) | [[]FR10 - Making the Most of Geronimo Plugins](sessions#FR10) | [[]FR11 - High Performance Apache SpamAssassin](sessions#FR11) | [[]FR12 - Overview of Open Source Licenses](sessions#FR12) |
+| 11:30 | Keynote: [[]KN03 - Howard Tayler](speakers#tayler) creator of Schlock Mercenary Austin Grand Ballroom Salon J & K |  |  |  |  |  |
+| 12:30 - 13:30 | Lunch |  |  |  |  |  |
+| 14:00 | [[]FR13 - How Open Source Projects Survive Poisonous People (And You Can Too)](sessions#FR13) | [[]FR14 - LDAP Stored Procedures and Triggers Arrive in ApacheDS](sessions#FR14) | [[]FR15 - Jakarta Commons—Don't Re-invent the Wheel](sessions#FR15) | [[]FR16: Snapshot of Apache Announcements](sessions#FR16) Apache Directory Apache Struts Jakarta's BSF Project | [[]FR17 - SOAP vs REST Smackdown](sessions#FR17) | [[]FR18 - License Reviews: Apache, GPL/LGPL, EPL, and CDDL](sessions#FR18) |
+| 15:00 | [[]FR19 - Apache Tuscany: An Open Source Runtime for SOA](sessions#FR19) | [[]FR20 - ApacheDS Access Control Administration: The X.500 Way](sessions#FR20) | [[]FR21 - JSR 277, 291, 294 and OSGi, Oh My! OSGi and Java Modularity](sessions#FR21) | [[]FR22 - Clustering Apache Geronimo](sessions#FR22) | [[]FR23 - Low-Maintenance Perl](sessions#FR23) | [[]FR24 - Advanced IP Law and Best Practices of Open Source Projects](sessions#FR24) |
+| 16:00 | Coffee Break • Austin Grand Ballroom Salon H |  |  |  |  |  |
+| 16:30 | [[]FR25 - Apache O/R Mappers](sessions#FR25) | [[]FR26 - Faceted Searching With Apache Solr](sessions#FR26) | [[]FR27 - A Practical Guide to Apache Axis2](sessions#FR27) | [[]FR28 - Tapestry Components for Web 2.0](sessions#FR28) | [[]FR29 - All You Wanted to Know about Open Development...](sessions#FR29) |  |
+| 17:30 | [[]FR30 - Enhancing Authentication: Beyond Passwords](sessions#FR30) | [[]FR31 - Really Big Builds](sessions#FR31) | [[]FR32 - Using Apache WSS4J and Apache Axis to Secure Web Services for the US Gov](sessions#FR32) | [[]FR33 - Ruby for Java Programmers](sessions#FR33) | [[]FR34 - Harnessing the Power of RDF: projects.apache.org](sessions#FR34) |  |
+| 18:30 | Closing Plenary Austin Grand Ballroom Salon J & K |  |  |  |  |  |
+
+## Birds of a Feather
+
+| Times and Locations | Sixth Floor Salon J & K | Fourth Floor Salon D | Fourth Floor Salon E | Fourth Floor Meeting Room 400 | Sixth Floor Salon G |
+|---|---|---|---|---|---|
+| 20:00 - 21:00 | Apache Harmony Community | Apache Maven Community | Apache Directory Community | GlassFish for TomCat Users | PR/Media/Analyst Issues |
+| 21:00 - 22:00 | Apache Jakarta Community | Apache ServiceMix | Apache SpamAssassin | Apache Ode Community |  |
+| Thursday, October 12 |  |  |  |  |  |
+| 20:00 - 21:00 | Maven Enterprise Users | Apache Incubator CeltiXfire | Apache Axis2 (both Java and C) Community | Apache Lucene | eXensible Ajax Platform (Apache XAP) |
+| 21:00 - 22:00 | Apache Derby | Logging Services | Apache Neethi Community | Apache Struts |  |

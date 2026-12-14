@@ -396,13 +396,14 @@ events:
   - name: ApacheCon US 2006
     nav:
     ref: apachecon-us-2006
-    href: http://archive.apachecon.com/2006/US/
+    href: /events/apachecon-us-2006
     registrationHref:
     startDate: 2006-10-09
     endDate: 2006-10-13
     displayDate: October 9-13, 2006
     year: 2006
     location: Austin, TX
+    image: /images/events/event-card-apachecon-us-2006.webp
   - name: ApacheCon Asia 2006
     nav:
     ref: apachecon-asia-2006
