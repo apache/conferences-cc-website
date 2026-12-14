@@ -1,0 +1,162 @@
+title: Presentations
+template: page-event-default
+ref: apachecon-eu-2007
+
+Slides and materials from the conference. The original site kept them in one unsorted directory; they are matched to sessions here by file name and title, so a few matches are guesses (noted below). Sessions without files are not listed.
+
+### WE2: Full-Text Search with Lucene
+
+- [[]lucene_intro.ppt](/slides/eu-2007/lucene_intro.ppt)
+
+### WE4: Securing Web Applications with Apache and Unix/Linux
+
+- [[]SecuringApacheOnLinux.pdf](/slides/eu-2007/SecuringApacheOnLinux.pdf)
+
+### WE5: Advanced Lucene
+
+- [[]AdvancedLucene.ppt](/slides/eu-2007/AdvancedLucene.ppt)
+
+### WE6: Better Than Free: The Strategic Opportunities in Open Source
+
+- [[]StrategicOpportunitiesInOpenSource.pdf](/slides/eu-2007/StrategicOpportunitiesInOpenSource.pdf)
+
+### WE7: Running Apache HTTPD on a Mobile Phone
+
+- [[]ApacheCon_2007_Httpd_on_Mobile_070430.pdf](/slides/eu-2007/ApacheCon_2007_Httpd_on_Mobile_070430.pdf)
+
+### WE8: A No-Nonsense Introduction to "semantic web" Technologies
+
+- [[]IntroToSemanticWeb.pdf](/slides/eu-2007/IntroToSemanticWeb.pdf)
+
+### WE9: Best Practices for Incorporating Open Source Code in Commercial Production
+
+- [[]BestPracticesUsingOSInCommercialProducts_ApacheConEurope2007.ppt](/slides/eu-2007/BestPracticesUsingOSInCommercialProducts_ApacheConEurope2007.ppt)
+
+### WE11: Building scalable, reliable, and secure RESTful services
+
+- [[]Scalable_Reliable_and_Secure_RESTful_services.pdf](/slides/eu-2007/Scalable_Reliable_and_Secure_RESTful_services.pdf)
+
+### WE12: Java Standards as Business Boosters
+
+- [[]we12_-_java_standards_as_business_boosters.pdf](/slides/eu-2007/we12_-_java_standards_as_business_boosters.pdf)
+
+### WE13: Configuring Apache Derby for Performance and Durability
+
+- [[]DerbyApacheCon07eu.pdf](/slides/eu-2007/DerbyApacheCon07eu.pdf)
+
+### WE15: The case for Open Development
+
+- [[]TheCaseForOpenDevelopment.pdf](/slides/eu-2007/TheCaseForOpenDevelopment.pdf)
+
+### WE16: Apache James - The complete email application platform
+
+- [[]Apache_James.ppt](/slides/eu-2007/Apache_James.ppt)
+
+### WE17: Navigating WS-death^H^H^H^H\*
+
+- [[]Navigating_WS_star.pdf](/slides/eu-2007/Navigating_WS_star.pdf)
+
+### TH1: Behind the Scenes of the Apache Software Foundation
+
+- [[]asf-intro-slides-eilebrecht.pdf](/slides/eu-2007/asf-intro-slides-eilebrecht.pdf)
+- [[]asf-intro-paper-eilebrecht.pdf](/slides/eu-2007/asf-intro-paper-eilebrecht.pdf)
+
+### TH3: Extending Ant
+
+- [[]extending_ant.pdf](/slides/eu-2007/extending_ant.pdf)
+
+### TH4: Incubating Open Source Communities
+
+- [[]incubating_communities.pdf](/slides/eu-2007/incubating_communities.pdf)
+
+### TH6: Managing your dependencies with Ivy
+
+- [[]Managing_Dependencies_With_Ivy.ppt](/slides/eu-2007/Managing_Dependencies_With_Ivy.ppt)
+
+### TH8: Beyond full-text searches with Solr and Lucene
+
+- [[]solr-talk.pdf](/slides/eu-2007/solr-talk.pdf)
+
+### TH9: Apache Performance Tuning Part 1: Scaling Up
+
+- [[]HTTPD-Performance-Scaling_Up.ppt](/slides/eu-2007/HTTPD-Performance-Scaling_Up.ppt)
+- [[]scalingup.pdf](/slides/eu-2007/scalingup.pdf)
+
+### TH10: J2EE App Development on Apache Geronimo simplified using Eclipse
+
+- [[]j2ee-with-geronimo-and-eclipse.ppt](/slides/eu-2007/j2ee-with-geronimo-and-eclipse.ppt)
+- [[]Shiva_ac-eu-07_2.ppt](/slides/eu-2007/Shiva_ac-eu-07_2.ppt)
+- [[]ac-eu-07_pdf-dir.ppt](/slides/eu-2007/ac-eu-07_pdf-dir.ppt)
+- [[]apacheconeushivaspresentation.zip](/slides/eu-2007/apacheconeushivaspresentation.zip)
+- [[]Bank_Example.zip](/slides/eu-2007/Bank_Example.zip)
+
+### TH12: Introduction to Hadoop
+
+- [[]IntoToHadoop.pdf](/slides/eu-2007/IntoToHadoop.pdf)
+
+### TH13: Apache Performance Tuning Part 2: Scaling Out
+
+- [[]HTTPD-Performance-Scaling_Out.ppt](/slides/eu-2007/HTTPD-Performance-Scaling_Out.ppt)
+
+### TH18: Enterprise LDAP and Apache Directory Server
+
+- [[]enterprise-ldap.ppt](/slides/eu-2007/enterprise-ldap.ppt)
+
+### TH21: "Up to Speed with Java Content Repository API and Jackrabbit"
+
+- [[]Up_to_speed_with_Java_Content_Repository_API_and_Jackrabbit.ppt](/slides/eu-2007/Up_to_speed_with_Java_Content_Repository_API_and_Jackrabbit.ppt)
+
+### TH22: Apache Triplesec: Strong (2-factor) Mobile Identity Management
+
+- [[]triplesec.ppt](/slides/eu-2007/triplesec.ppt)
+
+### FR1: Introducing Apache Tomcat 6
+
+- [[]Introducing_Tomcat6.ppt](/slides/eu-2007/Introducing_Tomcat6.ppt)
+
+### FR2: Comparing Java Web Frameworks
+
+- [[]ComparingWebFrameworks.pdf](/slides/eu-2007/ComparingWebFrameworks.pdf)
+
+### FR5: Understanding Apache Tomcat Security
+
+- [[]UnderstandingTomcatSecurity.pdf](/slides/eu-2007/UnderstandingTomcatSecurity.pdf)
+
+### FR7: Roller and blogs as a web development platform
+
+- [[]ApacheConEU-2007-RollerPlatformTalk.pdf](/slides/eu-2007/ApacheConEU-2007-RollerPlatformTalk.pdf)
+
+### FR9: Hacking Tomcat - Secrets revealed
+
+- [[]ApacheCon2007-HackingTomcat.ppt](/slides/eu-2007/ApacheCon2007-HackingTomcat.ppt)
+
+### FR10: AJAX in Apache MyFaces
+
+- [[]ApacheConEu2007_Ajax_in_Apache_MyFaces.pdf](/slides/eu-2007/ApacheConEu2007_Ajax_in_Apache_MyFaces.pdf)
+
+### FR13: Fronting Apache Tomcat with Apache Httpd
+
+- [[]Fronting_Tomcat_with_Apache_httpd.ppt](/slides/eu-2007/Fronting_Tomcat_with_Apache_httpd.ppt)
+
+### FR17: Zero Latency Http - The Comet Technique
+
+- [[]ApacheCon2007-ZeroLatencyHTTP.ppt](/slides/eu-2007/ApacheCon2007-ZeroLatencyHTTP.ppt)
+
+### FR19: JSR-286: Portlet Specification 2.0 for Portal and Portlet
+
+- [[]ApacheConEU2007-88-JSR-286.pdf](/slides/eu-2007/ApacheConEU2007-88-JSR-286.pdf)
+
+### FR21: Apache MINA - The high-performance protocol construction toolkit
+
+- [[]MINA_AC_EU_2007.pdf](/slides/eu-2007/MINA_AC_EU_2007.pdf)
+
+### FR22: Web 2.0 with Cocoon 2.2
+
+- [[]web2cocoon22_simple.pdf](/slides/eu-2007/web2cocoon22_simple.pdf)
+
+### Other materials
+
+These files have no clear session. The cookbook deck may belong to one of the httpd talks.
+
+- [[]OpenDevelopmentCommunityBuilding.pdf](/slides/eu-2007/OpenDevelopmentCommunityBuilding.pdf)
+- [[]apache-httpd-cookbook.ppt](/slides/eu-2007/apache-httpd-cookbook.ppt)

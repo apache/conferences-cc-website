@@ -1,0 +1,72 @@
+title: Schedule
+template: page-event-default
+ref: apachecon-eu-2007
+
+The sessions below are transcribed from the three schedule images on the original site. The images are shown at the end of each day. Wednesday and Thursday have lunch served in the Atrium Foyer and Zurich (12:30), with coffee breaks in the same place. See the [[]Venue](venue) page for the floor plan. Slides are on the [[]Presentations](presentations) page.
+
+## Wednesday, 2 May 2007
+
+Exhibit hours 07:30-20:30.
+
+- 7:30 Registration open, Atrium Foyer, 1st floor. Coffee and tea.
+- 8:30 Opening plenary, ASF, Matterhorn Ballroom.
+- 9:00 State of the Feather, Sander Striker, Matterhorn Ballroom.
+- 9:30 Opening keynote, Matterhorn Ballroom: Steven Pemberton, "Abstraction and extraction: in praise of" (the title is cut off in the source image).
+
+| Time | Track 1 | Track 2 | Track 3 |
+|---|---|---|---|
+| 10:30 | **WE1** Web Security Trends 2007 | **WE2** Full-Text Search with Lucene | **WE3** The Business of Open Source – Power, Prestige, and Propulsion: a Panel |
+| 11:30 | **WE4** Securing Web Applications with Apache and Unix/Linux | **WE5** Advanced Lucene | **WE6** Better Than Free: The Strategic Opportunities in Open Source |
+| 14:00 | **WE7** Running Apache HTTPD on a Mobile Phone | **WE8** A No-Nonsense Introduction to "semantic web" Technologies | **WE9** Best Practices for Incorporating Open Source Code in Commercial Production |
+| 15:00 | **WE10** Introduction to mod_rewrite | **WE11** Building scalable, reliable, and secure RESTful services | **WE12** Java Standards as Business Boosters |
+| 16:30 | **WE13** Configuring Apache Derby for Performance and Durability | **WE14** Real World Axis2: Highlighting performance and scalability | **WE15** The case for Open Development |
+| 17:30 | **WE16** Apache James - The complete email application platform | **WE17** Navigating WS-death^H^H^H^H\* | **WE18** OSS Watch and your OSS Project |
+
+Special events:
+
+- 18:30-20:30 **Welcome Reception** in Atrium Foyer and Zurich. A chance to network, renew old acquaintances and meet new friends, with beer, wine and snacks.
+- 19:30 **PGP Keysigning**, Matterhorn II.
+
+![[]Wednesday schedule](/images/events/apachecon-eu-2007/wed.jpg)
+
+## Thursday, 3 May 2007
+
+Exhibit hours 08:00-18:00.
+
+- 8:00 Registration open, Atrium Foyer, 1st floor. Coffee and tea.
+- 9:00 Track 4 closed.
+- 11:30 Keynote, to be announced.
+
+| Time | Track 1 | Track 2 | Track 3 | Track 4 |
+|---|---|---|---|---|
+| 9:00 | **TH1** Behind the Scenes of the Apache Software Foundation | **TH2** Managing Apache HTTP web content with dav and ftp | **TH3** Extending Ant |  |
+| 10:30 | **TH4** Incubating Open Source Communities | **TH5** 20 Things You Didn't Know Your Web Server Could Do | **TH6** Managing your dependencies with Ivy | **TH7** Java and the JCP - A Layperson's Tour of Java Specification |
+| 14:00 | **TH8** Beyond full-text searches with Solr and Lucene | **TH9** Apache Performance Tuning Part 1: Scaling Up | **TH10** J2EE App Development on Apache Geronimo simplified using Eclipse | **TH11** Licenses: Words, Words, Words |
+| 15:00 | **TH12** Introduction to Hadoop | **TH13** Apache Performance Tuning Part 2: Scaling Out | **TH14** Apache Geronimo 2.0 - Java EE 5.0 Status and Positioning | **TH15** Spectrum of Licenses |
+| 16:30 | **TH16** Community Building Practices | **TH17** Apache Harmony - Building Java SE in Open Source | **TH18** Enterprise LDAP and Apache Directory Server | **TH19** American Fair Use in Court |
+| 17:30 | **TH20** An Architecture of Participation for Open Source | **TH21** "Up to Speed with Java Content Repository API and Jackrabbit" | **TH22** Apache Triplesec: Strong (2-factor) Mobile Identity Management | **TH23** International Intellectual Property Laws |
+
+Special events:
+
+- 18:30-19:30 **Lightning Talks** in the Matterhorn Ballroom, sponsored by Google. Speakers get 30 seconds notice to give a five minute talk on a topic of their choice, as long as it has a relation to the ASF or its projects.
+
+![[]Thursday schedule](/images/events/apachecon-eu-2007/thurs.jpg)
+
+## Friday, 4 May 2007
+
+Exhibit hours 08:00-16:30.
+
+- 8:00 Registration open, Atrium Foyer, 1st floor. Coffee and tea.
+- 11:30 Keynote: Dr. Margo Seltzer, "Open Source: It's a license, not a business model or a development model".
+- 18:30 Closing session, Matterhorn Ballroom.
+
+| Time | Track 1 | Track 2 | Track 3 | Track 4 |
+|---|---|---|---|---|
+| 9:00 | **FR1** Introducing Apache Tomcat 6 | **FR2** Comparing Java Web Frameworks | **FR3** Maven The Beautiful City: Healthy, Viable and Productive Build Infrastructures A Gentle Introduction | **FR4** FAST FEATHER TRACK |
+| 10:30 | **FR5** Understanding Apache Tomcat Security | **FR6** The Shale Framework | **FR7** Roller and blogs as a web development platform | **FR8** FAST FEATHER TRACK |
+| 14:00 | **FR9** Hacking Tomcat - Secrets revealed | **FR10** AJAX in Apache MyFaces | **FR11** Apache ActiveMQ in Anger | **FR12** FAST FEATHER TRACK |
+| 15:00 | **FR13** Fronting Apache Tomcat with Apache Httpd | **FR14** Apache XAP - Declarative Ajax Development | **FR15** XSLT and XPath - without the pain! | **FR16** FAST FEATHER TRACK |
+| 16:30 | **FR17** Zero Latency Http - The Comet Technique | **FR18** Basic web application development with Apache Cocoon | **FR19** JSR-286: Portlet Specification 2.0 for Portal and Portlet | **FR20** FAST FEATHER TRACK |
+| 17:30 | **FR21** Apache MINA - The high-performance protocol construction toolkit | **FR22** Web 2.0 with Cocoon 2.2 | **FR23** CLOSED | **FR24** FAST FEATHER TRACK |
+
+![[]Friday schedule](/images/events/apachecon-eu-2007/fri.jpg)
