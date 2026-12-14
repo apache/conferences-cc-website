@@ -386,13 +386,14 @@ events:
   - name: ApacheCon EU 2007
     nav:
     ref: apachecon-eu-2007
-    href: http://archive.apachecon.com/eu2007/
+    href: /events/apachecon-eu-2007
     registrationHref:
-    startDate: 2007-04-20
+    startDate: 2007-04-30
     endDate: 2007-05-04
-    displayDate: April 20 - May 4, 2007
+    displayDate: April 30 - May 4, 2007
     year: 2007
     location: Amsterdam, Netherlands
+    image: /images/events/event-card-apachecon-eu-2007.webp
   - name: ApacheCon US 2006
     nav:
     ref: apachecon-us-2006
