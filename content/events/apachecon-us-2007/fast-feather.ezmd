@@ -1,0 +1,161 @@
+title: Fast Feather Track
+template: page-event-default
+ref: apachecon-us-2007
+
+Fast Feather Track  Thursday Only
+Vinnings Level 6 • Sponsored by IONA
+
+The ASF is now over 10 years old, with more than fifty top-level projects and dozens of other active projects – so many that we couldn’t cover them all in a 10-day conference! And additionally, there are new ideas and potential new projects being hatched in the Incubator and Labs every day.
+
+With this in mind, we bring you the Fast Feather Talks. An extra session track has been added for Thursday. Join us in an intimate setting to hear 10 to 15 minute updates on some of your favorite (or soon-to-be favorite!) projects within the ASF community. Stay for a few talks, or stay all day and get caught up on the exciting, cutting-edge world of ASF projects!
+
+Incubator: incubator.apache.org/
+
+The Incubator is the entry path into The Apache Software Foundation (ASF) for projects and codebases wishing to become part of the Foundation's efforts. All code donations from external organizations and existing external projects wishing to join Apache enter through the Incubator.
+
+Labs: labs.apache.org/
+
+Apache Labs is a place for innovation where committers of the foundation can experiment with new ideas. The aim is to provide the necessary resource to promote and maintain the innovative power within the Apache community without the burden of community building.
+
+## Schedule
+
+| Time | ID | Title | Speaker |
+|---|---|---|---|
+| 09:00 – 10:00 | FF01 | Living in the Fast Lane | [[]Daniel Kulp](speakers#s6552), [[]Lars Eilebrecht](speakers#s7) |
+| 09:00 – 10:00 | FF02 | Simplified SOA development with Apache Tuscany | [[]Simon Nash](speakers#s6553) |
+| 09:00 – 10:00 | FF03 | Parsing Atom With Apache Abdera | [[]Garrett Rooney](speakers#s3853) |
+| 10:00 – 11:00 | FF04 | Apache ODE, BPEL and such | [[]Matthieu Riou](speakers#s6554) |
+| 10:00 – 11:00 | FF05 | Apache Sling - A Content Based Web Application Framework | [[]Felix Meschberger](speakers#s6555) |
+| 10:00 – 11:00 | FF06 | Catching the Qpid Bug | [[]Carl Trieloff](speakers#s6556) |
+| 14:00 – 15:00 | FF07 | Apache Lokahi – Automated Configuration Management | [[]Steve Toback](speakers#s6557) |
+| 14:00 – 15:00 | FF08 | Enterprise Integration made easy with ServiceMix 4.0 | [[]Guillaume Nodet](speakers#s6551) |
+| 14:00 – 15:00 | FF09 | Apache NMaven - Supporting .NET, Mono, & dotGNU with Maven | [[]Brett Porter](speakers#s5632) |
+| 15:00 – 16:00 | FF10 | Why the heck should YOU care about Apache UIMA? | [[]Marshall Schor](speakers#s6558) |
+| 15:00 – 16:00 | FF11 | Building Web Services with Apache CXF | [[]Daniel Kulp](speakers#s6552) |
+| 15:00 – 16:00 | FF12 | Apache Sanselan - A Pure-Java Image Library | [[]Carsten Ziegeler](speakers#s1601) |
+| 16:30 – 17:30 | FF13 | Apache OpenJPA - Standards-based Object Relational Mapping | [[]Craig Russell](speakers#s6560) |
+| 16:30 – 17:30 | FF14 | Zero to EE in 5 minutes with Tomcat & OpenEJB | [[]Dain Sundstrom](speakers#s6561) |
+| 16:30 – 17:30 | FF15 | Apache Tika -An extensible, configurable content-analysis framework | [[]Jukka Zitting](speakers#s6325) |
+| 17:30 – 18:30 | FF16 | The Jini in the River | [[]Gianugo Rabellino](speakers#s3749) |
+| 17:30 – 18:30 | FF17 | Apache httpd alternatives with mod_ftp | [[]William A. Rowe, Jr.](speakers#s6562) |
+| 17:30 – 18:30 | FF18 | Introducing mod_dns for the Apache HTTP Server | [[]Isaac Goldstand](speakers#s6563) |
+
+## Sessions
+
+### FF01 - Living in the Fast Lane<a id="ff01"></a>
+
+**Speaker:** [[]Daniel Kulp](speakers#s6552), [[]Lars Eilebrecht](speakers#s7)
+
+Introduction to the Fast Feather Track: Sneak peek into proposed projects and podlings currently under incubation at the ASF Incubator and Labs. Catch 15-minute snapshots of new and promising technologies such as Sling, Tuscany, and UIMA in an interactive, informal presentation structure.
+
+### FF02 - Simplified SOA development with Apache Tuscany<a id="ff02"></a>
+
+**Speaker:** [[]Simon Nash](speakers#s6553)
+
+Apache Tuscany simplifies the development of service-oriented applications by providing a consistent way of creating, composing and invoking services that can be implemented using many different technologies. Tuscany is an implementation of the Service Component Architecture and Service Data Objects standards being defined by the OASIS OpenCSA group. It provides a managed runtime for hosting services written in Java, C++, BPEL, JavaScript, Ruby and Groovy, or implemented using other technologies such as Spring, OSGi and XQuery. Tuscany's modular and extensible architecture spans the spectrum of service protocols, with support for enterprise protocols such as Web Services, EJB, JMS and RMI, as well as Web 2.0 protocols like Atom, RSS, JSON-RPC and DWR (AJAX).
+
+### FF03 - Parsing Atom With Apache Abdera<a id="ff03"></a>
+
+**Speaker:** [[]Garrett Rooney](speakers#s3853)
+
+A quick 10 minute introduction to Apache Abdera, covering the basics of parsing Atom feeds, manipulating them in various ways and writing them out again.
+
+### FF04 - Apache ODE, BPEL and such<a id="ff04"></a>
+
+**Speaker:** [[]Matthieu Riou](speakers#s6554)
+
+An outline on what Business Process Execution Language is about and how ODE (Orchestration Director Engine) implements it. We'll be talking about Web services, orchestration and how to replace your in-house workflow engine. Should you be using ODE already? Probably. Want to know why? That's what the session is about.
+
+### FF05 - Apache Sling - A Content Based Web Application Framework<a id="ff05"></a>
+
+**Speaker:** [[]Felix Meschberger](speakers#s6555)
+
+Building on top of Java Content Repositories, implemented as OSGi Bundles, Sling is an extensible Web Application framework enabling quick development of flexible content based applications. Sling has the persistence layer already built in, still the developer is not forced into using low level persistence API by employing the flexible, configurable the Jackrabbit Object Content Mapping.
+
+Extensibility of the framework to build and extend applications is provided by employing the OSGi specification to build a modular and highly dynamic system: Extensions can be installed, updated and deinstalled at runtime without forcing the developer and system administrator into time consuming and error prone stop-build-start cycles.
+
+This presentation highlights the goals of the project and shows how these goals are met.
+
+### FF06 - Catching the Qpid Bug<a id="ff06"></a>
+
+**Speaker:** [[]Carl Trieloff](speakers#s6556)
+
+The Qpid Project provides an open and interoperable, multiple language implementation of the Advanced Messaged Queuing Protocol (AMQP) specification and related technologies.
+
+In this session we will cover what Qpid is, who we are, where the projects is at, what Qpid gets used for (where we know...), and why you should use it and contribute. In addition some interesting performance data about the project will be provided as well.
+
+### FF07 - Apache Lokahi – Automated Configuration Management<a id="ff07"></a>
+
+**Speaker:** [[]Steve Toback](speakers#s6557)
+
+Tired of making the same configuration change on multiple machines, or maintaining the scripts you use to do it? Then the incubating Lokahi project will interest you. This talk will cover how Lokahi can help you perform a number of management tasks (such as deploying configurations, restarting Apache Httpd and Tomcat, etc.), and how it is structured to help automate the runtime tasks of a Web infrastructure.
+
+### FF08 - Enterprise Integration made easy with ServiceMix 4.0<a id="ff08"></a>
+
+**Speaker:** [[]Guillaume Nodet](speakers#s6551)
+
+Apache ServiceMix is an Open Source ESB (Enterprise Service Bus) that combines the functionality of a Service Oriented Architecture and an Event Driven Architecture to create an agile, enterprise ESB. Join this talk to find out more about ServiceMix 4.0, the next major version of the most popular open source JBI implementation.
+
+### FF09 - Apache NMaven - Supporting .NET, Mono, & dotGNU with Maven<a id="ff09"></a>
+
+**Speaker:** [[]Brett Porter](speakers#s5632)
+
+With increasing demand for Maven to support .NET-based and mixed-language projects, the intention of the NMaven project is to develop plugins and integration for Maven to make building and using .NET languages a first-class citizen in Maven.
+
+### FF10 - Why the heck should YOU care about Apache UIMA?<a id="ff10"></a>
+
+**Speaker:** [[]Marshall Schor](speakers#s6558)
+
+The Apache UIMA Project is a component framework for the analysis of unstructured data. You-ee-ma is making waves in academic and commercial circles, and some new synergies with other Apache projects are budding. We'll show some intriguing applications making use of the UIMA framework, and ask for your participation in hooking into some specific Apache technologies, for mutual benefit and a few good beers.
+
+### FF11 - Building Web Services with Apache CXF<a id="ff11"></a>
+
+**Speaker:** [[]Daniel Kulp](speakers#s6552)
+
+Apache CXF helps you build and develop services using frontend programming APIs, like JAX-WS. These services can speak a variety of protocols such as SOAP, XML/HTTP, RESTful HTTP, or CORBA and work over a variety of transports such as HTTP, JMS or JBI.
+
+### FF12 - Apache Sanselan - A Pure-Java Image Library<a id="ff12"></a>
+
+**Speaker:** [[]Carsten Ziegeler](speakers#s1601)
+
+There are many libraries dealing with various image formats in Java land - the new project in incubation, Sanselan, provides a portable toolkit for reading and writing a variety of image formats. A common simple to use API provides access to both, the meta data and the binary information. This talk gives an overview about the Sanselan project.
+
+### FF13 - Apache OpenJPA - Standards-based Object Relational Mapping<a id="ff13"></a>
+
+**Speaker:** [[]Craig Russell](speakers#s6560)
+
+OpenJPA is now integrated with several other open source projects. Here's what we do that goes beyond the standards. Here's what we're planning for next release. Here's how we plan to grow. Here's what we're doing to be the #1 ORM solution in open source. Here's how it's integrated with other projects, here and at Apache. Here are some things you might want to know about when integrating it into your project.
+
+### FF14 - Zero to EE in 5 minutes with Tomcat & OpenEJB<a id="ff14"></a>
+
+**Speaker:** [[]Dain Sundstrom](speakers#s6561)
+
+The OpenEJB plugin adds JEE features to Tomcat without the complexity of a traditional JEE server. OpenEJB's unique approach to JEE augments a standalone Tomcat server (instead of embedding Tomcat into the JEE server), ensuring that all Tomcat features and behaviors remain so that applications do not have to be retooled just to add JPA, JMS or EJB.
+
+### FF15 - Apache Tika -An extensible, configurable content-analysis framework<a id="ff15"></a>
+
+**Speaker:** [[]Jukka Zitting](speakers#s6325)
+
+Tika is a new content analysis framework borne from the desire to factor our commonality from the Apache Nutch search engine framework. Tika provides a mime detection framework, an extensible parsing framework and metadata environment for content analysis. Though in its nascent stages, progress on Tika has recently taken shape and the project is nearing a stable 0.1 release.
+
+In this talk, we'll describe the core APIs of Tika and discuss its use in several distinct domains including search engines, scientific data dissemination and an industrial setting.
+
+### FF16 - The Jini in the River<a id="ff16"></a>
+
+**Speaker:** [[]Gianugo Rabellino](speakers#s3749)
+
+Apache River is a new podling in the Apache Incubator to continue development and advancement of the Jini technology core infrastructure.
+
+Join us in this talk and find out all the latest and greatest from the official implementation of Jini.
+
+### FF17 - Apache httpd alternatives with mod_ftp<a id="ff17"></a>
+
+**Speaker:** [[]William A. Rowe, Jr.](speakers#s6562)
+
+As much as http is ubiquitous today for almost all transfer needs, there remains a legacy niche for reliable FTP file transfers. Anyone with a dead or corrupted browser has fallen back on grabbing their favorite, latest browser via ftp, and in fact it's the most portable file transfer mechanism ever created. This Fast Feather track will introduce you to the mod_ftp solution for serving content and transfering data using FTP, with implicit or explicit SSL/TLS encryption support. You'll learn what it can accomplish for you, when it is a suitable alternative to running ftpd, and when it's not.
+
+### FF18 - Introducing mod_dns for the Apache HTTP Server<a id="ff18"></a>
+
+**Speaker:** [[]Isaac Goldstand](speakers#s6563)
+
+This session will introduce the new mod_dns protocol module for the Apache httpd project. We'll talk about what it can already do, what we want it to eventually do, and give you a chance to talk about what you'd like it to do. We'll also briefly discuss the work being done on non-TCP protocols inside the httpd project.
