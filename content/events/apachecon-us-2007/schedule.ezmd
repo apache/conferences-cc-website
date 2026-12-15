@@ -1,0 +1,62 @@
+title: Schedule
+template: page-event-default
+ref: apachecon-us-2007
+
+The schedule as shown on the original site. Select a session title for its abstract.
+
+## Monday, 12 November (Training Day 1)<a id="day12"></a>
+
+| Time | Training Track 1 | Training Track 2 | Training Track 4 | Training Track 5 | Training Track 6 |
+|---|---|---|---|---|---|
+| 10:00 | [[]FULL DAY TRAINING: Administering Apache Tomcat 6](sessions#t1915)<br>Steve Heckler | [[]Scalable Internet Architectures](sessions#t1877)<br>Theo Schlossnagle | [[]Using Maven Effectively: Projects from Zero to Infinity](sessions#t2060)<br>Jason Van Zyl | [[]Lucene Boot Camp](sessions#t1859)<br>Grant Ingersoll | [[]JCR Content Management](sessions#t2031)<br>Jukka Zitting |
+| 14:30 |  | [[]Advanced Production Troubleshooting](sessions#t1878)<br>Theo Schlossnagle |  |  | [[]Jetspeed Beyond the Portal: EAI with Jetspeed and Apache projects](sessions#t2021)<br>David Taylor |
+
+Training sessions were full-day (10:00) or half-day (14:30 start) classes.
+
+## Tuesday, 13 November (Training Day 2)<a id="day13"></a>
+
+| Time | Training Track 1 | Training Track 2 | Training Track 3 | Training Track 4 | Training Track 6 | Training Track 7 |
+|---|---|---|---|---|---|---|
+| 10:00 | [[]Apache HTTP Server Cookbook](sessions#t1934)<br>Rich Bowen | [[]PHP Best Practices](sessions#t2072)<br>Laura Thomson<br>[[]Media & Analyst Training](sessions#t1952)<br>Sally Khudairi |  | [[]Deploying the Apache Synapse ESB in your enterprise](sessions#t1926)<br>Paul Fremantle | [[]Java EE 5.0 App Development on Geronimo simplified using Eclipse](sessions#t2003)<br>Shiva Kumar H R | [[]Portlet Development using the new JSR-286 (Portlet v2) API](sessions#t2055)<br>Noel Bergman |
+| 14:30 | [[]Apache mod_rewrite Cookbook](sessions#t1933)<br>Rich Bowen |  | [[]Quickstart Axis2/Java - from Newbie to SOAP Guru](sessions#t1900)<br>Deepal Jayasinghe | [[]Building composite applications with SCA and Apache Tuscany](sessions#t2053)<br>Jean-Sebastien Delfino |  |  |
+
+Training sessions were full-day (10:00) or half-day (14:30 start) classes.
+
+## Wednesday, 14 November (ApacheCon Day 1)<a id="day14"></a>
+
+| Time | Track 1 | Track 2 | Track 3 | Track 4 |
+|---|---|---|---|---|
+| 08:00 | Registration | Registration | Registration | Registration |
+| 09:00 | [[]STATE OF THE FEATHER](sessions#t2082)<br>Jim Jagielski | [[]STATE OF THE FEATHER](sessions#t2082)<br>Jim Jagielski | [[]STATE OF THE FEATHER](sessions#t2082)<br>Jim Jagielski | [[]STATE OF THE FEATHER](sessions#t2082)<br>Jim Jagielski |
+| 09:30 | [[]Web 3.0 = The Live Web](sessions#t2086)<br>Doc Searls | [[]Web 3.0 = The Live Web](sessions#t2086)<br>Doc Searls | [[]Web 3.0 = The Live Web](sessions#t2086)<br>Doc Searls | [[]Web 3.0 = The Live Web](sessions#t2086)<br>Doc Searls |
+| 10:30 | [[]Mod_wombat: Multi-threaded Scripting in the Apache HTTP Server in Lua](sessions#t2020)<br>Brian McCallister | [[]Hacking Apache Tomcat - Secrets Revealed](sessions#t1864)<br>Filip Hanik | [[]Apache Roller and Blogs as a Web Development Platform](sessions#t2023)<br>David Johnson | [[]Panel: The Business of Open Source - Power, Prestige, and Propulsion](sessions#t1951)<br>Sally Khudairi and Geir Magnusson |
+| 11:30 | [[]Apache Felix - A Standard Plugin Model for Apache](sessions#t1941)<br>Richard Hall | [[]Apache MINA - The High-Performance Protocol Construction Toolkit](sessions#t1969)<br>Peter Royal | [[]Hacking Atom with Apache Abdera](sessions#t1913)<br>Garrett Rooney | [[]The Case for Open Development](sessions#t1905)<br>Gianugo Rabellino |
+| 14:00 | [[]From CGI to mod_perl 2.0, Fast!](sessions#t1920)<br>Philippe M. Chiasson | [[]JCR in Action - Content-based Applications with Apache Jackrabbit](sessions#t1956)<br>Carsten Ziegeler | [[]Distributing Data - Using RDF at The Apache Software Foundation](sessions#t1908)<br>David Reid | [[]Open Development Inside the Enterprise](sessions#t2057)<br>Phil Steitz |
+| 15:00 | [[]mod_perl for Speed Freaks!](sessions#t1919)<br>Philippe M. Chiasson | [[]Zero Latency HTTP - The Comet Technique](sessions#t1863)<br>Filip Hanik | [[]XSLT and XPath - Without the Pain!](sessions#t1928)<br>Bertrand Delacretaz | [[]Apache Enterprise Integration Techniques](sessions#t2077)<br>Arje Cahn |
+| 16:30 | [[]PHP Web Services 2007](sessions#t1871)<br>Christian Wenz | [[]Rich Internet Application using Apache Derby and Comet](sessions#t1985)<br>Jeanfrancois Arcand & Francois Orsini | [[]Apache Harmony - Building Java SE in Open Source](sessions#t1903)<br>Geir Magnusson Jr. | [[]What's In It for Me? How Your Company Can Benefit from Opening Code](sessions#t2001)<br>Brian Fitzpatrick |
+| 17:30 | [[]Writing Secure Web Applications with PHP](sessions#t2075)<br>Chris Shiflett | [[]Why Google Likes the Apache License](sessions#t2051)<br>Greg Stein | [[]Maven The Beautiful City: A Gentle Introduction To Apache Maven](sessions#t2059)<br>Jason Van Zyl | [[]How to Run a Business Around The Apache Software Foundation](sessions#t1971)<br>Sanjiva Weerawarana |
+
+## Thursday, 15 November (ApacheCon Day 2)<a id="day15"></a>
+
+| Time | Track 1 | Track 2 | Track 3 | Track 4 |
+|---|---|---|---|---|
+| 08:00 | Registration | Registration | Registration | Registration |
+| 09:00 | [[]Apache Maven Best Practices](sessions#t2016)<br>Brett Porter | [[]Comparing Java Web Frameworks](sessions#t1994)<br>Matt Raible | [[]What's new in Apache HTTP Server 2.2](sessions#t2070)<br>Jim Jagielski | [[]Competing for Contracts](sessions#t2080)<br>Will Glass-Husain |
+| 10:00 | [[]Juggling Java EE with Enterprise Maven](sessions#t2035)<br>Jesse McConnell | [[]Java and the JCP - A Layperson's Tour of Java Specification Licensing](sessions#t1902)<br>Geir Magnusson Jr. | [[]Introduction to Apache mod_rewrite](sessions#t1937)<br>Rich Bowen | [[]Behind the Scenes of The Apache Software Foundation](sessions#t1930)<br>Lars Eilebrecht |
+| 11:30 | [[]The Semantic Web, Why the Open-Source](sessions#t2105)<br>Ora Lassila | [[]The Semantic Web, Why the Open-Source](sessions#t2105)<br>Ora Lassila | [[]The Semantic Web, Why the Open-Source](sessions#t2105)<br>Ora Lassila | [[]The Semantic Web, Why the Open-Source](sessions#t2105)<br>Ora Lassila |
+| 14:00 | [[]Apache Jakarta Cactus](sessions#t2079)<br>Petar Tahchiev | [[]A little REST and Relaxation](sessions#t2012)<br>Roy T. Fielding | [[]Apache HTTP Server Performance Tuning Part 1: Scaling Up](sessions#t2036)<br>Sander Temme | [[]How to Participate at The Apache Software Foundation](sessions#t2041)<br>Jean Anderson |
+| 15:00 | [[]Apache James - The Complete Email Application Platform](sessions#t1861)<br>Noel Bergman | [[]WS-* vs. REST: Facts, Myths and Lies](sessions#t1882)<br>Sanjiva Weerawarana | [[]Apache HTTP Server Performance Tuning Part 2: Scaling Out](sessions#t2037)<br>Sander Temme | [[]How to make Friends and Influence Projects](sessions#t1881)<br>Henri Yandell |
+| 16:30 | [[]Getting Up to Speed with Apache iBatis](sessions#t1909)<br>Carsten Ziegeler | [[]Building scalable, reliable, and secure RESTful services](sessions#t1965)<br>Dan Diephouse | [[]Moving to Apache HTTP Server 2 at Yahoo!](sessions#t2047)<br>Brian France | [[]Open Source Community Anti-Patterns](sessions#t1990)<br>Ted Leung |
+| 17:30 | [[]The Great Apache *SOA* Bakeoff.](sessions#t2140)<br>Sanjiva Weerawarana | [[]Go Light with Apache Struts 2 and REST](sessions#t2058)<br>Don Brown | [[]Apache and CNN.com 2.0: HTTP Server as Glue](sessions#t1890)<br>Brian Akins | [[]Software Metrics Studies and OS Projects: academia vs infrastructure](sessions#t2048)<br>Santiago Gala |
+
+## Friday, 16 November (ApacheCon Day 3)<a id="day16"></a>
+
+| Time | Track 1 | Track 2 | Track 3 | Track 4 |
+|---|---|---|---|---|
+| 08:00 | Registration | Registration | Registration | Registration |
+| 09:00 | [[]Web Security With/Despite Web 2.0](sessions#t1873)<br>Christian Wenz | [[]Apache Solr: Out of the Box](sessions#t1992)<br>Chris Hostetter | [[]JSR-286: Portlet Specification 2.0 for Portal and Portlet Developers](sessions#t2007)<br>Ate Douma | [[]Open Source in China](sessions#t2028)<br>J Aaron Farr |
+| 10:00 | [[]Monitoring your Data Center using Apache and Ganglia](sessions#t1961)<br>Brad Nicholes | [[]Building a Vertical Search Site Using Apache Software](sessions#t1943)<br>Ken Krugler | [[]The Apache Portals Panel](sessions#t2006)<br>Carsten Ziegeler | [[]The Future of Apache Jakarta](sessions#t2078)<br>Martin van den Bemt |
+| 11:30 | [[]Distributed Access Control using a Certificate Authority](sessions#t1948)<br>David Reid | [[]Performance Tuning Apache Tomcat](sessions#t1916)<br>Steve Heckler | [[]Building your own portal with Apache Jetspeed-2 Enterprise Portal 2](sessions#t2008)<br>Ate Douma | [[]Apache Jakarta BSF: Add Scriptability to Your Java Application](sessions#t2054)<br>Rony G. Flatscher |
+| 14:00 | [[]Back to the Future and One Laptop Per Child](sessions#t2125)<br>Jim Gettys | [[]Back to the Future and One Laptop Per Child](sessions#t2125)<br>Jim Gettys | [[]Back to the Future and One Laptop Per Child](sessions#t2125)<br>Jim Gettys | [[]Back to the Future and One Laptop Per Child](sessions#t2125)<br>Jim Gettys |
+| 15:00 | [[]Advanced Reverse Proxy Load Balancing in Apache HTTP Server 2.2](sessions#t2071)<br>Jim Jagielski | [[]Apache Lucene Performance](sessions#t1953)<br>Grant Ingersoll | [[]Building Services for the Web and Enterprise with CXF](sessions#t1963)<br>Dan Diephouse | [[]JavaServer Faces Anti-Patterns](sessions#t1891)<br>Dennis Byrne |
+| 16:00 | [[]New Modular Authentication Architecture in Apache HTTP Server 2.2 and Beyond](sessions#t1960)<br>Brad Nicholes | [[]Advanced Indexing Techniques with Apache Lucene](sessions#t2017)<br>Michael Busch | [[]Apache Derby - Saucer Separation](sessions#t1982)<br>Rick Hillegas | [[]Advanced JavaServer Faces - Using cool JSF Technologies](sessions#t1975)<br>Matthias Wessendorf |

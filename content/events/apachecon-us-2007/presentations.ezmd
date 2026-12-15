@@ -1,0 +1,48 @@
+title: Presentations
+template: page-event-default
+ref: apachecon-us-2007
+
+Slides and handouts made available by speakers after the conference.
+
+| Session | Speaker | Slides |
+|---|---|---|
+| [[]Hacking Apache Tomcat - Secrets Revealed](sessions#t1864) | Filip Hanik | [[]ApacheConUS2007-HackingTomcat.ppt](/slides/us-2007/ApacheConUS2007-HackingTomcat.ppt) |
+| [[]Apache Roller and Blogs as a Web Development Platform](sessions#t2023) | David Johnson | [[]ApacheConUS2007-roller-session-2023.pdf](/slides/us-2007/ApacheConUS2007-roller-session-2023.pdf) |
+| [[]Apache Felix - A Standard Plugin Model for Apache](sessions#t1941) | Richard Hall | [[]apachecon.pdf](/slides/us-2007/apachecon.pdf) |
+| [[]Apache MINA - The High-Performance Protocol Construction Toolkit](sessions#t1969) | Peter Royal | [[]MINA_AC_US_2007.pdf](/slides/us-2007/MINA_AC_US_2007.pdf) |
+| [[]From CGI to mod_perl 2.0, Fast!](sessions#t1920) | Philippe M. Chiasson | [[]mod_perl-2.0-from-cgi-fast.pdf](/slides/us-2007/mod_perl-2.0-from-cgi-fast.pdf) |
+| [[]JCR in Action - Content-based Applications with Apache Jackrabbit](sessions#t1956) | Carsten Ziegeler | [[]ApacheConUS2007-JcrInAction.pdf](/slides/us-2007/ApacheConUS2007-JcrInAction.pdf) |
+| [[]mod_perl for Speed Freaks!](sessions#t1919) | Philippe M. Chiasson | [[]mod_perl-2.0-speed-freaks.pdf](/slides/us-2007/mod_perl-2.0-speed-freaks.pdf) |
+| [[]Zero Latency HTTP - The Comet Technique](sessions#t1863) | Filip Hanik | [[]ApacheConUS2007-ZeroLatencyHTTP.ppt](/slides/us-2007/ApacheConUS2007-ZeroLatencyHTTP.ppt) |
+| [[]XSLT and XPath - Without the Pain!](sessions#t1928) | Bertrand Delacretaz | [[]xpath-xslt-bdelacretaz-acus-2007.pdf](/slides/us-2007/xpath-xslt-bdelacretaz-acus-2007.pdf) |
+| [[]PHP Web Services 2007](sessions#t1871) | Christian Wenz | [[]phpwebservices2007.pdf](/slides/us-2007/phpwebservices2007.pdf) |
+| [[]Rich Internet Application using Apache Derby and Comet](sessions#t1985) | Jeanfrancois Arcand & Francois Orsini | [[]20070924_RIA_JavaDB_02.odp](/slides/us-2007/20070924_RIA_JavaDB_02.odp) |
+| [[]Apache Maven Best Practices](sessions#t2016) | Brett Porter | [[]AC_US_07Maven_Best_Practices_Brett_Porter.pdf](/slides/us-2007/AC_US_07Maven_Best_Practices_Brett_Porter.pdf) |
+| [[]Juggling Java EE with Enterprise Maven](sessions#t2035) | Jesse McConnell | [[]AC US 07 - Maven J2EE Nutshell.ppt](/slides/us-2007/AC_US_07_-_Maven_J2EE_Nutshell.ppt), [[]AC_US_07_-_Juggling_Java_EE_with_Enterprise_Apache_Maven.ppt](/slides/us-2007/AC_US_07_-_Juggling_Java_EE_with_Enterprise_Apache_Maven.ppt) |
+| [[]Behind the Scenes of The Apache Software Foundation](sessions#t1930) | Lars Eilebrecht | [[]apachecon2007us-asf-intro-paper.pdf](/slides/us-2007/apachecon2007us-asf-intro-paper.pdf), [[]apachecon2007us-asf-intro-slides.pdf](/slides/us-2007/apachecon2007us-asf-intro-slides.pdf) |
+| [[]Apache Jakarta Cactus](sessions#t2079) | Petar Tahchiev | [[]Petar_Tahchiev_Jakarta_Cactus.pdf](/slides/us-2007/Petar_Tahchiev_Jakarta_Cactus.pdf) |
+| [[]A little REST and Relaxation](sessions#t2012) | Roy T. Fielding | [[]200711_REST_ApacheCon.pdf](/slides/us-2007/200711_REST_ApacheCon.pdf) |
+| [[]Apache HTTP Server Performance Tuning Part 1: Scaling Up](sessions#t2036) | Sander Temme | [[]Performance_Up.ppt](/slides/us-2007/Performance_Up.ppt), [[]scalingup.pdf](/slides/us-2007/scalingup.pdf) |
+| [[]How to Participate at The Apache Software Foundation](sessions#t2041) | Jean Anderson | [[]ac-us-07-jta.pdf](/slides/us-2007/ac-us-07-jta.pdf) |
+| [[]Apache HTTP Server Performance Tuning Part 2: Scaling Out](sessions#t2037) | Sander Temme | [[]Performance_Out.ppt](/slides/us-2007/Performance_Out.ppt), [[]scalingout.pdf](/slides/us-2007/scalingout.pdf) |
+| [[]How to make Friends and Influence Projects](sessions#t1881) | Henri Yandell | [[]H2MPIP.pdf](/slides/us-2007/H2MPIP.pdf) |
+| [[]Getting Up to Speed with Apache iBatis](sessions#t1909) | Carsten Ziegeler | [[]ApacheConUS2007-ApacheiBatis.pdf](/slides/us-2007/ApacheConUS2007-ApacheiBatis.pdf) |
+| [[]Open Source Community Anti-Patterns](sessions#t1990) | Ted Leung | [[]ApacheCon_US_2007_-_Antipatterns.pdf](/slides/us-2007/ApacheCon_US_2007_-_Antipatterns.pdf) |
+| [[]Software Metrics Studies and OS Projects: academia vs infrastructure](sessions#t2048) | Santiago Gala | [[]2007-researchfriendly.org.pdf](/slides/us-2007/2007-researchfriendly.org.pdf) |
+| [[]Web Security With/Despite Web 2.0](sessions#t1873) | Christian Wenz | [[]web20security.pdf](/slides/us-2007/web20security.pdf) |
+| [[]Apache Solr: Out of the Box](sessions#t1992) | Chris Hostetter | [[]apache-solr-out-of-the-box.pdf](/slides/us-2007/apache-solr-out-of-the-box.pdf) |
+| [[]JSR-286: Portlet Specification 2.0 for Portal and Portlet Developers](sessions#t2007) | Ate Douma | [[]ApacheConUS2007-T2007-JSR-286.pdf](/slides/us-2007/ApacheConUS2007-T2007-JSR-286.pdf) |
+| [[]Open Source in China](sessions#t2028) | J Aaron Farr | [[]open_source_in_china.pdf](/slides/us-2007/open_source_in_china.pdf) |
+| [[]Monitoring your Data Center using Apache and Ganglia](sessions#t1961) | Brad Nicholes | [[]ApacheconUS2007_ganglia_monitoring.ppt](/slides/us-2007/ApacheconUS2007_ganglia_monitoring.ppt) |
+| [[]Building a Vertical Search Site Using Apache Software](sessions#t1943) | Ken Krugler | [[]ACUS_2007_Ken_Krugler.ppt](/slides/us-2007/ACUS_2007_Ken_Krugler.ppt) |
+| [[]Performance Tuning Apache Tomcat](sessions#t1916) | Steve Heckler | [[]tomcat_performance_tuning_20071015.ppt](/slides/us-2007/tomcat_performance_tuning_20071015.ppt) |
+| [[]Apache Jakarta BSF: Add Scriptability to Your Java Application](sessions#t2054) | Rony G. Flatscher | [[]ACUS-07-BSF-Rony-Flatscher-v20071020.pdf](/slides/us-2007/ACUS-07-BSF-Rony-Flatscher-v20071020.pdf), [[]ACUS-07-BSF-Rony-Flatscher-v20071023.pdf](/slides/us-2007/ACUS-07-BSF-Rony-Flatscher-v20071023.pdf) |
+| [[]Apache Lucene Performance](sessions#t1953) | Grant Ingersoll | [[]LucenePerformance.ppt](/slides/us-2007/LucenePerformance.ppt) |
+| [[]JavaServer Faces Anti-Patterns](sessions#t1891) | Dennis Byrne | [[]ApacheCon2007US_dennisbyrne_jsf.ppt](/slides/us-2007/ApacheCon2007US_dennisbyrne_jsf.ppt) |
+| [[]New Modular Authentication Architecture in Apache HTTP Server 2.2 and Beyond](sessions#t1960) | Brad Nicholes | [[]ApacheconUS2007_autharch.ppt](/slides/us-2007/ApacheconUS2007_autharch.ppt) |
+| [[]Advanced Indexing Techniques with Apache Lucene](sessions#t2017) | Michael Busch | [[]AdvancedIndexingLucene.ppt](/slides/us-2007/AdvancedIndexingLucene.ppt) |
+| [[]Apache Derby - Saucer Separation](sessions#t1982) | Rick Hillegas | [[]saucerSeparation.odp](/slides/us-2007/saucerSeparation.odp) |
+
+## Other materials
+
+- [[]ApacheConUS2007-FromAToO.pdf](/slides/us-2007/ApacheConUS2007-FromAToO.pdf): "From A(valon) to O(SGi): The Future of Modular (Web) Applications" by Carsten Ziegeler and Felix Meschberger. The archive does not say which session it belongs to.

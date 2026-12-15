@@ -376,7 +376,8 @@ events:
   - name: ApacheCon US 2007
     nav:
     ref: apachecon-us-2007
-    href: http://archive.apachecon.com/us2007
+    href: /events/apachecon-us-2007
+    image: /images/events/event-card-apachecon-us-2007.webp
     registrationHref:
     startDate: 2007-11-12
     endDate: 2007-11-16
