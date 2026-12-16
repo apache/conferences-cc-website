@@ -1,0 +1,29 @@
+title: Schedule
+template: page-event-default
+ref: apachecon-cn-2008
+
+## Apache Meet Up at the Intel offices, Beijing
+
+### Friday, 5 December 2008
+
+Join local and international Apache committers, developers and users in this one day symposium.
+
+| Time | Session | Speaker |
+|------|---------|---------|
+| 10:00 | Welcome / About Apache | Justin Erenkrantz |
+| 10:20 | Intel and Open Source | Elton Yang |
+| 10:40 | Open Source in China | Professor Lu Shouqun |
+| 11:00 | Integration of Apache Servicemix and Apache CXF | 方越 (Freeman Fang) |
+| 12:00 | Apache CXF and Camel | Willem Jiang |
+| 12:30 | Lunch break | |
+| 13:30 | Apache Discussion Panel | J. Aaron Farr |
+| 14:00 | Apache and Open Solaris Community | Cao Xiping |
+| 14:30 | Solaris and AMP | Case Cao |
+| 15:00 | Develop JVM with Apache Harmony | Xiao-Feng Li |
+| 16:00 | Firefox in China | Li Gong |
+
+## BarCamp Beijing at the Intel offices, Beijing
+
+### Saturday, 6 December 2008
+
+BarCamp returned to Beijing, China with a full day of user-generated sessions. More information was on the [[]BarCamp Beijing](https://web.archive.org/web/20080605054432/http://www.barcamp.org:80/BarCampBeijing) wiki.
