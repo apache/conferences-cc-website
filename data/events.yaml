@@ -353,6 +353,16 @@ events:
     displayDate: March 23-27, 2009
     year: 2009
     location: Amsterdam, Netherlands
+  - name: Apache Meet Up Beijing 2008
+    nav:
+    ref: apachecon-cn-2008
+    href: /events/apachecon-cn-2008
+    registrationHref:
+    startDate: 2008-12-05
+    endDate: 2008-12-06
+    displayDate: December 5-6, 2008
+    year: 2008
+    location: Beijing, China
   - name: ApacheCon US 2008
     nav:
     ref: apachecon-us-2008
