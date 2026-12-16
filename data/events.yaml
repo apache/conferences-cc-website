@@ -363,6 +363,7 @@ events:
     displayDate: December 5-6, 2008
     year: 2008
     location: Beijing, China
+    image: /images/events/event-card-apachecon-cn-2008.webp
   - name: ApacheCon US 2008
     nav:
     ref: apachecon-us-2008
