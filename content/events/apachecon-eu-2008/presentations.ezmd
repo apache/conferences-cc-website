@@ -1,0 +1,23 @@
+title: Presentations
+template: page-event-default
+ref: apachecon-eu-2008
+
+Slides made available by speakers after the conference.
+
+| Session | Speaker | Slides |
+|---|---|---|
+| [[]Apache HTTP Server Performance Tuning Part 1: Scaling Up](sessions#t2411) | Sander Temme | [[]2411-Performance_Up.pptx](/slides/eu-2008/2411-Performance_Up.pptx) |
+| [[]Apache HTTP Server Performance Tuning Part 2: Scaling Out](sessions#t2614) | Sander Temme | [[]2614-Performance_Out.pptx](/slides/eu-2008/2614-Performance_Out.pptx) |
+| [[]Programming with Hadoop's Map/Reduce](sessions#t2524) | Owen O'Malley | [[]HadoopProgramming.pdf](/slides/eu-2008/HadoopProgramming.pdf) |
+| [[]Hardening Enterprise Apache Installations Against Attacks](sessions#t2616) | Sander Temme | [[]Hardening_Enterprise_Apache.pptx](/slides/eu-2008/Hardening_Enterprise_Apache.pptx) |
+| [[]Scaling the download infrastructure with your success](sessions#t2488) | Peter Poeml | [[]apachecon08-mirrors.pdf](/slides/eu-2008/apachecon08-mirrors.pdf) |
+| [[]Break My Site](sessions#t2416) | Jeremy Quinn | [[]break-my-site.pdf](/slides/eu-2008/break-my-site.pdf) |
+| [[]A gentle introduction to the Apache Portable Runtime](sessions#t2580) | Davi Arnaut | [[]gentle-apr.pdf](/slides/eu-2008/gentle-apr.pdf) |
+| [[]Load-balancing with Apache HTTPD 2.2 and later](sessions#t2513) | Erik Abele | [[]httpd-load-balancing.pdf](/slides/eu-2008/httpd-load-balancing.pdf) |
+| [[]Kerberos and Single Sign-on with HTTP](sessions#t2454) | Joe Orton | [[]kerb-sso-http.pdf](/slides/eu-2008/kerb-sso-http.pdf) |
+
+## Other materials
+
+- [[]mahout_fast_feather.pdf](/slides/eu-2008/mahout_fast_feather.pdf), slides from the Mahout Fast Feather talk (no session entry exists for it)
+
+The original site also pointed to more slides on the [[]ApacheCon wiki](http://wiki.apache.org/apachecon/ApacheConEu08PresentationSlides).
