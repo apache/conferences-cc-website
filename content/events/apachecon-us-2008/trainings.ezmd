@@ -1,0 +1,37 @@
+title: Trainings
+template: page-event-default
+ref: apachecon-us-2008
+
+ApacheCon Training classes run the two days prior to the main conference event. These half-day, full-day and two-day classes are taught by the experts and creators of the technology subjects. Registration for the courses is separate to the standard conference fees.
+
+*See [[]Monday](schedule#day03) and [[]Tuesday's](schedule#day04) schedule for the Training classes being offered.*
+
+#### Available Courses
+
+[[]Everything Tomcat - Administering, Tuning, Troubleshooting and Develop](sessions#t13) by [[]Filip Hanik](speakers#s73)
+
+[[]Advanced Production Troubleshooting](sessions#t79) by [[]Theo Schlossnagle](speakers#s53)
+
+[[]Web Application Security Bootcamp](sessions#t80) by [[]Christian Wenz](speakers#s4)
+
+[[]Practical Problem Solving with Hadoop](sessions#t93) by [[]Milind Bhandarkar](speakers#s75)
+
+[[]OFBiz Functionality Overview](sessions#t112) by [[]David E. Jones](speakers#s82)
+
+[[]OFBiz Framework Development - 2-Day Training](sessions#t108) by [[]Jacopo Cappellato](speakers#s80)
+
+[[]Lucene Boot Camp](sessions#t69) by [[]Grant Ingersoll](speakers#s8)
+
+[[]Scaling Apache hands-on](sessions#t71) by [[]Colm MacCarthaigh](speakers#s39)
+
+[[]Apache Nuts to Bolts](sessions#t98) by [[]William A. Rowe Jr.](speakers#s38)
+
+[[]Real World Axis2/Java: Highlighting Performance and Scalability](sessions#t74) by [[]Deepal Jayasinghe](speakers#s70)
+
+[[]Groovy tutorial](sessions#t75) by [[]Paul King](speakers#s21)
+
+[[]Apache Nuts to Bolts](sessions#t99) by [[]William A. Rowe Jr.](speakers#s38)
+
+[[]Apache Maven, End-to-end](sessions#t89) by [[]Brett Porter](speakers#s25)
+
+[[]Solr Boot Camp](sessions#t91) by [[]Erik Hatcher](speakers#s32)

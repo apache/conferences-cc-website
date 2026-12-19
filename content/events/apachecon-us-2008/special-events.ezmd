@@ -1,0 +1,108 @@
+title: Special Events
+template: page-event-default
+ref: apachecon-us-2008
+
+## Overview
+
+ApacheCon’s Special Events bring the conference to life, and New Orleans will be no exception. The fun continues with stimulating receptions, lively presentations, thought-provoking Birds of a Feather sessions (BOFs), and quick-witted sessions such as the Lightning Talks.
+
+#### Hackathon | 3-4 November
+
+Sponsored by HotWax Media
+
+Previously closed to the general public, this year the Apache community welcomes everyone to join in the two-day codefest called [[]Hackathon](special-events#hackathon)! If you are interested and have the desire and skills to code and develop Open Source software, please consider joining us. Check on our [[]CrowdVine site](http://apacheconus2008.crowdvine.com/) to see which projects and committers are going to be on-hand. The Hackathon will start at about 10:00 on Monday.
+
+#### BarCampApache | 4 November
+
+Sponsored by BMC Software, and Progress Software
+
+BarCampApache is the first Apache-focused unconference. It will gather people interested in The Apache Software Foundation and it's various projects to share and learn in a completely open environment. BarCampApache will be intense with discussions, demos and interaction from participants packed into an ad-hoc, participant-driven event. BarCampApache is free, but due to a limit in size, pre-registration is required.
+
+#### Welcome Reception & Key Signing | 5 November
+
+Sponsored by HotWax Media
+
+Join us Wednesday evening to relax and meet and geek with the people you have seen all day but have been too busy with the conference to really sit down and talk to. Have a bit of food and a glass of beer or wine and enjoy yourself!
+
+#### Lightning Talks | 6 November
+
+Sponsored by Google
+
+This lively session has become a fun and expected ApacheCon tradition! Thursday evening, after the day's sessions are done, we will gather in the main hall and the **BEER will flow**. As a community, taking time to laugh together is as important as taking time to code together. The Lightning Talks are spontaneous and each year has its own unique highlights. Topics can be of any sort, as long as they relate to the ASF or to ASF projects.
+
+#### Hadoop Camp | 6-7 November
+
+Sponsored by Yahoo! Developer Network
+
+![[]Camp logo](/images/events/apachecon-us-2008/Hadoop_Camp_logo_180.jpg)
+
+[[]Hadoop Camp](hadoop-camp)will bring together leaders from the Hadoop developer and user communities to share their experiences. Sessions will cover topics in the areas of extensions being developed for Hadoop and related sub-projects, applications being built and deployed on Hadoop, and interactive discussions on future directions.
+
+#### Hadoop Hack Contest
+
+Sponsored by cloudera
+
+New to Hadoop? Have some data you want to analyze? Have an idea to improve performance? Just want to play with TBs of data for its own sake? Cloudera is providing access to an Apache Hadoop cluster in the cloud, cool data, support staff and awarding prizes for the coolest hacks and applications. Get details and register: [[]cloudera.com](http://www.cloudera.com/)
+
+#### ApacheCon Raffle | 7 November
+
+Sponsored by HALO Worldwide and ThinkGeek
+
+All registered attendees are automatically entered in the ApacheCon Raffle. Join us at the Closing Plenary on Friday, where randomly-selected individuals receive fabulous giveaways such as cool gadgets, T-shirts, timepieces, electronics, and more! The catch? You have to be there to win!
+
+#### Voluntourism Day | 8 November
+
+ApacheCon is arranging a [[]"voluntourism" activity](special-events#volunteer) to support the rebuilding and revitalization of New Orleans. We invite our members, committers, and attendees to stay an extra day to make a difference in the real world, and pitch in to help!
+
+## Hackathon<a id="hackathon"></a>
+
+Sponsored by![[]HWM logo](/images/events/apachecon-us-2008/Hotwax_jpg.jpg)
+
+What is the **Apache Hackathon**? The Hackathon is what you get when you mix an open space, reliable wifi, plenty of power, and a room full of Apache Committers together. Always informal and lots of fun, the Hackathon is an opportunity for Apache developers to meet in person, discuss project plans, squash bugs and hack code. Previously closed to the general public, this year the Apache community welcomes everyone to join in the codefest! Apache Hackathon is held over the two days prior to the main three-day conference, 3-4 November. Also special this year, [[]BarCampApache](special-events#barcamp) will be held during the second day of the Hackathon, Tuesday, November 4th.
+
+If you are interested and have the desire and skills to code and develop Open Source software, please consider joining us. Check on our [[]CrowdVine](http://apacheconus2008.crowdvine.com/) site to see which projects and committers are going to be on-hand. The Hackathon will start at about 10:00 on Monday.
+
+## BarCamp Apache<a id="barcamp"></a>
+
+New this year, ApacheCon will host its own unconference! Coinciding with the second day of the ApacheCon Hackathon event, Barcamp Apache is a free dynamics get-together open to the public. Like other unconferences, the schedule will be determined by the participants.
+
+To register, visit the Barcamp Apache wiki for more details.
+
+## Volunteer day: rebuilding New Orleans<a id="volunteer"></a>
+
+On November 8th, the Saturday after the conference from approximately 9am to 5pm, ApacheCon is arranging a volunteer event to help rebuild a small part of New Orleans. We welcome our Members, Committers, and attendees to [[]stay the Saturday](http://apacheconus2008.crowdvine.com/talks/show/2787) following the conference to help us make a difference in the **real** world.
+
+### Our current volunteer plan
+
+Please [[]signup on our CrowdVine event listing](http://apacheconus2008.crowdvine.com/talks/show/2787), and meet by 8:30am in the Sheraton lobby, where the planners will arrange transport over to the work site. We'll be working on updating the landscaping and helping to finish up a rebuilt home, including installing a fence around the property. We already have the raw materials for the fence, and various hand tools needed.
+
+The Beacon of Hope coordinators will provide water on-site, and SCP our conference producer will provide lunch of po'boys, muffaletta, and sandwitches for workers at or near the site. Please dress appropriately to spend the day outdoors and working in the yard.
+
+We'll actually be travelling to this address (but please: work with us to arrange transport, so we don't lose anyone):
+
+969 Porteous Street&daddr=969+Porteous+St,+New+Orleans,+LA+70124&hl=en&geocode=CeHuynoqSCVrFUYHyQEdr66h-iGz_u9K6yKEPg%3B&mra=pe&mrcr=0&sll=29.968086,-90.110087&sspn=0.164474,0.311737&ie=UTF8&t=h&z=13)
+New Orleans, LA, 70124
+
+If you **have your own car** here and can volunteer to drive people to and from the event, please let one of the conference planners know!
+
+We'll have more details shortly; please be sure to [[]signup on our CrowdVine event listing](http://apacheconus2008.crowdvine.com/talks/show/2787) so we have a count of who's coming! Note: please do not travel independently to the work site without speaking with one of the conference organizers so we have a count of who to expect.
+
+### Why We're Doing This
+
+One of the reasons we selected New Orleans for our venue was to try to help out. Not only can we help by bringing ApacheCon's business into the city, we can also band together and work with a local non-profit to make a real difference with our hands.
+
+Our planning team and Justin Erenkrantz have talked with the [[]Beacon of Hope Resource Center](http://www.lakewoodbeacon.org/) to arrange for an ApacheCon group volunteer activity during the day of Saturday, November 8th. We'll be able to accommodate all skillsets in our volunteer work. From the Beacon of Hope site, they're looking for:
+
+**Types of Tasks:** light work helping with sign-in or distributing trashbags; medium strength required to pick up and bag or stack trash; volunteers with strong arms, legs and backs for digging out shrubs; and chainsaw- savvy volunteers to cut down dead shrubs and small trees.
+
+While we're hopeful there are some folks who are happy yielding a chainsaw, there will be plenty of room for folks who want to help organize or do lighter tasks. Basically, if you show up, fear not: we'll find a way to put \*everyone\* to good use helping out in the city, whatever your physical abilities.
+
+#### How to volunteer
+
+For now, please head over to our CrowdVine site and [[]signup to attend](http://apacheconus2008.crowdvine.com/talks/show/2787). Feel free to leave comments or questions for other attendees there.
+
+We hope that as many of our attendees who can stay Saturday will say yes, and will help ApacheCon make a difference in the real world. If you can attend, be sure to book your travel appropriately. Being able to stay through Saturday night is ideal, but there will be plenty of opportunity for people who need to travel home Saturday evening. Be sure to pack one set of outdoor clothes, as well.
+
+More information about the volunteer event location, getting to the event, and facilities and lunches will be provided to everyone who checks off "Yes" above, and will also be available at the conference.
+
+We look forward to seeing you at ApacheCon!

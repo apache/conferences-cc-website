@@ -1,0 +1,138 @@
+title: Schedule
+template: page-event-default
+ref: apachecon-us-2008
+
+The schedule as shown on the original site. Select a session title for its abstract.
+
+## Monday, 3 November 2008<a id="day03"></a>
+
+| Time | Nuts & Bolts<br>Napoleon A1 | Tomcat<br>Napoleon A2 | Scaling<br>Napoleon A3 | Media/Speaker<br>Napoleon B1 | WebDev<br>Napoleon D2 | Lucene<br>Napoleon D3 | Developers<br>Other Room | SOA/Enterprise<br>Poydras | Hadoop<br>Room 11 TBD | OFBiz 2Day Training<br>Room 13 TBD |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 10:00 | [[]Apache Nuts to Bolts](sessions#t98)<br>William A. Rowe Jr. | [[]Everything Tomcat - Administering, Tuning, Troubleshooting and Develop](sessions#t13)<br>Filip Hanik | [[]Scaling Apache hands-on](sessions#t71)<br>Colm MacCarthaigh | [[]Media & Analyst Training](sessions#t77)<br>Sally Khudairi | [[]Advanced Production Troubleshooting](sessions#t79)<br>Theo Schlossnagle | [[]Lucene Boot Camp](sessions#t69)<br>Grant Ingersoll | [[]Groovy tutorial](sessions#t75)<br>Paul King |  |  | [[]OFBiz Framework Development - 2-Day Training](sessions#t108)<br>Jacopo Cappellato |
+| 10:30 | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) |  |  | (continued) |
+| 11:00 | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) |  |  | (continued) |
+| 11:30 | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) |  |  | (continued) |
+| 12:00 | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) |  |  | (continued) |
+| 12:30 | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) |  |  | (continued) |
+| 13:00 | Lunch Break | Lunch Break | Lunch Break | Lunch Break | Lunch Break | Lunch Break | Lunch Break | Lunch Break | Lunch Break | Lunch Break |
+| 13:30 | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 14:00 | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 14:30 | [[]Apache Nuts to Bolts](sessions#t102)<br>William A. Rowe Jr. | [[]Everything Tomcat - Administering, Tuning, Troubleshooting and Develop](sessions#t14)<br>Filip Hanik | [[]Scaling Apache hands-on](sessions#t72)<br>Colm MacCarthaigh | [[]Intermediate Media & Analyst Training](sessions#t78)<br>Sally Khudairi | [[]Web Application Security Bootcamp](sessions#t80)<br>Christian Wenz | [[]Lucene Boot Camp](sessions#t70)<br>Grant Ingersoll | [[]Groovy tutorial](sessions#t76)<br>Paul King | [[]Real World Axis2/Java: Highlighting Performance and Scalability](sessions#t74)<br>Deepal Jayasinghe | [[]Practical Problem Solving with Hadoop](sessions#t93)<br>Milind Bhandarkar | [[]OFBiz Framework Development - 2-Day Training](sessions#t109)<br>Jacopo Cappellato |
+| 15:00 | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 15:30 | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 16:00 | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 16:30 | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 17:00 | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 17:30 |  |  |  |  |  |  |  |  |  |  |
+
+## Tuesday, 4 November 2008<a id="day04"></a>
+
+| Time | Nuts & Bolts<br>Napoleon A1 | Tomcat<br>Napoleon A2 | Scaling<br>Napoleon A3 | Search<br>Napoleon D2 | Lucene<br>Napoleon D3 | Developers<br>Poydras | OFBiz Overview<br>Room 12 TBD | OFBiz 2Day Training<br>Room 13 TBD |
+|---|---|---|---|---|---|---|---|---|
+| 10:00 | [[]Apache Nuts to Bolts](sessions#t99)<br>William A. Rowe Jr. | [[]Everything Tomcat - Administering, Tuning, Troubleshooting and Develop](sessions#t65)<br>Filip Hanik | [[]Scaling Apache hands-on](sessions#t85)<br>Colm MacCarthaigh | [[]Solr Boot Camp](sessions#t91)<br>Erik Hatcher | [[]Lucene Boot Camp](sessions#t83)<br>Grant Ingersoll | [[]Apache Maven, End-to-end](sessions#t89)<br>Brett Porter | [[]OFBiz Functionality Overview](sessions#t112)<br>David E. Jones | [[]OFBiz Framework Development - 2-Day Training](sessions#t110)<br>Jacopo Cappellato |
+| 10:30 | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 11:00 | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 11:30 | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 12:00 | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 12:30 | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 13:00 | Lunch Break | Lunch Break | Lunch Break | Lunch Break | Lunch Break | Lunch Break | Lunch Break | Lunch Break |
+| 13:30 | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 14:00 | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 14:30 | [[]Apache Nuts to Bolts](sessions#t100)<br>William A. Rowe Jr. | [[]Everything Tomcat - Administering, Tuning, Troubleshooting and Develop](sessions#t66)<br>Filip Hanik | [[]Scaling Apache hands-on](sessions#t86)<br>Colm MacCarthaigh | [[]Solr Boot Camp](sessions#t104)<br>Erik Hatcher | [[]Lucene Boot Camp](sessions#t84)<br>Grant Ingersoll | [[]Apache Maven, End-to-end](sessions#t90)<br>Brett Porter | [[]OFBiz Functionality Overview](sessions#t113)<br>David E. Jones | [[]OFBiz Framework Development - 2-Day Training](sessions#t111)<br>Jacopo Cappellato |
+| 15:00 | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 15:30 | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 16:00 | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 16:30 | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 17:00 | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 17:30 |  |  |  |  |  |  |  |  |
+
+## Wednesday, 5 November 2008<a id="day05"></a>
+
+| Time | System Administration<br>T1: Napoleon A2 & A3 | Business of Open Source<br>T2: Napoleon D2 & D3 | Developer: Java Frameworks<br>T3: Oak Alley (4th) | Developer: Search<br>T4: Nottoway (4th) | OFBiz Symposium<br>T5: Maurepas (OFBiz) |
+|---|---|---|---|---|---|
+| 09:00 | [[]Opening Plenary & State of the Feather](sessions#a6)<br>Shane Curcuru | [[]Opening Plenary & State of the Feather](sessions#a6)<br>Shane Curcuru | [[]Opening Plenary & State of the Feather](sessions#a6)<br>Shane Curcuru | [[]Opening Plenary & State of the Feather](sessions#a6)<br>Shane Curcuru | [[]Opening Plenary & State of the Feather](sessions#a6)<br>Shane Curcuru |
+| 09:30 | [[]Keynote - Learning from Apache to create Open Specifications](sessions#a7)<br>David Recordon | [[]Keynote - Learning from Apache to create Open Specifications](sessions#a7)<br>David Recordon | [[]Keynote - Learning from Apache to create Open Specifications](sessions#a7)<br>David Recordon | [[]Keynote - Learning from Apache to create Open Specifications](sessions#a7)<br>David Recordon | [[]Keynote - Learning from Apache to create Open Specifications](sessions#a7)<br>David Recordon |
+| 10:00 | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 10:30 | [[]Scaling Apache 2.x in all dimensions](sessions#t1)<br>Colm MacCarthaigh | [[]Panel: The Business of Open Source - Power, Prestige, and Propulsion](sessions#t19)<br>Sally Khudairi | [[]Building a custom Apache Jetspeed-2 Enterprise Portal: features, status and road map](sessions#t94)<br>Ate Douma | [[]Advanced Indexing Techniques with Apache Lucene](sessions#t7)<br>Michael Busch | [[]Room 4 - Panel: The Business of Open Source - Power, Prestige, and Propulsion](sessions#t115)<br>Sally Khudairi |
+| 11:00 | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 11:30 | [[]Building scalable web applications and clusters](sessions#t2)<br>Brian Moon | [[]Adoption-Led - a rather obvious way of talking about open source](sessions#t20)<br>Simon Phipps | [[]Using Portlet API 2.0 \(JSR-286\)](sessions#t15)<br>Ate Douma | [[]Lucene Case Studies](sessions#t41)<br>Erik Hatcher | [[]I selected OFBiz for my company, how do I start?](sessions#t116)<br>Hans Bakker |
+| 12:00 | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 12:30 |  |  |  |  |  |
+| 13:00 |  |  |  |  |  |
+| 13:30 |  |  |  |  |  |
+| 14:00 | [[]Top 10 Scalability Mistakes](sessions#t3)<br>John Coggeshall | [[]What does enterprise-ready open source really mean?](sessions#t21)<br>Paul Holland | [[]Rapid JCR applications development with Sling](sessions#t16)<br>Bertrand Delacretaz | [[]Apache Solr: Out of the Box](sessions#t9)<br>Chris Hostetter | [[]Enough Rope to Shoot Yourself in the Foot: Using a Holistic Analysis and Design Approach to Avoid Hanging Your Open Source Based Application Project](sessions#t117)<br>David E. Jones |
+| 14:30 | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 15:00 | [[]Perlformance: The Art and Science of Tuning a Large Perl Application](sessions#t4)<br>Geoffrey Young | [[]Sailing Corporate Waters - Apache as Market Disruptor](sessions#t106)<br>Dirk-Willem van Gulik | [[]The Struts 2 Framework](sessions#t17)<br>Scott Stanlick | [[]Introducing Mahout: Apache Machine Learning](sessions#t11)<br>Grant Ingersoll | [[]Experiences with Real World OFBiz Projects](sessions#t118)<br>Olivier Heintz |
+| 15:30 | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 16:00 | Break | Break | Break | Break | Break |
+| 16:30 | [[]Apache Projects on DTrace](sessions#t5)<br>Theo Schlossnagle | [[]Making Sense of Open Source Licenses](sessions#t22)<br>J Aaron Farr | [[]Enterprise Applications with JavaServer Faces, Spring, and JPA](sessions#t18)<br>Kito Mann | [[]Apache Solr: Beyond the Box](sessions#t10)<br>Chris Hostetter | [[]Building a Service Business on an Open Source Foundation](sessions#t119)<br>Mike Bates |
+| 17:00 | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 17:30 | [[]Advanced Reverse Proxy Load Balancing in Apache HTTP Server 2.2](sessions#t127)<br>Jim Jagielski | [[]Tales from the field: Impressions from 5 years of studying Apache\(con\)](sessions#t23)<br>Kevin Crowston | [[]Wicket In Action](sessions#t95)<br>Martijn Dashorst | [[]Content analysis for ECM with Apache Tika](sessions#t12)<br>Paolo Mottadelli | [[]ERP trends, OFBiz position and India Outsourcing](sessions#t120)<br>Amit Shinde |
+| 18:00 | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 18:30 |  |  |  |  |  |
+
+## Thursday, 6 November 2008<a id="day06"></a>
+
+| Time | SysAdmin: Security<br>T1: Napoleon A2 & A3 | Business/Community: Community Studies<br>T2: Napoleon D2 & D3 | Developer: Hadoop And Databases<br>T3: Borgne/Oak Alley (4th) | Developer: Tools & Builds<br>T4: Nottoway (4th) | OFBiz Symposium<br>T5: Maurepas (OFBiz) |
+|---|---|---|---|---|---|
+| 09:00 | [[]Hardening Enterprise Apache Installations Against Attacks](sessions#t44)<br>Sander Temme | [[]Open Source Collaboration Tools are Good For You!](sessions#t61)<br>Bertrand Delacretaz | [[]Introduction to Hadoop](sessions#t56)<br>Owen O'Malley | [[]More Apache Maven Best Practices](sessions#t50)<br>Brett Porter | [[]Intuitive interfaces for complex e-commerce \(Web 2.0 UIs for dynamic products with complex sub-assemblies\)](sessions#t121)<br>Ean Schuessler |
+| 09:30 | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 10:00 | [[]Web Intrusion Detection with ModSecurity](sessions#t45)<br>Ivan Ristic | [[]Great Code comes from Great Community: Meritocracy in Action](sessions#t62)<br>Chris J. Davis | [[]A Tour of Apache Hadoop](sessions#t57)<br>Tom White | [[]Q4E and Eclipse IAM, Maven integration for Eclipse](sessions#t51)<br>Carlos Sanchez | [[]Framework Release Post-Mortem, Future Release Direction](sessions#t122)<br>David E. Jones |
+| 10:30 | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 11:00 | Break | Break | Break | Break | Break |
+| 11:30 | [[]Keynote - Standing on the shoulders of giants](sessions#a8)<br>Shahani Markus Weerawarana, Ph.D. | [[]Keynote - Standing on the shoulders of giants](sessions#a8)<br>Shahani Markus Weerawarana, Ph.D. | [[]Keynote - Standing on the shoulders of giants](sessions#a8)<br>Shahani Markus Weerawarana, Ph.D. | [[]Keynote - Standing on the shoulders of giants](sessions#a8)<br>Shahani Markus Weerawarana, Ph.D. | [[]Keynote - Standing on the shoulders of giants](sessions#a8)<br>Shahani Markus Weerawarana, Ph.D. |
+| 12:00 | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 12:30 | [[]Lunch Presentation | Apache 101: Behind the Scenes of the ASF | Sponsored by HotWax Media](sessions#a11)<br>Lars Eilebrecht | [[]Lunch Presentation | Apache 101: Behind the Scenes of the ASF | Sponsored by HotWax Media](sessions#a11)<br>Lars Eilebrecht | [[]Lunch Presentation | Apache 101: Behind the Scenes of the ASF | Sponsored by HotWax Media](sessions#a11)<br>Lars Eilebrecht | [[]Lunch Presentation | Apache 101: Behind the Scenes of the ASF | Sponsored by HotWax Media](sessions#a11)<br>Lars Eilebrecht | [[]Lunch Presentation | Apache 101: Behind the Scenes of the ASF | Sponsored by HotWax Media](sessions#a11)<br>Lars Eilebrecht |
+| 13:00 | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 13:30 | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 14:00 | [[]\(In\)secure Ajax and Web 2.0 Web Sites](sessions#t46)<br>Christian Wenz | [[]Guide to Successful Graduation at the ASF](sessions#t96)<br>Martijn Dashorst | [[]Programming Hadoop Map-Reduce](sessions#t58)<br>Arun Murthy | [[]Getting your Content to the Web in 10 Minutes with Apache Sling](sessions#t52)<br>Carsten Ziegeler | [[]Automating your OFBiz Application Testing using Selenium](sessions#t123)<br>Brett Palmer |
+| 14:30 | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 15:00 | [[]Geronimo Security, now and in the future](sessions#t129)<br>David Jencks | [[]Turn Off The Lights Before You Go: Graceful Shutdown of OS Projects](sessions#t63)<br>Bjorn Townsend | [[]Don't know Jack about Object Relational Mapping?](sessions#t59)<br>Craig L. Russell | [[]Felix goes to Tuscany: applying OSGi modularity after the fact](sessions#t53)<br>Luciano Resende | [[]OFBiz Framework Tools for Integrated Business Intelligence](sessions#t124)<br>Jacopo Cappellato |
+| 15:30 | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 16:00 | Break | Break | Break | Break | Break |
+| 16:30 | [[]Securing Apache Tomcat for your Environment](sessions#t48)<br>Mark Thomas | [[]Open Development in the Enterprise](sessions#t107)<br>Phil Steitz | [[]iBatis, Cayenne, OpenJPA - Apache Persistence Layers](sessions#t97)<br>Henning Schmiedehausen | [[]Dependency Management With Ivy](sessions#t54)<br>Petar Tahchiev | [[]Accelerating performance with Views and Dynamic Views](sessions#t125)<br>Adam Heath |
+| 17:00 | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 17:30 | [[]Securing Communications with your Apache HTTP Server](sessions#t49)<br>Lars Eilebrecht | [[]Do You Believe in the Users?](sessions#t64)<br>Brian Fitzpatrick | [[]Introduction to JCR and Apache Jackrabbit](sessions#t60)<br>Jukka Zitting | [[]Guidelines and Best practices-System architecture of web applications](sessions#t55)<br>Ravi Saraswathi | [[]How I Learned to Stop Worrying and Love OFBiz](sessions#t126)<br>Martin Anderson |
+| 18:00 | (continued) | (continued) | (continued) | (continued) | (continued) |
+| 18:30 |  |  |  |  |  |
+
+## Friday, 7 November 2008<a id="day07"></a>
+
+| Time | Administration<br>T1: Napoleon A2 & A3 | Business/Community: Helping Communities<br>T2: Napoleon D2 & D3 | SOA & Messaging<br>T3: Oak Alley (4th) | Tools & Feeds<br>T4: Nottoway (4th) |
+|---|---|---|---|---|
+| 09:00 | [[]Administering Apache Geronimo 2.x](sessions#t34)<br>David Jencks | [[]How Do You Do? Writing Documentation Your Audience Can Read](sessions#t39)<br>Noirin Shirley | [[]Web Services, Orchestration and Apache ODE](sessions#t29)<br>Matthieu Riou | [[]Best of breed - httpd, forrest, solr and droids](sessions#t24)<br>Thorsten Scherler |
+| 09:30 | (continued) | (continued) | (continued) | (continued) |
+| 10:00 | [[]Java Monitoring and Trouble Shooting Tools In Action](sessions#t35)<br>Bill Au | [[]Hadoop Hack Revealed](sessions#t128)<br>Christophe Bisciglia | [[]SCA, Java EE, Spring and Web 2.0 Come Together - Service assembly with Apache Tuscany SCA](sessions#t30)<br>Luciano Resende | [[]Stormin' the coffee cup with Apache Harmony](sessions#t25)<br>Tim Ellison |
+| 10:30 | (continued) | (continued) | (continued) | (continued) |
+| 11:00 | Break | Break | Break | Break |
+| 11:30 | [[]Keynote - struct.new\("future", :open, :microsoft\)](sessions#a18)<br>Sam Ramji | [[]Keynote - struct.new\("future", :open, :microsoft\)](sessions#a18)<br>Sam Ramji | [[]Keynote - struct.new\("future", :open, :microsoft\)](sessions#a18)<br>Sam Ramji | [[]Keynote - struct.new\("future", :open, :microsoft\)](sessions#a18)<br>Sam Ramji |
+| 12:00 | (continued) | (continued) | (continued) | (continued) |
+| 12:30 | [[]Lunch Presentation | Apache 101: The Apache Way](sessions#a12)<br>J Aaron Farr | [[]Lunch Presentation | Apache 101: The Apache Way](sessions#a12)<br>J Aaron Farr | [[]Lunch Presentation | Apache 101: The Apache Way](sessions#a12)<br>J Aaron Farr | [[]Lunch Presentation | Apache 101: The Apache Way](sessions#a12)<br>J Aaron Farr |
+| 13:00 | (continued) | (continued) | (continued) | (continued) |
+| 13:30 | (continued) | (continued) | (continued) | (continued) |
+| 14:00 | [[]Apache James - The Complete Email Application Platform](sessions#t36)<br>Danny Angus | [[]An Open Source Approach to Digital Humanities](sessions#t40)<br>James Smith | [[]Service Oriented Integration With the Apache ServiceMix ESB](sessions#t31)<br>Bruce Snyder | [[]Atom Best Practices](sessions#t27)<br>James Snell |
+| 14:30 | (continued) | (continued) | (continued) | (continued) |
+| 15:00 | [[]Scripting your Java Application with BSF 3.0](sessions#t37)<br>Felix Meschberger | [[]Empowering the social web with Apache Shindig](sessions#t42)<br>Henning Schmiedehausen | [[]Real-World Messaging with ActiveMQ](sessions#t33)<br>Bruce Snyder | [[]An httpd module for the Atom Publishing Protocol](sessions#t26)<br>Tim Bray |
+| 15:30 | (continued) | (continued) | (continued) | (continued) |
+| 16:00 | Break | Break | Break | Break |
+| 16:30 | [[]mod_wombat: Multithreaded Scripting in the Apache HTTP Server with Lua](sessions#t38)<br>Brian McCallister | [[]The Commons Libraries - don't reinvent the wheel](sessions#t43)<br>Torsten Curdt | [[]ServiceMix, ActiveMQ, Camel, and CXF - An integration toolbox](sessions#t32)<br>Chris Custine | [[]XML and Web Services with Groovy](sessions#t28)<br>Paul King |
+| 17:00 | (continued) | (continued) | (continued) | (continued) |
+| 17:30 | [[]Closing Plenary and Raffle](sessions#a19)<br>Shane Curcuru | [[]Closing Plenary and Raffle](sessions#a19)<br>Shane Curcuru | [[]Closing Plenary and Raffle](sessions#a19)<br>Shane Curcuru | [[]Closing Plenary and Raffle](sessions#a19)<br>Shane Curcuru |
+| 18:00 | (continued) | (continued) | (continued) | (continued) |
+| 18:30 |  |  |  |  |
+
+## Last-minute updates<a id="updates"></a>
+
+As with any conference, there are always a few last minute changes. We'll post **updates** and reminders here, as well as updating our online session descriptions.
+
+- **Important: Review this session!** We've made a few improvements to the per-session detail pages on the CrowdVine My Schedule page. Please be sure to look back at sessions you've attended and give us 1-5 star feedback and Comments! Note that the review features automatically appear for a session shortly before the session starts, and should be available throughout the conference
+
+- Changed Session: Due to the sudden hospitalization of our speaker, today/Friday's last session ServiceMix, ActiveMQ, Camel, and CXF - An integration toolbox will be replaced with Bruce Snyder giving a brief talk about Camel (and then heading to the airport himself). Chris Custine is in a local hospital recovering from back issues, and we wish him good health.
+- Changed room: Thursday morning's three Hadoop sessions are actually being held in Borgne, on the 3rd floor. Hadoop fans can simply stay in the room through the afternoon Hadoop Camp in the same room.
+- Changed session: Thursday 3AM is now [[]Geronimo Security, now and in the future](http://apacheconus2008.crowdvine.com/talks/show/2790) (David Jencks) which replaces the Browser Exploits talk.
+- Changed session: Thursday 10AM is now [[]Panel Discussion: Framework Release Post-Mortem, Future Release Direction](http://apacheconus2008.crowdvine.com/talks/show/2473) (David E. Jones)
+- Friday's SOA & Messaging track swapped the last two talks: [[]ServiceMix, ActiveMQ, Camel, and CXF - An integration toolbox](http://apacheconus2008.crowdvine.com/talks/show/1343) is now at 16:30, and [[]Real-World Messaging with ActiveMQ](http://apacheconus2008.crowdvine.com/talks/show/1344) is now at 15:00.
+- Enter the Hadoop Hack Contest! Cloudera supplies a cloud of data; you code a hack, and win [[]prizes announced on Friday](http://apacheconus2008.crowdvine.com/talks/show/2564).
+- Review the sessions you attend! [[]Let us know what you thought](http://apacheconus2008.crowdvine.com/calendar) of conference sessions.
+- At our Welcoming reception Wednesday, participate in our [[]PGP Keysigning session](special-events).
+- Let anyone who's **not** attending ApacheCon know they can [[]watch live video streams](https://web.archive.org/web/20090703200625/https://streaming.linux-magazin.de/en/program_apacheconus08.htm?upd) of our keynotes and the System Administration track.
