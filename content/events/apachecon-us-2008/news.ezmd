@@ -1,0 +1,225 @@
+title: News
+template: page-event-default
+ref: apachecon-us-2008
+
+News posts from the conference site, newest first.
+
+## Hot Off the Digital Press!<a id="hot-off-the-digital-press"></a>
+
+*February 24, 2009*
+
+###### ![[]Program Guide US 2008](/images/events/apachecon-us-2008/Program_Guide_Cover_GIF.gif) Download the Program Guide! [[]HERE](/slides/us-2008/PG_final_US_2008.pdf)
+
+## ApacheCon US 2008 has ended!<a id="apachecon-us-2008-has-ended"></a>
+
+*November 21, 2008*
+
+Thank you to all of our speakers, attendees, and sponsors for helping to create an especially spectacular event. Be sure to check out (and post) photos on Flickr. An extra special thank you to the all of the wonderful volunteers who worked on Saturday to help [[]**reNew Orleans**](http://www.flickr.com/photos/32208089@N03/sets/72157608843376557/)!
+
+###### Next stops, Beijing and Amsterdam!
+
+- The first **[[]Apache Meet Up](/events/apachecon-cn-2008)** in China will be 5 December 2008 in Beijing, with **[[]BarCamp Beijing](https://web.archive.org/web/20080605054432/https://www.barcamp.org:80/BarCampBeijing)** following on 6 December 2008.
+
+- **[[]ApacheCon Europe 2009](http://archive.apachecon.com/c/aceu2009/)** will be 23-27 March in Amsterdam. Hope to see you there as we kick-off the celebration of 2009, the 10th year Anniversay of the ASF!
+
+## Streaming Live from New Orleans<a id="streaming-live-from-new-orleans"></a>
+
+*November 3, 2008*
+
+###### Unable to attend ApacheCon? No Problem!
+
+Can't make ApacheCon this week in New Orleans? You can still [[]watch live video streams](https://web.archive.org/web/20081221102312/https://streaming.linux-magazin.de:80/en/program_apacheconus08.htm?news) of all the keynotes, Apache 101 sessions, and our system administration track.
+
+Keynotes and our Apache 101 lunchtime sessions are free; the full sysadmin track #1, including httpd Performance on [[]Wednesday](schedule#day05), System Security on [[]Thursday](schedule#day06), and Server Stack Administration talks on [[]Friday](schedule#day07)are available for a fee. Paying users may replay video streams after the event unlimited times.
+
+###### Keynotes include (all available for free)
+
+- David Recordon, Six Apart (Wednesday 09:30)
+    "[[]Learning from Apache to create Open Specifications](http://apacheconus2008.crowdvine.com/talks/show/2770)"
+- - Shahani Markus Weerawarana, Ph.D. (Thursday 11:30)
+    "[[]Standing on the Shoulders of Giants](http://apacheconus2008.crowdvine.com/talks/show/2773)"
+- - Sam Ramji, Microsoft (Friday 11:30)
+    "[[]struct.new\("future", :open, :microsoft\)](http://apacheconus2008.crowdvine.com/talks/show/2775)"
+
+Reminder: New Orleans is [[]CST or UTC/GMT -6 hours](http://timeanddate.com/worldclock/city.html?n=178), and has already fallen back.
+
+###### [[]Register to watch our live video streams](https://web.archive.org/web/20081221102312/https://streaming.linux-magazin.de:80/en/program_apacheconus08.htm?news).
+
+Just register for the live streaming and follow the event live from your own PC. After the live transmission, you can view repeats of the talks, whenever and as often as you like.
+
+Click [[]HERE](https://web.archive.org/web/20081105135754/https://streaming.linux-magazin.de:80/en/program_apacheconus08.htm) to sign up.
+
+## Have you signed up on CrowdVine yet?<a id="have-you-signed-up-on-crowdvine-yet"></a>
+
+*November 3, 2008*
+
+[[]CrowdVine Community](http://apacheconus2008.crowdvine.com/) social network. Just click on Community above and [[]Join this network](http://apacheconus2008.crowdvine.com/account/login) to sign up. Our CrowdVine site offers a number of great social networking features, including:
+
+- [[]My Schedule](http://apacheconus2008.crowdvine.com/calendar) - click the green plus signs to show you're interested in attending different sessions
+- Participate in the discussion about sessions and [[]keynotes](http://apacheconus2008.crowdvine.com/talks/show/2770) by commenting with other participants
+- [[]Browse Profiles](http://apacheconus2008.crowdvine.com/profiles) - see who else is attending ApacheCon, click off on who you want-to-meet or are a fan of
+- Fill in the details of your profile, and have your blog, photostream, or links appear in the external [[]blogs](http://apacheconus2008.crowdvine.com/posts/blogs) and [[]photos](http://apacheconus2008.crowdvine.com/posts/photos) streams
+- Find other attendees who are [[]participating in the ASF](http://apacheconus2008.crowdvine.com/questions/show/16721?tag=Apache+Software+Foundation), or are [[]contributed to Hadoop](http://apacheconus2008.crowdvine.com/questions/show/16724?tag=Hadoop), or who think [[]OFBiz is their favorite project](http://apacheconus2008.crowdvine.com/questions/show/16723?tag=OFBiz)
+
+We look forward to seeing everyone both on CrowdVine and in person!
+
+## Tattoo Artist at ApacheCon<a id="tattoo-artist-at-apachecon"></a>
+
+*October 23, 2008*
+
+Join FUSE and Kevin Schurb of [[]Special EFX-BodyArt LLC](https://web.archive.org/web/20081224055637/https://www.special-efxbodyart.com:80/). Kevin is a retired Firefighter/EMT and a New Orleans local, who will be applying airbrush tattoos. Visit the FUSE booth in the Expo Hall for a ***TAT*** and show your Apache Pride. Kevin will be available:
+
+- During the Welcome Reception, **Wednesday** 6:30-8:00 PM
+- **Thursday** 11:00-11:30 AM and 12:30-2:00 PM
+
+## Featured Keynote Presenters<a id="featured-keynote-presenters"></a>
+
+*October 20, 2008*
+
+- [[]David Recordon](speakers#s142) - *"Learning from Apache to create Open Specifications"*
+- [[]Shahani Markus Weerawarana, Ph.D.](speakers#s144) - *"Standing on the Shoulders of Giants"*
+- [[]Sam Ramji](speakers#s143) *- "struct.new("future", :open, :microsoft)"
+    *
+
+###### Learning from Apache to create Open Specifications
+
+Wednesday | 09:30 | David Recordon
+
+Open source development has reached a stable and remarkable maturity. With services like SourceForge and Google Code for hosting projects, the Open Source Initiative to vet and curate Open Source licenses, and organizations like the FSF and Apache where like-minded developers can work together to build sustainable and open communities around Open Source projects, and the support of hundreds of thousands of developers and major corporations alike, the success of open source is firmly established.
+
+Yet when we turn our attention away from open source and instead to specifications and standards for the open web, much of this infrastructure doesn't yet exist. Formal standards bodies may enforce interoperability, but they don't always guarantee that a standard is freely implementable by everyone or that the development community is open to all potential contributors. As software development is increasingly centered on protocols and formats instead of simply source code, many newer initiatives, like Microformats, OpenID, OAuth and OpenSocial, have had to each invest time and money reinventing the legal and organizational infrastructure required to ensure that the specifications they create are open and their communities are healthy and run in meritocratic fashions.
+
+Isn't there a better way? What can we learn from the open source movement that will help us create open specifications for the web?
+
+The newly created Open Web Foundation is tackling this exact question by borrowing heavily from the proven model established by the Apache Foundation. This talk discusses the Open Web Foundation's progress so far, our goals for the future, and how you can get involved.
+
+###### Standing on the Shoulders of Giants
+
+Thursday | 11:30 | Shahani Markus Weerawarana, Ph.D.
+
+In 1675, in a letter to Robert Hooke, the British mathematician and physicist, Isaac Newton, famously said, "If I have seen farther than others, it is because I was standing on the shoulders of giants."
+
+Today, the spirit of open source has reached across all nations, fueling innovation, making a difference in ways never before thought possible.
+
+Living and working in the small island nation of Sri Lanka, I have been immensely fortunate to have also been drawn in by the magnetic force of open source. I have witnessed the birth of a new global community rising above the depths of despair after a devastating tsunami, I have seen the realization of ambitious dreams and I have experienced the benefits of readily available cutting-edge technology.
+
+All this has been possible because of the "giants" in the world of open source. These giants are the people from around the world who have come together with their hearts, minds and hands - they are the people in the global open source communities. These giants are the people who have responsibly worked together with a great sense of transparent collaboration resulting in projects that have brought forth enormous benefits to the entire world.
+
+This is a collection of real-life stories and first-hand accounts that highlight the significant impact, panoramic change and compelling innovation that these "giants" of the open source world have - possibly unknowingly - unleashed.
+
+###### struct.new("future", :open, :microsoft)
+
+Friday | 11:30 | Sam Ramji
+
+Sam Ramji has spent his entire career in the technology industry, from leading technical product strategy at BEA Systems to heading the engineering teams that built large-scale applications on Open Source Software at Ofoto.com. As Senior Director of Platform Strategy at Microsoft, his current focus is to drive Microsoft's Linux and Open Source Strategy, working together with technology development teams and open source communities to find open and interoperable solutions to some of today's development challenges. Sam is passionate about all things software, and will use his keynote to share his vision for driving forward Microsoft's participation and growth with open source communities, and show how the entire company is making progress on the strategy to "architect for participation".
+
+## Hadoop Hack Contest!<a id="hadoop-hack-contest"></a>
+
+*October 19, 2008*
+
+New to Hadoop? Have some data you want to analyze? Have an idea to improve performance? Just want to play with TBs of data for its own sake? Cloudera is providing access to an Apache Hadoop cluster in the cloud and awarding prizes for the coolest hacks and applications.
+
+Get details and register: [[]cloudera.com](https://web.archive.org/web/20081024115635/https://www.cloudera.com:80/hadoophack)
+
+###### Be sure check out [[]Hadoop Camp](hadoop-camp) and the half-day Training session [[]"Practical Problem Solving with Hadoop"](sessions#t93) presented by [[]Milind Bhandarkar](speakers#s75).
+
+## 50% Discount on Hadoop and OFBiz Trainings<a id="50-discount-on-hadoop-and-ofbiz-trainings"></a>
+
+*October 15, 2008*
+
+A big ***"Thank You"*** to the great folks at **Yahoo!** and **HotWax Media** for providing scholarships towards the Hadoop Training, and the two OFBiz Trainings.
+
+- To receive 50% off of the [[]Hadoop Training](sessions#t93), simply use the discount code &lt;Hadoop50> on the payment page of your registration.
+- To receive 50% off of the [[]1-day](sessions#t112) or [[]2-day](sessions#t108) OFBiz Trainings, use the discount code &lt;HWM50> on the payment page.
+
+It's as simple as that! If you have any questions, feel free to email .
+
+## "Voluntourism" Day in New Orleans<a id="voluntourism-day-in-new-orleans"></a>
+
+*September 19, 2008*
+
+[[]click here.](special-events#volunteer)
+
+**On November 8th**, Saturday after the conference, ApacheCon is arranging a volunteer event to help rebuild a small part of New Orleans. We welcome our Members, Committers, and attendees to stay the Saturday following the conference to help us make a difference in the **real** world.
+
+One of the reasons we selected New Orleans for our venue was to try to help out. Not only can we help by bringing ApacheCon's business into the city, we can also band together and work with a local non-profit to make a real difference with our hands.
+
+For details, [[]click here.](special-events#volunteer)
+
+## OFBiz Symposium @ ApacheCon<a id="ofbiz-symposium-apachecon"></a>
+
+*September 4, 2008*
+
+[[]OFBiz Symposium](ofbiz-symposium) is co-locating with ApacheCon! With in-depth Trainings and two full days of sessions, attendees are invited to mix and match sessions from both ApacheCon and OFBiz. Take a look at the OFBiz schedule [[]HERE...](ofbiz-symposium)
+
+###### TRAININGS
+
+[[]**OFBiz Framework Development**](sessions#t108) **(2-Day Training, Monday and Tuesday)**
+Target audience includes: developers, architects, test engineers
+Presented by: [[]Jacopo Cappellato](speakers#s78), [[]Ashish Vijaywargya](speakers#s79), [[]David E. Jones](speakers#s80)
+
+[[]**OFBiz Functionality Overview**](sessions#t112) **(Full-Day Training, Monday)**
+Target audience includes: analysts, application designers, higher level developers, and others interested in the base functionality of OFBiz Presented by: [[]David E. Jones](speakers#s80) and [[]John Maw](speakers#s81)
+
+###### WEDNESDAY - NOVEMBER 5
+
+10:30 [[]Panel: The Business of Open Source - Power, Prestige, and Propulsion](sessions#t19)
+
+11:30 [[]I selected OFBiz for my company, how do I start?](sessions#t116) Presented by: [[]Hans Bakker](speakers#s85)
+
+14:00 [[]Enough Rope to Shoot Yourself in the Foot: Using a Holistic Analysis and Design Approach to Avoid Hanging Your Open Source Based Application Project](sessions#t117) Presented by: [[]David E. Jones](speakers#s80)
+
+15:00 [[]Experiences with Real World OFBiz Projects](sessions#t118) Presented by: [[]Olivier Heintz](speakers#s86)
+
+16:30 [[]Building a Service Business on an Open Source Foundation](sessions#t119) Presented by: [[]Mike Bates](speakers#s74)
+
+17:30 [[]ERP trends, OFBiz position and India Outsourcing](sessions#t120) Presented by: [[]Amit Shinde](speakers#s87)
+
+20:30 Birds-of-a-Feather Session: **Who's Who in OFBiz (Past, Present... and Future?)** Meet the people you see on the mailing lists, and introduce yourself.
+
+21:30 Birds-of-a-Feather Session: **Panel Discussion: OFBiz Around The World** Panel includes: [[]Hans Bakker](speakers#s85), [[]Olivier Heintz](speakers#s86), Anil Patel, [[]Amit Shinde](speakers#s87), [[]Jacopo Cappellato](speakers#s78), [[]Ean Schuessler](speakers#s88), [[]Brett Palmer](speakers#s91), and others
+
+###### THURSDAY - NOVEMBER 6
+
+09:30 [[]Intuitive interfaces for complex e-commerce \(Web 2.0 UIs for dynamic products with complex sub-assemblies\)](sessions#t121) Presented by: [[]Ean Schuessler](speakers#s88)
+
+10:30 [[]Building OFBiz Infrastructures](sessions#t122) Presented by: Matthew Porter and Craig McElroy
+
+14:00 [[]Automating your OFBiz Application Testing using Selenium](sessions#t123) Presented by: [[]Brett Palmer](speakers#s91)
+
+15:00 [[]OFBiz Framework Tools for Integrated Business Intelligence](sessions#t124) Presented by: [[]Jacopo Cappellato](speakers#s78)
+
+16:30 [[]Accelerating performance with Views and Dynamic Views](sessions#t125) Presented by: [[]Adam Heath](speakers#s92)
+
+17:30 [[]How I Learned to Stop Worrying and Love OFBiz](sessions#t126) Presented by: Martin Anderson and Ed Samour
+
+20:30 Birds-of-a-Feather Session: **Brainfood Gun Show: Webslinger + OFBiz** Presented by: Ean Schuessler and Adam Heath --Demonstration of Brainfood Webslinger and creating great looking WYSIWYG user interfaces with it. We've been doing terrible things to OFBiz at Brainfood. Watch in disgust as we demonstrate an unholy marriage of technologies best left separated. Thrill to dark projects ranging from the expansion of Fortune 500 hegemony to the viral dissemination of mind-bending comedy propaganda. Technological scintillation probable. Amusement guaranteed. Mixed drinks consumed, perhaps provided, depending on our ability to evade the notice of conference and hotel staff.
+
+21:30 Birds-of-a-Feather Session: **Panel Discussion: Framework Release Post-Mortem, Future Release Direction** Presented by: All Attending Committers, plus others invited -- Discussion of main things worked on for the Framework GA release, how it went, and plans for future framework releases as well as upcoming application releases.
+
+## A Week of the Best in Open Source!<a id="a-week-of-the-best-in-open-source"></a>
+
+*September 2, 2008*
+
+Take a look at the [[]conference schedule](schedule)**.** This year's conference promises to be very special, with a number of ***new*** activities and events, in addition to many returning favorites.
+
+###### ApacheCon US 2008 features:
+
+- Over a dozen [[]Training Workshops](trainings) from industry experts -- half-day, full-day and two-day classes are offered.
+- More than 60 1-Hour Sessions on System Admin, Enterprise Web Services, Open Source & Business and more.
+- For the first time, attendees may join Apache Committers at the [[]Hackathon](special-events#hackathon)
+- The [[]Fast Feather Track](fast-feather) returns, featuring short and to-the-point updates on the latest emerging technology from Apache
+- The standing-room-only [[]**Business Panel**](sessions#t19) returns to kick-off the Business Track
+- Attendee-organized [[]Birds of a Feather](bofs) sessions bring together like-minded people
+- An ApacheCon favorite, Lightning Talks are fast, furious, and fun!
+- World-class Keynotes and vendor [[]Expo](sponsors#exhibitors)
+
+###### **Check out what's new** . . .
+
+###### BarCampApache | [[]OFBiz Symposium](ofbiz-symposium) | [[]Hadoop Camp](hadoop-camp)
+
+## Pre-Conference Networking<a id="pre-conference-networking"></a>
+
+*August 6, 2008*
+
+[[]Social Networking Site](http://apacheconus2008.crowdvine.com/) has been set up specifically for us. Come check out the who's who of who will be there. Join the network and get as involved as you want!

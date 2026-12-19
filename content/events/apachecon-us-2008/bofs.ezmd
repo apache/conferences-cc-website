@@ -1,0 +1,31 @@
+title: Birds of a Feather
+template: page-event-default
+ref: apachecon-us-2008
+
+During the conference, The BOF schedule will be updated daily and posted on the Conference-at-a-Glance banners located on the Expo floor and near registration. You can also check [[]HERE](http://wiki.apache.org/apachecon/BirdsOfaFeatherUs08) for the current BOF schedule.
+
+BOFs are the perfect opportunity to meet with other Apache users and developers in a casual environment. The BOF sessions at ApacheCon are informal gatherings of persons interested in a particular topic. Don't miss these special evening activities designed to maximize the value of your time at the conference.
+
+##### Wednesday and Thursday | 20:30-21:30 and 21:30-22:30
+
+**Wednesday 20:30**
+
+**Who needs standards in an open source world?** - Presented by: **Max Lanfranconi** *(The JCP)*
+
+Standards make the world go round. It would be impossible to mail a package or send an email message, drive a car or take an airplane trip, shop for food in a supermarket, obtain medical treatment in a hospital, watch TV or movies, enjoy a sports game, or do any of the other things the modern world offers without standards.
+
+The Java platform is built on standards, and its success is directly attributable to the community-driven process through which the language and platform evolve: the Java Community Process (JCP) program. The acceptance and success of open-source development methodologies pose both a challenge and an opportunity for the JCP program. Are standards necessary in an open-source world?
+
+- Max Lanfranconi is the Marketing Manager of the Program Management Office (PMO) of the Java Community Process (JCP) program. Notwithstanding his marketing title, he is daily involved with technology. In this role, he is responsible for the day-to-day operations of the JCP program, as well as the marketing strategy and activities for the JCP program. Max has worked in the JCP Program Office since 2006. Prior to that, he worked at Sun Microsystems in a variety of technical and marketing roles including OpenOffice.org Community Manager. He holds a degree in Business Administration from University of Bergamo, Italy.
+
+**Thursday 20:30**
+
+**Web Operations Battle Scars** – Presented by: **Kim Read** *(Infrastructure Architect, HP)* and **Amit Utreja** *(Lead Operations Engineer, Crescendant)*
+
+#### JUST ADDED: A [[]Mini-Note PC](https://web.archive.org/web/20081024212623/https://h40059.www4.hp.com/hp2133/) will be awarded to one lucky attendee at the conclusion of this BOF!
+
+Brainstorm on operational challenges in running any high volume, fast growing and mission critical web infrastructure. Share ideas and experiences in Capacity Planning, Content Management, Security and Configuration Management, Operation Tools, Middleware and tricks that are successfully deployed.
+
+- Kim Read joined HP in 1999 as a software engineer and moved to Software and Hardware Architecture supporting both internal HP and externally facing customers in this capacity. She has been in the IT industry for 20 years beginning as a kernel developer for Lockheed Martin (formerly Martin Marietta) and is currently responsible for infrastructure engineering for the hp.com environment.
+
+- Amit Utreja joined Crescendant in 2004, he brings more than 6 years of experience in software engineering and web technologies. He is also Senior Operations Consultant at HP, responsible for capacity planning, design and operations of HP's mission critical infrastructure.

@@ -1,0 +1,68 @@
+title: Presentations
+template: page-event-default
+ref: apachecon-us-2008
+
+Slides and handouts that speakers provided to the conference, recovered from the Internet Archive copy of the original site.
+
+| Session | Speaker | Slides |
+|---|---|---|
+| [[]\(In\)secure Ajax and Web 2.0 Web Sites](sessions#t46) | [[]Christian Wenz](speakers#s4) | [[]Web_2.0_Security__ApacheCon_US_2008_.pdf](/slides/us-2008/Web_2.0_Security__ApacheCon_US_2008_.pdf) |
+| [[]Advanced Indexing Techniques with Apache Lucene](sessions#t7) | [[]Michael Busch](speakers#s44) | [[]AdvancedIndexingLuceneNewOrleans08.ppt.doc](/slides/us-2008/AdvancedIndexingLuceneNewOrleans08.ppt.doc) |
+| [[]Advanced Reverse Proxy Load Balancing in Apache HTTP Server 2.2](sessions#t127) | [[]Jim Jagielski](speakers#s11) | [[]ACUS08-AdvancedLoadBalancing-Apache2.2.pdf](/slides/us-2008/ACUS08-AdvancedLoadBalancing-Apache2.2.pdf) |
+| [[]An Open Source Approach to Digital Humanities](sessions#t40) | [[]James Smith](speakers#s28) | [[]ApacheCon2008-session-40.pdf](/slides/us-2008/ApacheCon2008-session-40.pdf) |
+| [[]Apache Felix - A Standard Plugin Model for Apache](sessions#t52) | [[]Carsten Ziegeler](speakers#s78) | [[]felix-apachecon-200810.pdf](/slides/us-2008/felix-apachecon-200810.pdf) |
+| [[]Apache James - The Complete Email Application Platform](sessions#t36) | [[]Danny Angus](speakers#s20) | [[]ApacheJames.ppt.doc](/slides/us-2008/ApacheJames.ppt.doc) |
+| [[]Apache Solr: Beyond the Box](sessions#t10) | [[]Chris Hostetter](speakers#s16) | [[]apache-solr-beyond-the-box.pdf](/slides/us-2008/apache-solr-beyond-the-box.pdf) |
+| [[]Apache Solr: Out of the Box](sessions#t9) | [[]Chris Hostetter](speakers#s16) | [[]apache-solr-out-of-the-box.pdf](/slides/us-2008/apache-solr-out-of-the-box.pdf) |
+| [[]Automating your OFBiz Application Testing using Selenium](sessions#t123) | [[]Brett Palmer](speakers#s91) | [[]ApacheCon2008_SeleniumXml.pdf](/slides/us-2008/ApacheCon2008_SeleniumXml.pdf) |
+| [[]Best of breed - httpd, forrest, solr and droids](sessions#t24) | [[]Thorsten Scherler](speakers#s19) | [[]best.of.breed.pdf](/slides/us-2008/best.of.breed.pdf) |
+| [[]Building a custom Apache Jetspeed-2 Enterprise Portal: features, status and road map](sessions#t94) | [[]Ate Douma](speakers#s41) | [[]ApacheConUS2008-S94-Jetspeed-2.pdf](/slides/us-2008/ApacheConUS2008-S94-Jetspeed-2.pdf) |
+| [[]Building a Service Business on an Open Source Foundation](sessions#t119) | [[]Mike Bates](speakers#s76) | [[]BATES.pdf](/slides/us-2008/BATES.pdf) |
+| [[]Building composite applications with SCA and Apache Tuscany](sessions#t30) | [[]Luciano Resende](speakers#s50) | [[]ApacheCon_2008_-_Building_Composite_Applications_with_SCA_and_Apache_Tuscany.pdf](/slides/us-2008/ApacheCon_2008_-_Building_Composite_Applications_with_SCA_and_Apache_Tuscany.pdf) |
+| [[]Building scalable web applications and clusters](sessions#t2) | [[]Brian Moon](speakers#s17) | [[]Scalable_Web_Apps.ppt.doc](/slides/us-2008/Scalable_Web_Apps.ppt.doc) |
+| [[]Content analysis for ECM with Apache Tika](sessions#t12) | [[]Paolo Mottadelli](speakers#s31) | [[]ApacheConUS2008_Tika_PaoloMottadelli.ppt.doc](/slides/us-2008/ApacheConUS2008_Tika_PaoloMottadelli.ppt.doc) |
+| [[]Dependency Management With Ivy](sessions#t54) | [[]Petar Tahchiev](speakers#s36) | [[]Ivy-Petar_Tahchiev.pdf](/slides/us-2008/Ivy-Petar_Tahchiev.pdf) |
+| [[]Don't know Jack about Object Relational Mapping?](sessions#t59) | [[]Craig L. Russell](speakers#s66) | [[]ApacheCon2008ORM.pdf](/slides/us-2008/ApacheCon2008ORM.pdf) |
+| [[]Empowering the social web with Apache Shindig](sessions#t42) | [[]Henning Schmiedehausen](speakers#s24) | [[]Apache_Shindig_US08.pdf](/slides/us-2008/Apache_Shindig_US08.pdf) |
+| [[]Enough Rope to Shoot Yourself in the Foot: Using a Holistic Analysis and Design Approach to Avoid Hanging Your Open Source Based Application Project](sessions#t117) | [[]David E. Jones](speakers#s82) | [[]ApacheCon2008UsDejHolisticAnalysisAndDesign.pdf](/slides/us-2008/ApacheCon2008UsDejHolisticAnalysisAndDesign.pdf) |
+| [[]Enterprise Applications with JavaServer Faces, Spring, and JPA](sessions#t18) | [[]Kito Mann](speakers#s62) | [[]Enterprise_Apps_with_Spring_and_JSF_Apachecon.ppt.doc](/slides/us-2008/Enterprise_Apps_with_Spring_and_JSF_Apachecon.ppt.doc) |
+| [[]Experiences with Real World OFBiz Projects](sessions#t118) | [[]Olivier Heintz](speakers#s87) | [[]Speaker_Olivier_Heintz_Presentation_Ofiz-Apache_conf_EN.pdf](/slides/us-2008/Speaker_Olivier_Heintz_Presentation_Ofiz-Apache_conf_EN.pdf) |
+| [[]Great Code comes from Great Community: Meritocracy in Action](sessions#t62) | [[]Chris J. Davis](speakers#s14) | [[]apachecon.us.08.ppt.doc](/slides/us-2008/apachecon.us.08.ppt.doc) |
+| [[]Guide to Successful Graduation at the ASF](sessions#t96) | [[]Martijn Dashorst](speakers#s77) | [[]guide_to_successful_graduation.pdf](/slides/us-2008/guide_to_successful_graduation.pdf) |
+| [[]Guidelines and Best practices-System architecture of web applications](sessions#t55) | [[]Ravi Saraswathiamma](speakers#s48) | [[]Ravi_Saraswathi-_Apache_conf_slides.pdf](/slides/us-2008/Ravi_Saraswathi-_Apache_conf_slides.pdf) |
+| [[]Hardening Enterprise Apache Installations Against Attacks](sessions#t44) | [[]Sander Temme](speakers#s35) | [[]Hardening_Enterprise_Apache.pptx](/slides/us-2008/Hardening_Enterprise_Apache.pptx) |
+| [[]How I Learned to Stop Worrying and Love OFBiz](sessions#t126) | [[]Martin Anderson](speakers#s93) | [[]ai_presentation.pdf](/slides/us-2008/ai_presentation.pdf) |
+| [[]I selected OFBiz for my company, how do I start?](sessions#t116) | [[]Hans Bakker](speakers#s86) | [[]apachePresentation.pdf](/slides/us-2008/apachePresentation.pdf) |
+| [[]iBatis, Cayenne, OpenJPA - Apache Persistence Layers](sessions#t97) | [[]Henning Schmiedehausen](speakers#s24) | [[]Apache_Persistence_Layers_US08.pdf](/slides/us-2008/Apache_Persistence_Layers_US08.pdf) |
+| [[]Introducing Mahout: Apache Machine Learning](sessions#t11) | [[]Grant Ingersoll](speakers#s8) | [[]mahout-intro.ppt.doc](/slides/us-2008/mahout-intro.ppt.doc) |
+| [[]Introduction to JCR and Apache Jackrabbit](sessions#t60) | [[]Jukka Zitting](speakers#s37) | [[]Introduction_to_JCR_and_Apache_Jackrabbit.ppt.doc](/slides/us-2008/Introduction_to_JCR_and_Apache_Jackrabbit.ppt.doc) |
+| [[]Java Monitoring and Trouble Shooting Tools In Action](sessions#t35) | [[]Bill Au](speakers#s43) | [[]java-monitoring-troubleshooting.pdf](/slides/us-2008/java-monitoring-troubleshooting.pdf) |
+| [[]Lucene Case Studies](sessions#t41) | [[]Erik Hatcher](speakers#s32) | [[]Lucene_Case_Studies_-_ACEU09.pdf](/slides/us-2008/Lucene_Case_Studies_-_ACEU09.pdf) |
+| [[]Making Sense of Open Source Licenses](sessions#t22) | [[]J Aaron Farr](speakers#s55) | [[]Making_Sense_of_Open_Source_Licenses.pdf](/slides/us-2008/Making_Sense_of_Open_Source_Licenses.pdf) |
+| [[]More Apache Maven Best Practices](sessions#t50) | [[]Brett Porter](speakers#s25) | [[]ApacheCon_US_2008_-_More_Maven_Best_Practices.pdf](/slides/us-2008/ApacheCon_US_2008_-_More_Maven_Best_Practices.pdf) |
+| [[]OFBiz Framework Tools for Integrated Business Intelligence](sessions#t124) | [[]Jacopo Cappellato](speakers#s80) | [[]BI-ASF-CON-slides.pdf](/slides/us-2008/BI-ASF-CON-slides.pdf) |
+| [[]Open Source Collaboration Tools are Good For You!](sessions#t61) | [[]Bertrand Delacretaz](speakers#s26) | [[]open-source-tools-are-good-for-you.pdf](/slides/us-2008/open-source-tools-are-good-for-you.pdf) |
+| [[]Programming Hadoop Map-Reduce](sessions#t58) | [[]Arun Murthy](speakers#s46) | [[]ProgrammingHadoop-ApacheConUS08.pdf](/slides/us-2008/ProgrammingHadoop-ApacheConUS08.pdf) |
+| [[]Q4E and Eclipse IAM, Maven integration for Eclipse](sessions#t51) | [[]Carlos Sanchez](speakers#s22) | [[]Q4E_and_Eclipse_IAM__Maven_integration_for_Eclipse_-_ApacheCon_US_2008.pdf](/slides/us-2008/Q4E_and_Eclipse_IAM__Maven_integration_for_Eclipse_-_ApacheCon_US_2008.pdf) |
+| [[]Rapid JCR applications development with Sling](sessions#t16) | [[]Bertrand Delacretaz](speakers#s26) | [[]sling-rad-apachecon-us-2008.pdf](/slides/us-2008/sling-rad-apachecon-us-2008.pdf) |
+| [[]Scaling Apache 2.x in all dimensions](sessions#t1) | [[]Colm MacCarthaigh](speakers#s39) | [[]scaling-apache-in-all-directions.pdf](/slides/us-2008/scaling-apache-in-all-directions.pdf) |
+| [[]Scaling Apache hands-on](sessions#t71) | [[]Colm MacCarthaigh](speakers#s39) | [[]scaling-apache-hands-on.pdf](/slides/us-2008/scaling-apache-hands-on.pdf) |
+| [[]Scripting your Java Application with BSF 3.0](sessions#t37) | [[]Felix Meschberger](speakers#s57) | [[]ScriptingBSF3.pdf](/slides/us-2008/ScriptingBSF3.pdf) |
+| [[]Securing Apache Tomcat for your Environment](sessions#t48) | [[]Mark Thomas](speakers#s64) | [[]2008-11-05-SecuringApacheTomcat.ppt.doc](/slides/us-2008/2008-11-05-SecuringApacheTomcat.ppt.doc) |
+| [[]Securing Communications with your Apache HTTP Server](sessions#t49) | [[]Lars Eilebrecht](speakers#s52) | [[]ACUS08-SSL-Intro_Lars-Eilebrecht.pdf](/slides/us-2008/ACUS08-SSL-Intro_Lars-Eilebrecht.pdf) |
+| [[]ServiceMix, ActiveMQ, Camel, and CXF - An integration toolbox](sessions#t32) | [[]Chris Custine](speakers#s30) | [[]acussmx.zip](/slides/us-2008/acussmx.zip) |
+| [[]Solr Boot Camp](sessions#t91) | [[]Erik Hatcher](speakers#s32) | [[]SolrBootCamp.pdf](/slides/us-2008/SolrBootCamp.pdf) |
+| [[]Solr Boot Camp](sessions#t104) | [[]Erik Hatcher](speakers#s32) | [[]SolrBootCamp.pdf](/slides/us-2008/SolrBootCamp.pdf) |
+| [[]Tales from the field: Impressions from 5 years of studying Apache\(con\)](sessions#t23) | [[]Kevin Crowston](speakers#s59) | [[]081105_apachecon.pdf](/slides/us-2008/081105_apachecon.pdf) |
+| [[]The Commons Libraries - don't reinvent the wheel](sessions#t43) | [[]Torsten Curdt](speakers#s13) | [[]commons.pdf](/slides/us-2008/commons.pdf) |
+| [[]The Struts 2 Framework](sessions#t17) | [[]Scott Stanlick](speakers#s7) | [[]Struts2.ppt.doc](/slides/us-2008/Struts2.ppt.doc) |
+| [[]Using Portlet API 2.0 \(JSR-286\)](sessions#t15) | [[]Ate Douma](speakers#s41) | [[]ApacheConUS2008-S15-JSR-286.pdf](/slides/us-2008/ApacheConUS2008-S15-JSR-286.pdf) |
+| [[]Web Intrusion Detection with ModSecurity](sessions#t45) | [[]Ivan Ristic](speakers#s23) | [[]ApacheCon_US_2008-Web_Intrusion_Detection_with_ModSecurity.pdf](/slides/us-2008/ApacheCon_US_2008-Web_Intrusion_Detection_with_ModSecurity.pdf) |
+| [[]Web Services, Orchestration and Apache ODE](sessions#t29) | [[]Matthieu Riou](speakers#s33) | [[]ApacheODE_ApacheConUS2008.pdf](/slides/us-2008/ApacheODE_ApacheConUS2008.pdf) |
+| [[]What does enterprise-ready open source really mean?](sessions#t21) | [[]Paul Holland](speakers#s63) | [[]ApacheCon_New_Orleans_2008_Paul_Holland.pdf](/slides/us-2008/ApacheCon_New_Orleans_2008_Paul_Holland.pdf) |
+| [[]Wicket In Action](sessions#t95) | [[]Martijn Dashorst](speakers#s77) | [[]Wicket_in_Action.pdf](/slides/us-2008/Wicket_in_Action.pdf) |
+| [[]XML and Web Services with Groovy](sessions#t28) | [[]Paul King](speakers#s21) | [[]GroovyXmlWebServices_PaulKing_ApacheCon2008.pdf](/slides/us-2008/GroovyXmlWebServices_PaulKing_ApacheCon2008.pdf) |
+
+## Other materials
+
+- [[]Conference program guide (PDF)](/slides/us-2008/PG_final_US_2008.pdf)
