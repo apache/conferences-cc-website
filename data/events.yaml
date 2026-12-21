@@ -367,13 +367,14 @@ events:
   - name: ApacheCon US 2008
     nav:
     ref: apachecon-us-2008
-    href: http://archive.apachecon.com/c/acus2008/
+    href: /events/apachecon-us-2008
     registrationHref:
     startDate: 2008-11-03
     endDate: 2008-11-08
     displayDate: November 3-8, 2008
     year: 2008
     location: New Orleans, LA
+    image: /images/events/event-card-apachecon-us-2008.webp
   - name: ApacheCon EU 2008
     nav:
     ref: apachecon-eu-2008
