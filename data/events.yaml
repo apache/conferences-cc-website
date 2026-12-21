@@ -377,13 +377,14 @@ events:
   - name: ApacheCon EU 2008
     nav:
     ref: apachecon-eu-2008
-    href: http://archive.apachecon.com/eu2008
+    href: /events/apachecon-eu-2008
     registrationHref:
     startDate: 2008-04-07
     endDate: 2008-04-11
     displayDate: April 7-11, 2008
     year: 2008
     location: Amsterdam, Netherlands
+    image: /images/events/event-card-apachecon-eu-2008.webp
   - name: ApacheCon US 2007
     nav:
     ref: apachecon-us-2007

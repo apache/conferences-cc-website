@@ -1,0 +1,68 @@
+title: Schedule
+template: page-event-default
+ref: apachecon-eu-2008
+
+The schedule as shown on the original site. Select a session title for its abstract.
+
+## Monday, 7 April (Training Day 1)<a id="day07"></a>
+
+| Time | My Faces<br>Room 1 | nCipher<br>Room 2 | Tomcat<br>Room 3 | Search!<br>Room 4 | Admins!<br>Room 5 | Java Devs<br>Room 6 | Media Training<br>Room 7 |
+|---|---|---|---|---|---|---|---|
+| 10:00 | [[]MyFaces and AJAX in Action: Open Source JavaServer Faces 1.2 - Day 1](sessions#t2357)<br>Gerald Müllan | CLOSED | [[]Everything Tomcat! Brought to you by Filip Hanik and Covalent - Day 1](sessions#t1001)<br>Filip Hanik | [[]Lucene Boot Camp](sessions#t2423)<br>Grant Ingersoll | [[]Monitoring 2.0 - Zenoss, the next level of IT management](sessions#t2515)<br>Erik Abele |  | [[]Media & Analyst Training](sessions#t2572)<br>Sally Khudairi |
+| 14:30 | (continued) | (continued) | (continued) | (continued) |  | [[]Web Application Security Bootcamp](sessions#t2548)<br>Christian Wenz | [[]Intermediate Media & Analyst Training](sessions#t2607)<br>Sally Khudairi |
+| 17:30 | BarCode • Sponsored by Yahoo! | BarCode • Sponsored by Yahoo! | BarCode • Sponsored by Yahoo! | BarCode • Sponsored by Yahoo! | BarCode • Sponsored by Yahoo! | BarCode • Sponsored by Yahoo! | BarCode • Sponsored by Yahoo! |
+
+## Tuesday, 8 April (Training Day 2)<a id="day08"></a>
+
+| Time | My Faces<br>Room 1 | nCipher<br>Room 2 | Tomcat<br>Room 3 | Search!<br>Room 4 | Admins!<br>Room 5 | Java Devs<br>Room 6 | Java Devs<br>Room 7 |
+|---|---|---|---|---|---|---|---|
+| 10:00 | [[]MyFaces and AJAX in Action: Open Source JavaServer Faces 1.2 - Day 2](sessions#t1100)<br>Gerald Müllan | CLOSED | [[]Everything Tomcat! Brought to you by Filip Hanik and Covalent - Day 2](sessions#t1102)<br>Filip Hanik | [[]Solr Boot Camp](sessions#t2450)<br>Erik Hatcher | [[]Apache HTTP Server Cookbook](sessions#t2389)<br>Rich Bowen | [[]Portlet Development using the new JSR-286 (Portlet v2) API](sessions#t2511)<br>Noel Bergman |  |
+| 14:30 | (continued) | (continued) | (continued) | (continued) | [[]Apache mod_rewrite Cookbook](sessions#t2390)<br>Rich Bowen | (continued) | [[]Apache POI: the Open Source Java solution for Microsoft Office](sessions#t2398)<br>Nick Burch |
+
+## Wednesday, 9 April (ApacheCon Day 1)<a id="day09"></a>
+
+| Time | System Administration<br>Room 1 | Java and AJAX Development<br>Room 2 | The Business of Open Source<br>Room 3 |
+|---|---|---|---|
+| 09:00 | [[]Opening Plenary & State of the Feather](sessions#t2624)<br>Jim Jagielski | [[]Opening Plenary & State of the Feather](sessions#t2624)<br>Jim Jagielski | [[]Opening Plenary & State of the Feather](sessions#t2624)<br>Jim Jagielski |
+| 09:30 | [[]KEYNOTE • Using Audio Technology and Open Content to Reduce Global Illiteracy, Poverty and Disease](sessions#t2625)<br>Cliff Schmidt | [[]KEYNOTE • Using Audio Technology and Open Content to Reduce Global Illiteracy, Poverty and Disease](sessions#t2625)<br>Cliff Schmidt | [[]KEYNOTE • Using Audio Technology and Open Content to Reduce Global Illiteracy, Poverty and Disease](sessions#t2625)<br>Cliff Schmidt |
+| 10:30 | [[]Introduction to Apache mod_rewrite](sessions#t2350)<br>Rich Bowen | [[]Apache MINA v2 - The High-Performance Protocol Construction Toolkit](sessions#t2490)<br>Niklas Gustavsson | [[]Panel: The Business of Open Source - Power, Prestige, and Propulsion](sessions#t2605)<br>Sally Khudairi |
+| 11:30 | [[]Apache HTTP Server Performance Tuning Part 1: Scaling Up](sessions#t2411)<br>Sander Temme | [[]Securing Java EE 5.0 Applications with Apache Geronimo](sessions#t2379)<br>Vamsavardhana Reddy Chillakuru | [[]Your Open Source strategy sucks!](sessions#t2591)<br>Gianugo Rabellino |
+| 12:30 | Lunch • Sponsored by Hewlett-Packard | Lunch • Sponsored by Hewlett-Packard | Lunch • Sponsored by Hewlett-Packard |
+| 14:00 | [[]Apache HTTP Server Performance Tuning Part 2: Scaling Out](sessions#t2614)<br>Sander Temme | [[]Apache Felix - A Standard Plugin Model for Apache](sessions#t2365)<br>Richard S. Hall | [[]Open Source Collaboration Tools are Good For You!](sessions#t2481)<br>Bertrand Delacretaz |
+| 15:00 | [[]Load-balancing with Apache HTTPD 2.2 and later](sessions#t2513)<br>Erik Abele | [[]Apache Wicket - web development with just Java](sessions#t2407)<br>Gerolf Seitz | [[]Open Source Business in Europe](sessions#t2445)<br>Arje Cahn |
+| 16:00 | Break • Sponsored by Hewlett-Packard | Break • Sponsored by Hewlett-Packard | Break • Sponsored by Hewlett-Packard |
+| 16:30 | [[]Scaling the download infrastructure with your success](sessions#t2488)<br>Peter Poeml | [[]Advanced JavaServer Faces - Using cool JSF Technologies](sessions#t2353)<br>Matthias Wessendorf | [[]Making Sense of Open Source Licenses](sessions#t2595)<br>J Aaron Farr |
+| 17:30 | [[]Break My Site](sessions#t2416)<br>Jeremy Quinn | [[]Building scalable AJAX Push applications using Comet](sessions#t2558)<br>Jeanfrancois Arcand | [[]Creation Myths: Three Centuries of Open Source and Copyright](sessions#t2623)<br>Karl Fogel |
+| 18:30 | Welcome Reception and Key Signing - Sponsored by Stone Circle Productions | Welcome Reception and Key Signing - Sponsored by Stone Circle Productions | Welcome Reception and Key Signing - Sponsored by Stone Circle Productions |
+
+## Thursday, 10 April (ApacheCon Day 2)<a id="day10"></a>
+
+| Time | Web Security<br>Room 1 | Java, SOA, and Web Services<br>Room 2 | Community and Business<br>Room 3 |
+|---|---|---|---|
+| 09:00 | [[]Hardening Enterprise Apache Installations Against Attacks](sessions#t2616)<br>Sander Temme | [[]Enterprise Integration made easy with Apache ServiceMix 4.0](sessions#t2354)<br>Guillaume Nodet | [[]Behind the Scenes of The Apache Software Foundation](sessions#t2349)<br>Lars Eilebrecht |
+| 10:00 | [[]Web Intrusion Detection with ModSecurity](sessions#t2405)<br>Ivan Ristic | [[]High-speed SOA with Apache Synapse](sessions#t2620)<br>Paul Fremantle | [[]Sponsoring The ASF at the Corporate and Individual](sessions#t1000)<br>Jim Jagielski |
+| 11:00 | Break | Break | Break |
+| 11:30 | [[]KEYNOTE • Apache and Steam Engines: the magic of collaborative innovation](sessions#t2630)<br>Rishab Aiyer Ghosh | [[]KEYNOTE • Apache and Steam Engines: the magic of collaborative innovation](sessions#t2630)<br>Rishab Aiyer Ghosh | [[]KEYNOTE • Apache and Steam Engines: the magic of collaborative innovation](sessions#t2630)<br>Rishab Aiyer Ghosh |
+| 12:30 | Lunch | Lunch | Lunch |
+| 14:00 | [[]Web Application Security With/Despite Web 2.0](sessions#t2549)<br>Christian Wenz | [[]iBatis, Cayenne, OpenJPA - Apache Persistence Layers](sessions#t2537)<br>Henning Schmiedehausen | [[]Guide to Successfull Graduation at the ASF](sessions#t2453)<br>Martijn Dashorst |
+| 15:00 | [[]Kerberos and Single Sign-on with HTTP](sessions#t2454)<br>Joe Orton | [[]Apache Derby: The Multi-Tier Database System](sessions#t2533)<br>Francois Orsini | [[]Do You Believe in the Users?](sessions#t2373)<br>Brian Fitzpatrick |
+| 16:00 | Break • Sponsored by Hippo | Break • Sponsored by Hippo | Break • Sponsored by Hippo |
+| 16:30 | [[]Apache Triplesec: Strong (2-factor) Mobile Identity Management](sessions#t2505)<br>Alex Karasulu | [[]A Little REST and Relaxation](sessions#t2452)<br>Roy Fielding | [[]Great Code comes from Great Community: Meritocracy in Action](sessions#t2401)<br>Chris J. Davis |
+| 17:30 | [[]Apache DS: Bringing "lightweight" to ldap development](sessions#t2556)<br>Emmanuel Lecharny | [[]REST vs WS-*: Myths, Facts and Lies](sessions#t2458)<br>Paul Fremantle | [[]How Users Can Help a Project](sessions#t2424)<br>Samisa Abeysinghe |
+| 18:30 | Lightning Talks • Sponsored by Google | Lightning Talks • Sponsored by Google | Lightning Talks • Sponsored by Google |
+
+## Friday, 11 April (ApacheCon Day 3)<a id="day11"></a>
+
+| Time | System Administration<br>Room 1 | Application Development<br>Room 2 | Web Services and Web 2.0<br>Room 3 |
+|---|---|---|---|
+| 09:00 | [[]Building your own portal with Apache Jetspeed-2 Enterprise Portal](sessions#t2606)<br>Ate Douma | [[]A Tour of Apache Hadoop](sessions#t2403)<br>Tom White | [[]Take Apache Camel for a Ride](sessions#t2366)<br>Bruce Snyder |
+| 10:00 | [[]Administering Apache Geronimo 2.x](sessions#t2514)<br>Vamsavardhana Reddy Chillakuru | [[]Programming with Hadoop's Map/Reduce](sessions#t2524)<br>Owen O'Malley | [[]File system on Steroids – an Introduction to JCR](sessions#t2561)<br>Jukka Zitting |
+| 11:00 | Break | Break | Break |
+| 11:30 | [[]Apache Lucene Performance](sessions#t2413)<br>Grant Ingersoll | [[]Maven Best Practices](sessions#t2573)<br>Wendy Smoak | JCR in Action - Content-based Applications with Apache Jackrabbit<br>Carsten Ziegeler |
+| 12:30 | Lunch | Lunch | Lunch |
+| 14:00 | [[]Deploying Grid Services using Apache Hadoop](sessions#t2535)<br>Allen Wittenauer | [[]A gentle introduction to the Apache Portable Runtime](sessions#t2580)<br>Davi Arnaut | [[]Web Services, Orchestration and Apache ODE](sessions#t2384)<br>Alex Boisvert |
+| 15:00 | [[]Advanced Apache Roller](sessions#t2621)<br>David Johnson | [[]Where do Open Source and Agile Methods meet?](sessions#t2544)<br>Dennis Byrne | [[]Lucene/Solr Case Studies](sessions#t2619)<br>Erik Hatcher |
+| 16:30 | [[]KEYNOTE • Apache 3.0 (a tall tale)](sessions#t2636)<br>Roy Fielding | [[]KEYNOTE • Apache 3.0 (a tall tale)](sessions#t2636)<br>Roy Fielding | [[]KEYNOTE • Apache 3.0 (a tall tale)](sessions#t2636)<br>Roy Fielding |
+| 17:30 | Closing Plenary & ApacheCon Raffle | Closing Plenary & ApacheCon Raffle | Closing Plenary & ApacheCon Raffle |
+
+Training sessions ran on Monday and Tuesday. Two training slots are marked CLOSED on the original schedule and have no description.

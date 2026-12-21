@@ -1,0 +1,535 @@
+title: Speakers
+template: page-event-default
+ref: apachecon-eu-2008
+
+Speakers at ApacheCon EU 2008, with their bios as published by the conference. Speaker photos were not preserved in the archive.
+
+### Erik Abele<a id="s3936"></a>
+
+*http://www.codefaktor.de/*
+
+Erik Abele, active in the Internet business since 1995, is currently working internationally as an independent IT consultant in the areas of software engineering, system architectures and administration. He is a member of the Apache Software Foundation (ASF), actively involved in the development of several projects, especially of the Apache HTTP Server itself. In the past, Erik has been working on a large number of first-class Internet projects ranging from developing web-centric client/server applications to designing and implementing large-scale server systems as well as in the fields of testing and monitoring complex IT infrastructures. As a member of the Internet Society (ISOC) he also cares about the social and ethical consequences of the Internet and the associated technical achievements. Erik lives in the South of Germany.
+
+**Sessions:**
+
+- [[]Monitoring 2.0 - Zenoss, the next level of IT management](sessions#t2515)
+- [[]Load-balancing with Apache HTTPD 2.2 and later](sessions#t2513)
+
+### Samisa Abeysinghe<a id="s6364"></a>
+
+*http://people.apache.org/~samisa/*
+
+Samisa Abeysinghe is a Software Architect at WSO2. Samisa pioneered the Apache Axis2/C effort and architected the core of the Apache Axis2/C Web services engine. He continues to be an active contributor in Apache Axis2/C project. His involvement in open source projects began in 2004 when he started working with the Apache Axis C/C++ project.
+
+**Sessions:**
+
+- [[]How Users Can Help a Project](sessions#t2424)
+
+### Ajay Anand<a id="s6949"></a>
+
+Ajay Anand is Director of Product Management for Grid Computing at Yahoo!. Ajay was product manager of Sun's first high availability file and database servers, and then worked in product and marketing management roles in the areas of storage management, middleware and identity management. Previously he was Director of Product Management for SGI's storage products and Aspect's customer management middleware.
+
+### Jeanfrancois Arcand<a id="s3656"></a>
+
+Jean-Francois works for Sun Microsystems. He leads Project Grizzly, an open source NIO framework used by several Java based Application Server. He also works on several Grizzly's sub projects like Comet, Cometd, JRuby, JBI and PHP.
+
+**Sessions:**
+
+- [[]Building scalable AJAX Push applications using Comet](sessions#t2558)
+
+### Davi Arnaut<a id="s6913"></a>
+
+Davi Arnaut is a software engineer working for MySQL. He holds a bachelor's degree in Computer Science. On his spare time, he enjoys playing poker and hacking on open source projects.
+
+**Sessions:**
+
+- [[]A gentle introduction to the Apache Portable Runtime](sessions#t2580)
+
+### Rajith Attapattu<a id="s6955"></a>
+
+Fast Feather Track: What happened to my $10k trade?
+
+Rajith is a senior software engineer from Red Hat's Emerging Technology team, an open source enthusiast, and an active committer on several Apache projects, including Axis2, Qpid, Synapse, Tuscany. He has published several articles and has spoken at several industry conferences and user groups, including ApacheCon, Colorado Software Summit, and Toronto JUG. Rajith is currently focused on building scalable messaging middleware and is a member of the Advanced Message Queuing Protocol (AMQP) working group. Rajith enjoys painting and playing cricket during his free time.
+
+### Noel Bergman<a id="s4776"></a>
+
+Noel J Bergman's background in object-oriented programming spans close to 25 years, including participation on the original CORBA and Common Object Services Task Forces. Noel is a Member of the Apache Software Foundation, where he participates on various projects and the infrastructure team; helps in Community building; and is the Apache Incubator PMC Chair. Noel's presentations are intended to introduce attendees to the various technologies, and bring them up to speed. The goal is to enable attendees to immediately benefit from such technologies in their own projects.
+
+**Sessions:**
+
+- [[]Portlet Development using the new JSR-286 (Portlet v2) API](sessions#t2511)
+
+### Uri Boness<a id="s6945"></a>
+
+Uri Boness is one of JTeam’s architects with a strong focus on Enterprise Search. He has implemented various projects using Lucene and Solr. Uri is a member of the JSR-303 (Bean Validation) expert group. Furthermore, he is co-founder of several open source initiatives such as FacetSearch and GWToolbox and contributes to open source projects like Spring Modules. Currently he is co-authoring ‘Beginning GWT: From Novice to Professional’ (Apress). For more info, please visit [[]www.jteam.nl](http://web.archive.org/web/20080324103025/http://www.jteam.nl:80/).
+
+Birds-of-a-Feather Presentation Wednesday • 20:30-21:30
+
+Java Search API (JSA): Towards Standardizing Java Enterprise Search
+
+In the last couple of years we've witnessed search related projects like Lucene and Solr gaining huge momentum and support by users and contributors. Search has moved from being a "nice to have" feature, to playing a key role in almost every enterprise application. This session will be an open discussion on the different aspects of integrating the different search solutions with a typical JEE application, and how/whether a standardized Java search API can assist in doing that. We would like to invite you to share your thoughts and ideas in this discussion.
+
+### Rich Bowen<a id="s18"></a>
+
+*http://drbacchus.com/*
+
+Rich Bowen is the Web Database Programmer for Asbury College in Wilmore, Kentucky. Rich is the author of Apache Cookbook and The Definitive Guide to Apache mod_rewrite. He is a member of the Apache documentation project and of the Apache Software Foundation.
+
+**Sessions:**
+
+- [[]Apache HTTP Server Cookbook](sessions#t2389)
+- [[]Apache mod_rewrite Cookbook](sessions#t2390)
+- [[]Introduction to Apache mod_rewrite](sessions#t2350)
+
+### Nick Burch<a id="s6942"></a>
+
+*http://gagravarr.org/*
+
+Nick is one of the Senior Developers at Torchbox, a web application firm located in the Oxfordshire Cotswolds. He spends his time designing, developing and deploying web applications in a variety of languages and frameworks. In his spare time, he contributes code and data to a mix of Open Source and OpenGeoData projects, including Apache POI (of which he is PMC Chair), NPEMaps, OpenStreetMap and OpenGuides.
+
+**Sessions:**
+
+- [[]Apache POI: the Open Source Java solution for Microsoft Office](sessions#t2398)
+
+### Dennis Byrne<a id="s6468"></a>
+
+*http://notdennisbyrne.blogspot.com/*
+
+Dennis Byrne works for ThoughtWorks, a global IT consultancy with a focus on end-to-end agile software development. He is a committer for the Apache Myfaces project and sits on the project management committee. He is also a committer for JBoss JSFUnit.
+
+**Sessions:**
+
+- [[]Where do Open Source and Agile Methods meet?](sessions#t2544)
+
+### Chris Chabot<a id="s6972"></a>
+
+Chris Chabot works for the biggest domain registrant, website and blog hosting service in The Netherlands, who got the idea that the web is better when it's social. As such he became the author of the PHP port of the Shindig project. Before the recent trip to the (open) social world Chris has always worked with his passion, connected computers and people, ranging from dialup system software for international transport companies in the early 90's to more recently, some of the leading Web 2.0 sites in The Netherlands.
+
+**20:30-21:30 Apache Shindig** Shindig is a new project in the Apache incubator that is becoming the reference implementation for OpenSocial and gadgets infrastructure. This project aims to make it easy for a new social website to become a "container" for OpenSocial applications, and is making rapid progress. Come learn about the project's infrastructure, see a demo, and find out how to get involved. Q&A very welcome.
+
+### Vamsavardhana Reddy Chillakuru<a id="s6316"></a>
+
+Vamsavardhana Reddy Chillakuru a.k.a. Vamsi is an Advisory Software Engineer working with IBM India Private Limited since 1996 and has over 11 years experience in the IT industry. He is a committer and member of the Apache Geronimo PMC. He is also an active contributor to Apache Tuscany project. He received his B.Stat.(Hons.) and M.Stat. degrees from Indian Statistical Institute, Kolkata, India in the years 1994 and 1996 respectively. His interests include application security in general and cryptographic security in particular. He is responsible for adding a Certification Authority portlet to Geronimo Administrative Console. His prior experiences include development of a Certification Authority using toolkits from RSA Security Inc., and developing SSL support in DB2 Java Common Client driver.
+
+**Sessions:**
+
+- [[]Securing Java EE 5.0 Applications with Apache Geronimo](sessions#t2379)
+- [[]Administering Apache Geronimo 2.x](sessions#t2514)
+
+### Neil Cook<a id="s6961"></a>
+
+Neil Cook is a Software Architect with over 15 years experience in designing and deploying large scale service-provider messaging and directory solutions. He has a particular expertise in mobile and next generation converged services, as well as messaging security.
+
+Neil's most recent position before [[]Cloudmark](http://www.cloudmark.com/) was as Senior Messaging Architect for Openwave Europe (and previously at Software.com), where he worked with mobile and wireline customers such as Telecom Italia, Telefonica, Vodafone, NTL/Virgin Media and Sprint, to provide innovative and secure messaging services to subscribers. Prior to that, Neil worked in the area of secure messaging and directory services for the military and government institutions in North America and Europe, including systems for the US and Canadian Airforces.
+
+Neil holds both a PhD and BSc (Hons) in Computer Science from the University of Nottingham in the UK. He is actively involved in the IETF Lemonade Working Group, and is author of a IETF draft on streaming media to mobile email devices.
+
+### Martijn Dashorst<a id="s6330"></a>
+
+*http://martijndashorst.com*
+
+Martijn Dashorst is an Apache Member, member of the Incubator PMC and Chair of the Apache Wicket project. Martijn has presented Wicket at several conferences, including JavaOne, and JavaPolis. He works for Topicus, an appliation service provider for health care, financial and education institutions based in the Netherlands.
+
+**Sessions:**
+
+- [[]Guide to Successfull Graduation at the ASF](sessions#t2453)
+
+### Chris J. Davis<a id="s5294"></a>
+
+*http://www.chrisjdavis.org*
+
+Chris J. Davis is a Web Developer and Mac Head living in Central Kentucky, USA. Currently Chris is the Web Architect for Asbury College, a core developer for the Habari Project and a contributing author for Blog Design Solutions from Friends of Ed.
+
+**Sessions:**
+
+- [[]Great Code comes from Great Community: Meritocracy in Action](sessions#t2401)
+
+### Bertrand Delacretaz<a id="s4522"></a>
+
+*http://web.archive.org/web/20071218155159/http://codeconsult.ch:80/bertrand/*
+
+Bertrand Delacretaz works as a senior developer for Day Management AG (http://www.day.com), using open source tools to create world-class content management systems. Bertrand is a member of the Apache software foundation and has been or is involved in the Apache Cocoon, FOP, Solr, Sling and Tika projects.
+
+**Sessions:**
+
+- [[]Open Source Collaboration Tools are Good For You!](sessions#t2481)
+
+### Cassie Doll<a id="s6970"></a>
+
+Cassie Doll works at Google as a software engineer on the OpenSocial and Shindig projects. She helped develop the JavaScipt API for OpenSocial and continues to participate in spec development. Before the social world came along she worked on various Google projects including hiring systems, bug tracking and the Gmail contact manager. Cassie graduated with a BS in electrical engineering and computer science from the University of California, Berkeley.
+
+**BOF Session • Wednesday 20:30-21:30 Apache Shindig** Shindig is a new project in the Apache incubator that is becoming the reference implementation for OpenSocial and gadgets infrastructure. This project aims to make it easy for a new social website to become a "container" for OpenSocial applications, and is making rapid progress. Come learn about the project's infrastructure, see a demo, and find out how to get involved. Q&A very welcome.
+
+### Ate Douma<a id="s5572"></a>
+
+Ate Douma is Portal Architect at Open Source ECM vendor Hippo in The Netherlands. He is a member of the Apache Software Foundation and PMC member and committer for both Apache Portals (Jetspeed, Pluto, Bridges) and Apache Wicket. In addition, he is member of the java Community Process Expert Group for JSR-286: Portlet Specification 2.0 and JSR 301: Portlet Bridge Specification for JavaServer Faces. Ate is also creator of the Apache Portals Struts Bridge and the portlet support in Apache Wicket. At Hippo, he is Project Lead for Hippo Portal, a Jetspeed-2 based portal with full content managment repository based navigation and aggregation.
+
+**Sessions:**
+
+- [[]Building your own portal with Apache Jetspeed-2 Enterprise Portal](sessions#t2606)
+
+### Isabel Drost<a id="s6958"></a>
+
+After studying computer science Isabel Drost worked as research assistant at the "Humboldt Universtät zu Berlin". While there Isabel was working on link based clustering of documents and identification of search engine spam. In 2005/6 she interned at Google for six months. Currently Isabel is employed at the neofonie GmbH, a company building specialised search engines.
+
+### Lars Eilebrecht<a id="s7"></a>
+
+Lars is co-founder and member of The Apache Software Foundation, and started contributing to the Apache HTTP Server project in 1997. With only one exception, Lars has attended every ApacheCon since 1998, and currently serves as the Vice President of the ASF's Conference Planning Committee. In addition he is a member of the Apache security team, and the Apache public relations committee. He has a degree in computer engineering from the University of Siegen, Germany, where he wrote his first book about the Apache HTTP Server. He held various senior engineering, consulting and management positions at various ISPs, mobile network providers and software development companies. Lars is also a member of the International Financial Cryptography Association. Currently he is working as Director Security Solutions and Chief Security Architect for a software development company in Munich specializing in cryptographic research and development, and the operation of highly secure data centers.
+
+**Sessions:**
+
+- [[]Behind the Scenes of The Apache Software Foundation](sessions#t2349)
+
+### J Aaron Farr<a id="s5621"></a>
+
+*http://www.cubiclemuses.com*
+
+J Aaron Farr currently serves on the Apache Software Foundation board of directors and as the ASF's treasurer. He has contributed to the Avalon, Excalibur, Incubator and Labs projects. After developing J2EE and Eclipse RCP software for Sony Electronics and Siemens, he founded The JadeTower Corporation. Aaron currently resides in China.
+
+**Sessions:**
+
+- [[]Making Sense of Open Source Licenses](sessions#t2595)
+
+### Roy Fielding<a id="s21"></a>
+
+*http://roy.gbiv.com/*
+
+Roy T. Fielding is chief scientist at Day Software, a member of the Apache Software Foundation, and V.P., Apache HTTP Server. He is a founder of several open-source software projects, architect of the current Hypertext Transfer Protocol (HTTP/1.1) and REST architectural style, and co-author of the Internet standards for HTTP and Uniform Resource Identifiers (URI). He received his Ph.D. in Information and Computer Science at the University of California, Irvine.
+
+**Sessions:**
+
+- [[]A Little REST and Relaxation](sessions#t2452)
+- [[]KEYNOTE • Apache 3.0 (a tall tale)](sessions#t2636)
+
+### Brian Fitzpatrick<a id="s6967"></a>
+
+Brian W. Fitzpatrick is a senior software engineer at Google, working on their open source efforts. Prior to that, Brian worked for CollabNet on Subversion and related version control tools. He also worked at Apple as a senior engineer in the education and professional services divisions. He is a member of the Apache Software Foundation, a Subversion developer since 2000, and a co-author of the O'Reilly book "Version Control with Subversion." Personal information can be found at [[]http://www.red-bean.com/fitz/](http://www.red-bean.com/fitz/)
+
+**Sessions:**
+
+- [[]Do You Believe in the Users?](sessions#t2373)
+
+### Karl Fogel<a id="s6940"></a>
+
+Karl Fogel is an open source developer, author and copyright reform activist. After working on CVS and writing "Open Source Development With CVS" (Coriolis, 1999, cvsbook.com), he went to CollabNet, Inc as a founding developer in the Subversion project. Based on his experiences there, he wrote "Producing Open Source Software: How to Run a Successful Free Software Project" (O'Reilly, 2005, producingoss.com). After a brief stint as an Open Source Specialist at Google, he left to become full-time editor of QuestionCopyright.org. He writes and speaks regularly on copyright reform and on the application of open source principles to areas outside software.
+
+**Sessions:**
+
+- [[]Creation Myths: Three Centuries of Open Source and Copyright](sessions#t2623)
+
+### Paul Fremantle<a id="s35"></a>
+
+Paul Fremantle is VP of Technical Sales at WSO2, where he works on Open Source projects in Apache, including the Apache Synapse and Incubator projects. He has contributed to Apache since the first Apache SOAP project. While at IBM, he was instrumental in starting up the Apache WSIF, and Apache Woden projects, as well as being heavily involved in the AxisC/C++ initiative, where he led IBM's involvement. Paul was a Senior Technical Staff Member in IBM, where he was the lead architect and co-creator of IBM's Web Services Gateway. Paul is the co-chair of the OASIS WS-RX technical committee and lead the JSR110 committee (JWSDL). Before joining IBM, Paul worked as a consultant in the pharmaceutical industry. Publications include co-authoring "Building Web Services in Java, 2nd Edition", articles on Web Services and SOA, and a redbook - "The XML Files: Using XML and XSL in WebSphere". Paul has presented at ApacheCon, Colorado Software Summit, XML Europe, Software Architecture and other industry conferences. Paul has an M.A. in Mathematics and Philosophy and an M.Sc in Computation from Oxford University.
+
+**Sessions:**
+
+- [[]High-speed SOA with Apache Synapse](sessions#t2620)
+- [[]REST vs WS-*: Myths, Facts and Lies](sessions#t2458)
+
+### Rishab Aiyer Ghosh<a id="s6951"></a>
+
+Rishab Aiyer Ghosh first developed and sold free software in 1994. He switched from writing in C and assembly to English, and has been writing about the economics of free software and collaborative production since 1994. He is Founding International and Managing Editor of First Monday, the most widely read peer-reviewed on-line journal of the Internet, and Senior Researcher and Head of the Collaborative Creativity Group at MERIT, at the United Nations University in Maastricht, the Netherlands. In 1997, he co-authored tools to measure contributions by free software developers by analysing source code, pioneering now widely used research techniques. In 2000 he coordinated the European Union -funded FLOSS project, the most comprehensive early study of free/libre/open source users and developers. He is involved in government policy initiatives on free software and open standards, and conducts research funded by the European Union and the US National Science Foundation. In January 2007, the European Commission published a major study led by him on the impact of open source on the economy, competitiveness and innovation. Since 2005 Rishab has been board member of the Open Source Initiative.
+
+**Sessions:**
+
+- [[]KEYNOTE • Apache and Steam Engines: the magic of collaborative innovation](sessions#t2630)
+
+### Richard S. Hall<a id="s5638"></a>
+
+Richard S. Hall is a visiting assistant professor in the Computer Science department at Tufts University. He is also an invited research member of the OSGi Alliance. His research focuses on component and service orientation and mechanisms to dynamically assemble applications at runtime. Other research interests include software deployment, which was the focus of his Ph.D. thesis. He received his Ph.D. in computer science from the University of Colorado, Boulder.
+
+**Sessions:**
+
+- [[]Apache Felix - A Standard Plugin Model for Apache](sessions#t2365)
+
+### Filip Hanik<a id="s29"></a>
+
+*www.covalent.com*
+
+Filip is a Senior Software Engineer for Covalent Technologies and a key participant inCovalent’s Apache Tomcat initiatives. Filip brings 12 years of extensive experience inarchitecture, design and development of distributed application frameworks and containersand is recognized for his top-quality system development skills and continuousparticipation of Open Source development projects. Filip is a committer to the ApacheTomcat project where he is a leading authority on Tomcat clustering and a key contributorto the core of the platform. He also authored the online book Hitch-Hiker's Guide toTomcat. Prior to joining Covalent, Filip worked as a Senior Software Engineer/Architectfor La Quinta Corporation. Previously, Filip has made contributions to softwareinitiatives for Walmart.com, Sony Music, France Telecom and has held a variety of senior software engineering positionswith technology companies in both the United States and Sweden. He received his education at Chalmers University ofTechnology in Gothenburg, Sweden where he majored in Computer Science and Computer Engineering.
+
+**Sessions:**
+
+- [[]Everything Tomcat! Brought to you by Filip Hanik and Covalent - Day 1](sessions#t1001)
+- [[]Everything Tomcat! Brought to you by Filip Hanik and Covalent - Day 2](sessions#t1102)
+
+### Erik Hatcher<a id="s3218"></a>
+
+*http://web.archive.org/web/20080321165026/http://code4lib.org:80/erikhatcher?*
+
+Erik Hatcher is an Apache Software Foundation member, and an active committer on the Lucene and Solr projects. Erik has co-authored the award-winning book Java Development with Ant (Manning) and the well reviewed Lucene in Action (Manning). Erik has spoken frequently at industry conferences, including JavaOne, ApacheCon, OSCON, and the No Fluff, Just Stuff symposium circuit.
+
+**Sessions:**
+
+- [[]Solr Boot Camp](sessions#t2450)
+- [[]Lucene/Solr Case Studies](sessions#t2619)
+
+### John Hjelmstad<a id="s6973"></a>
+
+John Hjelmstad is a software engineer at Google, currently serving as tech lead on gadgets and OpenSocial efforts within the company. He helped bootstrap the Shindig project's gadgets server, and continues to contribute to it along with the specifications for gadgets and OpenSocial. His previous Google work was in Google Apps, and before this worked at Amazon.com and A9.com in seller platform and local/maps teams, respectively. He received his BS in Computer Science from Stanford University in 2002. **20:30-21:30 • BOF Apache Shindig** Shindig is a new project in the Apache incubator that is becoming the reference implementation for OpenSocial and gadgets infrastructure. This project aims to make it easy for a new social website to become a "container" for OpenSocial applications, and is making rapid progress. Come learn about the project's infrastructure, see a demo, and find out how to get involved. Q&A very welcome.
+
+### Grant Ingersoll<a id="s5519"></a>
+
+*http://web.archive.org/web/20080409032416/http://www.lucenebootcamp.com:80/*
+
+Grant Ingersoll is a committer on the Lucene Java and Mahout projects and a member of the Lucene PMC and the ASF. He has been developing commercial and research systems in Java for 11 years, many of which leverage Apache projects. Grant has used Lucene and Solr for implementing many different search and text-based application, including cross-language information retrieval (CLIR) systems, commercial question answering (QA), sentiment analysis, collection analysis and customization applications.
+
+**Sessions:**
+
+- [[]Lucene Boot Camp](sessions#t2423)
+- [[]Apache Lucene Performance](sessions#t2413)
+
+### Jim Jagielski<a id="s6941"></a>
+
+Web/Open Source visionary and advocate Jim Jagielski currently serves as Chief Technology Officer (CTO) for The Covalent Technologies division of SpringSource, the leading provider of products and services for Tomcat, Apache and other ASF software. It was his association with Apple's first effort with Unix, A/UX, that started his guru reputation on the 'Net. Since then, Jagielski has made developer and porting contributions to numerous Open Source projects, including Perl, sendmail, BIND/named, PHP, xntpd, GNU, cgiwrap and FreeBSD. He's also written a lot of independent code but is likely best known as a long-time core developer of Apache httpd and other ASF projects. Jagielski also serves on the Board of Directors of the Apache Software Foundation (ASF), which he co-founded and holds the position of Chairman.
+
+**Sessions:**
+
+- [[]Opening Plenary & State of the Feather](sessions#t2624)
+- [[]Sponsoring The ASF at the Corporate and Individual](sessions#t1000)
+
+### David Johnson<a id="s5592"></a>
+
+Dave Johnson is a North Carolina based software developer who has worked in a variety of software companies including Rogue Wave, HAHT Software and SAS Institute. Unable to satisfy his urge to create cool software at work, Dave worked nights and weekends to create the open source, Java-based Roller blog server. Dave now works on Roller and blog/feed technologies full-time as a Staff Engineer in the Java EE team at Sun Microsystems. Dave is the author of Manning Publications book RSS and Atom In Action (2006).
+
+**Sessions:**
+
+- [[]Advanced Apache Roller](sessions#t2621)
+
+### Alex Karasulu<a id="s3985"></a>
+
+Alex Karasulu is proud to be an Apache Member. He founded the Apache Directory Project and is presently the V.P. and PMC Chair for Directory. Alex is a committer and/or PMC member on several projects: directory, jarkarta, excalibur, incubator, prc, maven, felix and wicket. He is also an incubator mentor for felix and wicket.
+
+**Sessions:**
+
+- [[]Apache Triplesec: Strong (2-factor) Mobile Identity Management](sessions#t2505)
+
+### Sally Khudairi<a id="s473"></a>
+
+*http://www.haloworldwide.com/*
+
+Active in the Web since 1993, Sally Khudairi is the publicist behind some of the industry’s most prominent standards and organizations. The former deputy to Sir Tim Berners-Lee and long-time champion of collaborative innovation, she became involved with The Apache Software Foundation in 1999, and was elected its first female and non-technical member. Sally is chief executive of luxury brand communications consultancy HALO Worldwide.
+
+**Sessions:**
+
+- [[]Media & Analyst Training](sessions#t2572)
+- [[]Intermediate Media & Analyst Training](sessions#t2607)
+- [[]Panel: The Business of Open Source - Power, Prestige, and Propulsion](sessions#t2605)
+
+### Yegor Kozlov<a id="s6971"></a>
+
+Yegor Kozlov is a committer in the Apache POI project and a member of POI PMC. He has spent the last 10 years developing Java applications with high leverage of Apache projects. In his spare time he contributes code to Apache and trains for cross-country ski marathons. Yegor resides in Moscow, Russia.
+
+### Emmanuel Lecharny<a id="s5624"></a>
+
+Emmanuel Lecharny is living and working in Paris - France since 1988. Since then, he has been working on a X400 messaging system, where he first met with ASN.1. He developped a meta-directory above X400 MHS and also got involved on a variety of IT projects. He has heard about Java in 1996, when it was just a buzz, and waited until 2000 to cut his teeth on it. He is working on Apache Directory Server since january 2005, and has also started a lab called dungeon (http://cwiki.apache.org/labs/dungeon.html) where he intend to create the ultimate compiler-compiler :) and the best possible free ASN.1 compiler for Java.
+
+**Sessions:**
+
+- [[]Apache DS: Bringing "lightweight" to ldap development](sessions#t2556)
+
+### Stefano Mazzocchi<a id="s6"></a>
+
+Stefano Mazzocchi is an MIT research scientist working on SIMILE, a series of projects that take a pragmatic, grassroots approach to bootstrapping the web of data. He is also known for his open source activities withing the Apache Software Foundation of which he's been a member since 1999, a director between 2003 and 2005, and currently serves as the Vice President for Apache Labs. There, he's is mostly known for having started the Apache Cocoon project. He has also participated in several expert groups within the Java Community Process, such as the Servlet API, the Java XML API and more recently the Java Content Repository API. His research interests include data interoperability, data mining and visualization, user interface design, software usability, and software engineering.
+
+### Gerald Müllan<a id="s5770"></a>
+
+Gerald Müllan is a web engineer who lives in Vienna - Austria. He has studied computer science and is currently working on integrating AJAX into JSF web applications and into the Apache MyFaces project where he is a committer and PMC member. Gerald has profound programming experience in developing applications, especially in the J2EE area. From the very beginning of JavaServer Faces he shifted his emphasis towards this promising and fast emerging technology. He is co-author of the german book JSF@Work and leads trainings about MyFaces and Apache Trinidad for his employer, the austrian JSF-company IRIAN.
+
+**Sessions:**
+
+- [[]MyFaces and AJAX in Action: Open Source JavaServer Faces 1.2 - Day 1](sessions#t2357)
+- [[]MyFaces and AJAX in Action: Open Source JavaServer Faces 1.2 - Day 2](sessions#t1100)
+
+### Guillaume Nodet<a id="s6402"></a>
+
+Guillame Nodet is Principal Engineer at IONA Technologies for the FUSE?, family of open source Service Oriented Architecture (SOA) products. The FUSE offerings are based on leading open source projects hosted by the Apache Software Foundation. Guillaume has extensive experience within the open source community and is a highly regarded Committer across several projects, including Apache ServiceMix, Apache Active MQ, Apache Geronimo, Apache Ode, Apache CXF and Codehaus XFire. Also, as a member of JSR 312 at the Java Community Process (JCP), Guillaume is contributing to the development of the Java? Business Integration (JBI 2.0) technical specification to address new requirements. Prior to joining IONA Guillaume was Senior Architect at LogicBlaze, a leading provider of open source solutions for SOA and business integration which was acquired by IONA in April 2007. At LogicBlaze Guillaume was responsible for leading key development contributions in particular he was lead developer of the Apache ServiceMix project. Guillaume has also held Java Architect and software developer roles at Delia Systems, headquartered in Paris, France and European consulting organization, Altran Technologies. Based in Normandy, France, Guillaume holds an Engineering degree in Computer Science from Ecole supérieure d'Electricité.
+
+**Sessions:**
+
+- [[]Enterprise Integration made easy with Apache ServiceMix 4.0](sessions#t2354)
+
+### Owen O'Malley<a id="s6415"></a>
+
+Owen O'Malley is a Software Architect in Yahoo's Web Search Grid team and is a committer on the Hadoop project. He received his PhD in Software Engineering from University of California, Irvine.
+
+**Sessions:**
+
+- [[]Programming with Hadoop's Map/Reduce](sessions#t2524)
+
+### Francois Orsini<a id="s5936"></a>
+
+*http://blogs.sun.com/FrancoisOrsini/*
+
+Francois Orsini is a senior staff engineer at Sun Microsystems, working on Java DB and an Apache Derby contributor with 18 years' experience in databases and infrastructure development. His expertise is in distributed data management systems, security, resource management, HA cluster solutions, and connectivity services. Francois spent 8 years at Sybase as a senior engineer working on the SQL Server core engine. He then worked at Cloudscape, Inc. as a technical lead, where he designed and implemented connectivity, security and middleware services for the Cloudscape Java database, which has now been contributed to Apache as Apache Derby. Francois holds a Bachelor's Degree in Civil Engineering and Computer Science from the Paris Institute of Technology. Prior speaking experience includes research and technical presentations at database technical seminars and conferences around the world.
+
+**Sessions:**
+
+- [[]Apache Derby: The Multi-Tier Database System](sessions#t2533)
+
+### Joe Orton<a id="s6824"></a>
+
+Joe Orton has been writing free software for nine years and is the author of a number of open source WebDAV tools such as "cadaver". He works in the UK for Red Hat as maintainer of web-server packaging, from Apache httpd to PHP and beyond. Joe is a member of the Apache Software Foundation, and is a committer on the httpd and APR projects.
+
+**Sessions:**
+
+- [[]Kerberos and Single Sign-on with HTTP](sessions#t2454)
+
+### Dan Peterson<a id="s6969"></a>
+
+Dan Peterson is a product manager on Google's developer team, focusing on OpenSocial and Shindig. Previously, Dan lead the Google Web Toolkit (GWT) team during the transition to becoming an open source project and worked on Google's infrastructure team on web search and datacenter management. Dan earned a B.S. Computer Science from the University of Illinois at Urbana-Champaign, as well as minors in Technology & Management and philosophy.
+
+**BOF Session • Wednesday 20:30-21:30 Apache Shindig** Shindig is a new project in the Apache incubator that is becoming the reference implementation for OpenSocial and gadgets infrastructure. This project aims to make it easy for a new social website to become a "container" for OpenSocial applications, and is making rapid progress. Come learn about the project's infrastructure, see a demo, and find out how to get involved. Q&A very welcome.
+
+### Peter Poeml<a id="s6873"></a>
+
+Peter Poeml has been working for SuSE/Novell since 2000, where he did PowerPC development, and maintained the Apache HTTP server for years, until he joined the openSUSE BuildService team. Currently, he is the maintainer of the openSUSE download and mirror infrastructure.
+
+**Sessions:**
+
+- [[]Scaling the download infrastructure with your success](sessions#t2488)
+
+### Jerry Preissler<a id="s6964"></a>
+
+Jerry Preissler has been working on the SOA platform of Deutsche Post for 5 years now. Currently he is the architect responsible for the tooling components of the platform. He is contributor for the Eclipse SOA Runtime Framework (a.k.a. Swordfish) and the Eclipse SOA Tools Project. **BOF Session • Wednesday 21:30-22:30 Eclipse-Integrated Tooling for ServiceMix –** with Gerald Preissler A general discussion about tools for SOA-related development in general. Which artifacts can be identified -- what tools are need to support the user when working with these artifacts -- and how can they be combined in an integrated IDE as opposed to a mixture of stand-alone tools? This BOF will include a short demonstration of some Eclipse-based tooling for ServiceMix that SOPERA has developed and that will be released as open source shortly. Join the discussion and help determine if these tools address the needs of the community, what is missing and how they could be improved. If some participants would be interested in joining a community to further the development of these tools, this would be tremendous, of course.
+
+### Jeremy Quinn<a id="s6269"></a>
+
+*http://web.archive.org/web/20080303150004/http://blog.fiveone.org:80/*
+
+Jeremy Quinn is a freelance web application developer, a long-term committer to the Apache Cocoon project and recently appointed Apache Member. Through academic and commercial research projects over many years, Jeremy has developed a wide experience of online content management, Java, JavaScript and XML technologies. Jeremy was a co-founder of the HyperMedia Research Centre at Westminster University. He has designed web spaces and games for companies large and small since 1993. He started out as a furniture designer and member of O2, the international network for sustainable design research. Jeremy has been working with Dojo extensively over the last year. During January 2007, he upgraded the Cocoon Forms framework to use Dojo 0.4.1.
+
+**Sessions:**
+
+- [[]Break My Site](sessions#t2416)
+
+### Gianugo Rabellino<a id="s3749"></a>
+
+*http://www.sourcesense.com/*
+
+Gianugo Rabellino is Chief Executive Officer of Sourcesense, Europe's leading Open Source systems integrator. He has been at the forefront of the Open Source movement in Europe, founding the first official Italian Linux organization in 1994, and launching Orixo, the consortium of European Open Source companies. A Member of the Apache Software Foundation (ASF), Rabellino serves as Vice President of the Apache XML Project Management Committee, is a committer on several ASF projects including Cocoon, Xindice, and Jackrabbit, as well as mentor of the River project currently in development at the ASF Incubator. His highly charismatic presentations on topics such as Enterprise Open Source adoption, next-generation opportunities in Open Source, and building Open Development communities draws enthusiastic audiences at all levels at industry-leading events including JavaOne, Emerging Technologies for the Enterprise, and ApacheCon.
+
+**Sessions:**
+
+- [[]Your Open Source strategy sucks!](sessions#t2591)
+
+### Ivan Ristic<a id="s3915"></a>
+
+*http://blog.ivanristic.com*
+
+Ivan Ristic is a web security specialist and the principal author of [[]ModSecurity](http://www.modsecurity.org/), the open source intrusion detection and prevention engine for web applications. His book, [[]Apache Security](http://www.apachesecurity.net/), is a concise yet comprehensive web security guide for administrators, system architects, and programmers. Ivan is an active participant in the web application security community, officer the [[]Web Application Security Consortium](http://www.webappsec.org/) and leader of the [[]OWASP London Chapter](http://www.owasp.org/).
+
+**Sessions:**
+
+- [[]Web Intrusion Detection with ModSecurity](sessions#t2405)
+
+### Cliff Schmidt<a id="s6948"></a>
+
+*literacybridge.org*
+
+Cliff Schmidt is the Executive Director of Literacy Bridge ([[]literacybridge.org](http://web.archive.org/web/20080324131526/http://literacybridge.org:80/)), a nonprofit organization empowering children and adults with affordable tools for knowledge sharing and literacy learning, as an effective means towards advancing education, health, economic development, democracy, and human rights. Cliff started Literacy Bridge after spending six weeks in rural Ghana to research ideas for the Talking Book project with local nonprofits, universities, and government agencies. Aside from his service as a grassroots lobbyist for organizations working to end global poverty (such as CARE and RESULTS), most of his prior experience comes from business, nonprofit governance, and engineering.
+
+Prior to founding Literacy Bridge, Cliff ran a successful open source software consulting business for clients throughout Europe, the Middle East, and North America, specializing in intellectual property issues, nonprofit governance, privacy policies, and community development. He also served many nonprofit organizations, such as the Eclipse Foundation and The Apache Software Foundation (ASF), where he served on the board of directors and as the Vice President of Legal Affairs. In the 12 years prior to his consulting work, Cliff worked as an industry standards representative for Microsoft, as the open source programs manager for BEA Systems, and as a submarine officer for the US Navy. Cliff received his undergraduate degree from MIT and his M.S. in Computer Science and Engineering from the University of Washington.
+
+**Sessions:**
+
+- [[]KEYNOTE • Using Audio Technology and Open Content to Reduce Global Illiteracy, Poverty and Disease](sessions#t2625)
+
+### Henning Schmiedehausen<a id="s3341"></a>
+
+*henning.schmiedehausen.org*
+
+Henning Schmiedehausen is a team member on a number of Apache Java projects. He works as a freelance consultant, architect and software developer using the J2EE platform and admits under torture that he can program in PHP and perl. When not sitting in front of a computer, Henning enjoys traveling with his wife around the world, sports (both active and passive) and moonlights as a 11th level barbarian at his local D&D group. He currently has the pleasure of serving as a board member and a director of the Apache Software Foundation.
+
+**Sessions:**
+
+- [[]iBatis, Cayenne, OpenJPA - Apache Persistence Layers](sessions#t2537)
+
+### Gerolf Seitz<a id="s6855"></a>
+
+Gerolf Seitz has been developing web applications for a company in Upper Austria for the last couple of years. Frustrated by traditional web frameworks, he discovered Wicket in 2006 and has been using it ever since. Gerolf gladly joined the Apache Wicket team in September 2007. He is about to finish his master's degree in Software Engineering at Upper Austria University of Applied Science. Together with his wife and two kids, he enjoys living in Linz, the center of Upper Austria.
+
+**Sessions:**
+
+- [[]Apache Wicket - web development with just Java](sessions#t2407)
+
+### Andrei Shakirin<a id="s6965"></a>
+
+Andrei Shakirin has been working on the SOA platform of Deutsche Post for 4,5 years now. Currently he is the team leader for the tooling components of the platform. He is contributor for the Eclipse SOA Tools Project.
+
+### Wendy Smoak<a id="s6507"></a>
+
+*http://wsmoak.net*
+
+Wendy Smoak is a member of The Apache Software Foundation and a committer on several projects, where she focuses on user support, documentation, and infrastructure. She is a consultant with Exist Global, where her work centers around enterprise adoption of Apache Maven and related technologies.
+
+**Sessions:**
+
+- [[]Maven Best Practices](sessions#t2573)
+
+### Bruce Snyder<a id="s3885"></a>
+
+*http://bruceblog.org/*
+
+Bruce Snyder is a veteran of enterprise software development and a recognized leader in open source software. Bruce has experience in a wide range of technologies including Java EE, Enterprise Messaging and Service Oriented Integration. In addition to his role as a Principal Engineer for IONA Technologies, Bruce is also an Apache Member, a founding member of Apache Geronimo and a developer for Apache ActiveMQ, Apache Camel and Apache ServiceMix. Bruce serves as a member of various JCP expert groups and is the co-author of Professional Apache Geronimo and Beginning Spring Framework 2 both from Wrox Press. Bruce is also a frequent speaker at many industry conferences including the Colorado Software Summit, ApacheCon, JavaOne, JAOO, SOA Web Services Edge, No Fluff Just Stuff, TheServerSide Java Symposium, Java in Action and various Java Users Groups. Bruce lives in beautiful Boulder, Colorado with his family.
+
+**Sessions:**
+
+- [[]Take Apache Camel for a Ride](sessions#t2366)
+
+### Sander Temme<a id="s1700"></a>
+
+*http://www.temme.net/sander/*
+
+Sander Temme is an Enterprise Solutions Engineer for nCipher, a leading provider of cryptographic key management solutions whose clients include Fortune 500 companies, financial services companies and government agencies. He is a member of the Apache Software Foundation and is active in the httpd, Infrastructure and Gump projects. Sander is owned by Murphy, the wonder cat.
+
+**Sessions:**
+
+- [[]Apache HTTP Server Performance Tuning Part 1: Scaling Up](sessions#t2411)
+- [[]Apache HTTP Server Performance Tuning Part 2: Scaling Out](sessions#t2614)
+- [[]Hardening Enterprise Apache Installations Against Attacks](sessions#t2616)
+
+### Christian Wenz<a id="s6398"></a>
+
+*http://www.hauser-wenz.de/blog/*
+
+Christian Wenz is author, trainer and consultant with focus on web programming. He is author or co-author of over eight dozen books, among them the PHP Phrasebook and JavaScript Phrasebook (both Sams Publishing). Christian regularly writes for renowned IT magazines and speaks at developer conferences around the globe, including many past ApacheCons. He maintains or co-maintains several PEAR packages and is co-author of the PHP 5 Zend certification and founding principial at the PHP Security Consortium.
+
+**Sessions:**
+
+- [[]Web Application Security Bootcamp](sessions#t2548)
+- [[]Web Application Security With/Despite Web 2.0](sessions#t2549)
+
+### Matthias Wessendorf<a id="s5185"></a>
+
+*http://web.archive.org/web/20080404201512/http://matthiaswessendorf.wordpress.com:80/*
+
+Matthias Wessendorf is a software developer at Oracle. He currently works on ADF Faces, which is an Ajax-based JSF component suite. Matthias also contributes to the OpenSource community, mainly Apache MyFaces and Apache Trinidad. Before joining Oracle, he worked as a CMS-Developer at Pironet NDH, where he was building a next-generation CMS, using UI technologies like XUL and Ajax.
+
+**Sessions:**
+
+- [[]Advanced JavaServer Faces - Using cool JSF Technologies](sessions#t2353)
+
+### Tom White<a id="s6859"></a>
+
+*http://www.lexemetech.com/*
+
+Tom is a committer on the Apache Hadoop project, and a member of the Hadoop PMC. He works as an independent consultant specializing in Hadoop and distributed computing. He has written numerous articles for O'Reilly, java.net and IBM's developerWorks, and spoken at various conferences. Tom has a Bachelor's degree in Mathematics from the University of Cambridge and a Master's in Philosophy of Science from the University of Leeds, UK.
+
+**Sessions:**
+
+- [[]A Tour of Apache Hadoop](sessions#t2403)
+
+### Allen Wittenauer<a id="s6895"></a>
+
+*http://developer.yahoo.com/blogs/hadoop/*
+
+Allen Wittenauer is the Senior Systems Architect for Yahoo!'s Grid Computing group. Prior to joining the team, he spent nine years working for Sun Microsystems in various operational and IT capacities, including naming services and provisioning at a large scale. Allen has a keen interest in security topics and generally drives his coworkers crazy with them.
+
+**Sessions:**
+
+- [[]Deploying Grid Services using Apache Hadoop](sessions#t2535)
+
+### Carsten Ziegeler<a id="s1601"></a>
+
+Carsten Ziegeler is senior developer for JEE and portal applications at Day Software. He is a member of the Apache Software Foundation and is participating in several open source projects for more than fifteen years. Carsten is a member in several Apache communities and project management committees like Cocoon, Felix, Sling, Excalibur and Portals.
