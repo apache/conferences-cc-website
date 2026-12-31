@@ -1,0 +1,77 @@
+title: Presentations
+template: page-event-default
+ref: apachecon-eu-2009
+
+Slides made available by speakers.
+
+| Session | Speaker | Slides |
+|---|---|---|
+| [[]A Day of REST](sessions#t193) | J Aaron Farr | [[]Intro.pdf](/slides/eu-2009/Intro.pdf) |
+| [[]Achieving Scalability and High Availability for clustered Web Services using Apache Synapse](sessions#t154) | Ruwan Linton | [[]synapse-scalability-availability.pdf](/slides/eu-2009/synapse-scalability-availability.pdf) |
+| [[]Administering Apache Geronimo 2.x](sessions#t134) | David Jencks | [[]AdministeringGeronimo.pdf](/slides/eu-2009/AdministeringGeronimo.pdf) |
+| [[]Administering Apache Geronimo through Custom Server Assemblies](sessions#t135) | David Jencks | [[]AdministeringGeronimoWithMaven.pdf](/slides/eu-2009/AdministeringGeronimoWithMaven.pdf) |
+| [[]Adopting Open Source in the Enterprise](sessions#t143) | Adrian Trenaman | [[]ApacheConEU-2009-Adrian-Trenaman-Adopting-Open-Source-in-the-Enterprise.pdf](/slides/eu-2009/ApacheConEU-2009-Adrian-Trenaman-Adopting-Open-Source-in-the-Enterprise.pdf) |
+| [[]Advanced Indexing Techniques with Apache Lucene](sessions#t138) | Michael Busch | [[]AdvancedIndexingLuceneApacheConEU09.pdf](/slides/eu-2009/AdvancedIndexingLuceneApacheConEU09.pdf) |
+| [[]AntUnit Your Functional Test](sessions#t168) | Jimmy Zhao | [[]AntUnit_Your_Functional_Test.ppt](/slides/eu-2009/AntUnit_Your_Functional_Test.ppt) |
+| [[]Apache Droids - an intelligent standalone robot framework](sessions#t165) | Thorsten Scherler | [[]droids.eu2009.pdf](/slides/eu-2009/droids.eu2009.pdf) |
+| [[]Apache DS 2.0 : What's new ?](sessions#t183) | Emmanuel lecharny | [[]ADS 2.0-What's new.ppt](/slides/eu-2009/ADS%202.0-What%27s%20new.ppt) |
+| [[]Apache Felix on Androids](sessions#t131) | Marcel Offermans | [[]Apache Felix on Androids.pdf](/slides/eu-2009/Apache%20Felix%20on%20Androids.pdf) |
+| [[]Apache license as a business model: Challenges and opportunities](sessions#t146) | Paul Fremantle | [[]aceu2009-apache-license-biz-model.ppt](/slides/eu-2009/aceu2009-apache-license-biz-model.ppt) |
+| [[]Apache Solr - A Case Study](sessions#t251) | Uri Boness | [[]Solr at ilocal.pdf](/slides/eu-2009/Solr%20at%20ilocal.pdf) |
+| [[]Architectures for the cloud](sessions#t139) | Steve Loughran | [[]application_architecture_for_the_cloud.pdf](/slides/eu-2009/application_architecture_for_the_cloud.pdf), [[]application_architecture_for_the_cloud.ppt](/slides/eu-2009/application_architecture_for_the_cloud.ppt) |
+| [[]Autoscaling Axis2 Web services on Amazon EC2](sessions#t172) | Afkham Azeez | [[]AutoscalingWS-On-EC2-ApacheConPresentation.pdf](/slides/eu-2009/AutoscalingWS-On-EC2-ApacheConPresentation.pdf) |
+| [[]Becoming a Tomcat super user](sessions#t186) | Mark Thomas | [[]2009-03-27-TomcatSuperUser.pdf](/slides/eu-2009/2009-03-27-TomcatSuperUser.pdf) |
+| [[]Best of Breed - HTTP Server, Forrest, Solr and Droids](sessions#t250) | Thorsten Scherler | [[]best.of.breed.eu2009.pdf](/slides/eu-2009/best.of.breed.eu2009.pdf) |
+| [[]Content storage with Apache Jackrabbit](sessions#t140) | Jukka Zitting | [[]Content_Storage_with_Apache_Jackrabbit.pdf](/slides/eu-2009/Content_Storage_with_Apache_Jackrabbit.pdf), [[]Content_Storage_with_Apache_Jackrabbit.ppt](/slides/eu-2009/Content_Storage_with_Apache_Jackrabbit.ppt) |
+| [[]Deciphering mod_ssl: Using SSL with the Apache HTTP Server](sessions#t178) | Joe Orton | [[]aceu09.pdf](/slides/eu-2009/aceu09.pdf) |
+| [[]Deploying to the Edge with CouchDB](sessions#t253) | J. Chris Anderson | [[]CouchDB-Edge-EU.pdf](/slides/eu-2009/CouchDB-Edge-EU.pdf) |
+| [[]Distributed Team building](sessions#t147) | Andreas Gies | [[]DistributedTeamBuilding.pdf](/slides/eu-2009/DistributedTeamBuilding.pdf) |
+| [[]Django - giving your webapp a pony!](sessions#t164) | Nick Burch | [[]GivingYourWebappAPony.pdf](/slides/eu-2009/GivingYourWebappAPony.pdf) |
+| [[]Dynamic Hadoop Clusters](sessions#t227) | Steve Loughran | [[]dynamic_hadoop_clusters.pdf](/slides/eu-2009/dynamic_hadoop_clusters.pdf), [[]dynamic_hadoop_clusters.ppt](/slides/eu-2009/dynamic_hadoop_clusters.ppt) |
+| [[]Eclipse IAM, Maven integration for Eclipse](sessions#t185) | Carlos Sanchez | [[]Eclipse IAM, Maven integration for Eclipse - Carlos Sanchez.pdf](/slides/eu-2009/Eclipse%20IAM%2C%20Maven%20integration%20for%20Eclipse%20-%20Carlos%20Sanchez.pdf) |
+| [[]Embrace OSGi - A Developer's Quickstart](sessions#t130) | Carsten Ziegeler | [[]EmbraceOSGi-ApacheConEurope2009.pdf](/slides/eu-2009/EmbraceOSGi-ApacheConEurope2009.pdf) |
+| [[]Enterprise build and test in the cloud](sessions#t171) | Carlos Sanchez | [[]Enterprise Build and Test in the Cloud - Carlos Sanchez.pdf](/slides/eu-2009/Enterprise%20Build%20and%20Test%20in%20the%20Cloud%20-%20Carlos%20Sanchez.pdf) |
+| [[]Event Driven Architectures with Apache Synapse](sessions#t155) | Paul Fremantle | [[]aceu2009-apache-synapse-events.ppt](/slides/eu-2009/aceu2009-apache-synapse-events.ppt) |
+| [[]Hadoop Map-Reduce: Tuning and Debugging](sessions#t223) | Arun Murthy | [[]TuningAndDebuggingMapReduce_ApacheConEU09.pdf](/slides/eu-2009/TuningAndDebuggingMapReduce_ApacheConEU09.pdf) |
+| [[]HBasics: An introduction to Hadoop's Big Data database](sessions#t141) | Michael Stack | [[]HbaseApacheConEU03252009-2.pdf](/slides/eu-2009/HbaseApacheConEU03252009-2.pdf) |
+| [[]High Availability != High cost](sessions#t187) | Norman Maurer | [[]apachecon_eu_linux_ha_new.pptx](/slides/eu-2009/apachecon_eu_linux_ha_new.pptx) |
+| [[]How to become a project at the ASF](sessions#t271) | Martijn Dashorst | [[]become a successful Apache project.pdf](/slides/eu-2009/become%20a%20successful%20Apache%20project.pdf) |
+| [[]Improving mod_proxy : Example of an "home made" balancer: Mod_cluster](sessions#t191) | Jean-Frederic Clere | [[]proxy_cluster.ppt](/slides/eu-2009/proxy_cluster.ppt) |
+| [[]Introducing Mahout: Apache Machine Learning](sessions#t136) | Grant Ingersoll | [[]mahout-intro.ppt](/slides/eu-2009/mahout-intro.ppt) |
+| [[]Introduction to CouchDB](sessions#t276) | J. Chris Anderson | [[]CouchDB-Intro-EU.pdf](/slides/eu-2009/CouchDB-Intro-EU.pdf) |
+| [[]Introduction to Hadoop](sessions#t222) | Owen O'Malley | [[]Hadoop-Yahoo.pdf](/slides/eu-2009/Hadoop-Yahoo.pdf), [[]Hadoop-Yahoo.ppt](/slides/eu-2009/Hadoop-Yahoo.ppt) |
+| [[]Introduction to NIO.2 \(Asynchronous I/O\) and how you can benefit from being asynchronous!](sessions#t152) | Jeanfrancois Arcand | [[]20090326_ApacheConf.pdf](/slides/eu-2009/20090326_ApacheConf.pdf) |
+| [[]Lucene Boot Camp](sessions#t197) | Grant Ingersoll | [[]lucenebootcamp-i.ppt](/slides/eu-2009/lucenebootcamp-i.ppt), [[]lucenebootcamp-ii.ppt](/slides/eu-2009/lucenebootcamp-ii.ppt) |
+| [[]Lucene Case Studies](sessions#t137) | Erik Hatcher | [[]Lucene Case Studies - ACEU09.pdf](/slides/eu-2009/Lucene%20Case%20Studies%20-%20ACEU09.pdf) |
+| [[]Managing Your Repositories With Archiva](sessions#t169) | Maria Odea Ching | [[]Managing_Your_Repositories_With_Archiva_v4.pdf](/slides/eu-2009/Managing_Your_Repositories_With_Archiva_v4.pdf) |
+| [[]mod_proxy versus mod_jk. Clustering with HTTP Server as front-end.](sessions#t151) | Jean-Frederic Clere | [[]mod_jk_proxy.ppt](/slides/eu-2009/mod_jk_proxy.ppt) |
+| [[]Munging URLs with mod_rewrite](sessions#t179) | Rich Bowen | [[]mod_rewrite.pdf](/slides/eu-2009/mod_rewrite.pdf) |
+| [[]Munging URLs with mod_rewrite](sessions#t248) | Rich Bowen | [[]mod_rewrite.pdf](/slides/eu-2009/mod_rewrite.pdf) |
+| [[]On-the-fly Subversion replication](sessions#t177) | Norman Maurer | [[]apachecon_eu_svn_replication.pptx](/slides/eu-2009/apachecon_eu_svn_replication.pptx) |
+| [[]Open Source Collaboration Tools are Good For You!](sessions#t160) | Bertrand Delacretaz | [[]bdelacretaz-open-source-tools-aceu09.pdf](/slides/eu-2009/bdelacretaz-open-source-tools-aceu09.pdf) |
+| [[]Open Source for Interoperability](sessions#t144) | Paul Fremantle | [[]aceu2009-open-source-for-interoperability.ppt](/slides/eu-2009/aceu2009-open-source-for-interoperability.ppt) |
+| [[]OSGi as Framework for Building a Product Line: Experience and Best Practices](sessions#t132) | Ruwan Linton | [[]OSGi-productline.pdf](/slides/eu-2009/OSGi-productline.pdf) |
+| [[]Performance Tuning Apache Tomcat for Production](sessions#t150) | Filip Hanik | [[]ApacheConEU2009-TomcatPerformanceTuning.odp](/slides/eu-2009/ApacheConEU2009-TomcatPerformanceTuning.odp) |
+| [[]Putting it All Together](sessions#t238) | Justin Erenkrantz | [[]ApacheCon EU 2009 Putting It Together.pdf](/slides/eu-2009/ApacheCon%20EU%202009%20Putting%20It%20Together.pdf) |
+| [[]Rapid JCR applications development with Sling](sessions#t190) | Bertrand Delacretaz | [[]jcr-sling-bdelacretaz-aceu09.pdf](/slides/eu-2009/jcr-sling-bdelacretaz-aceu09.pdf) |
+| [[]Scripting your Java Application with BSF 3.0](sessions#t181) | Felix Meschberger | [[]ScriptingBSF3.pdf](/slides/eu-2009/ScriptingBSF3.pdf) |
+| [[]Securing Apache Tomcat for your Environment](sessions#t148) | Mark Thomas | [[]2009-03-26-SecuringApacheTomcat.pdf](/slides/eu-2009/2009-03-26-SecuringApacheTomcat.pdf) |
+| [[]Service Mix 4 topologies](sessions#t158) | Andreas Gies | [[]ServiceMixTopologies.pdf](/slides/eu-2009/ServiceMixTopologies.pdf) |
+| [[]Shindig for Blogs and Wikis](sessions#t184) | Dave Johnson | [[]shindig-blogs-wikis.pdf](/slides/eu-2009/shindig-blogs-wikis.pdf) |
+| [[]Tales from the Front Line: how ServiceMix, ActiveMQ & CXF are being used to solve real problems.](sessions#t156) | Adrian Trenaman | [[]ApacheConEU-2009-Adrian-Trenaman-Tales-from-the-Front-Line-ActiveMQ-SMX-CXF.pdf](/slides/eu-2009/ApacheConEU-2009-Adrian-Trenaman-Tales-from-the-Front-Line-ActiveMQ-SMX-CXF.pdf) |
+| [[]Tales from the OSGi trenches](sessions#t189) | Bertrand Delacretaz | [[]osgi-tales-bdelacretaz-aceu09.pdf](/slides/eu-2009/osgi-tales-bdelacretaz-aceu09.pdf) |
+| [[]Tooling for Service Mix 4](sessions#t157) | Andreas Gies | [[]ServiceMixTooling.pdf](/slides/eu-2009/ServiceMixTooling.pdf), [[]ToolingForSMX4.tar.gz](/slides/eu-2009/ToolingForSMX4.tar.gz), [[]ToolingForServiceMix.pdf](/slides/eu-2009/ToolingForServiceMix.pdf) |
+| [[]Using MINA 2.0 in Real Life](sessions#t167) | Emmanuel lecharny | [[]Mina_in_real_life_ASEU-2009.pdf](/slides/eu-2009/Mina_in_real_life_ASEU-2009.pdf) |
+| [[]What the Bayeux? Understanding, Using and Developing with the Bayeux Protocol](sessions#t153) | Filip Hanik | [[]ApacheConEU2009-WhatTheBayeux.odp](/slides/eu-2009/ApacheConEU2009-WhatTheBayeux.odp), [[]ApacheConEU2009-WhatTheBayeux.pdf](/slides/eu-2009/ApacheConEU2009-WhatTheBayeux.pdf) |
+| [[]What's new in Servlet 3.0](sessions#t149) | Filip Hanik | [[]ApacheConEU2009-WhatsNewInServlet3.0-2.odp](/slides/eu-2009/ApacheConEU2009-WhatsNewInServlet3.0-2.odp) |
+| [[]What's new with Apache POI](sessions#t182) | Nick Burch | [[]WhatsNewWithPOI.pdf](/slides/eu-2009/WhatsNewWithPOI.pdf) |
+| [[]Wicket in Action](sessions#t180) | Martijn Dashorst | [[]Wicket in Action.pdf](/slides/eu-2009/Wicket%20in%20Action.pdf) |
+
+## Other materials
+
+Files in the archive that no session page links to.
+
+- [[]ApacheConEurope09.ppt](/slides/eu-2009/ApacheConEurope09.ppt)
+- [[]The Value of the Apache Brand.pdf](/slides/eu-2009/The%20Value%20of%20the%20Apache%20Brand.pdf)
+
+The original site also offered a single zip of all presentations. It was not preserved in the archive.

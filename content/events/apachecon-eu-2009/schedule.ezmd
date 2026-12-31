@@ -1,0 +1,72 @@
+title: Schedule
+template: page-event-default
+ref: apachecon-eu-2009
+
+The schedule as shown on the original site. Select a session title for its abstract. Rows list the times at which a session starts.
+
+## Monday, 23 March (Training Day 1)<a id="day23"></a>
+
+| Time | Sessions |
+|---|---|
+| 10:00 | [[]A Day of REST](sessions#t193) (J Aaron Farr)<br>[[]Learning CouchDB: Next-Generation Web Storage At Any Scale](sessions#t194) (J. Chris Anderson)<br>[[]Lucene Boot Camp](sessions#t197) (Grant Ingersoll)<br>[[]Media & Analyst Training](sessions#t198) (Sally Khudairi)<br>[[]Apache HTTP Server - Nuts to Bolts](sessions#t228) (Jim Jagielski)<br>[[]Hadoop Tools and Tricks for Data Processing Pipelines \(Part 1\)](sessions#t230) (Christophe Bisciglia)<br>[[]Everything Tomcat - Administering, Tuning, Troubleshooting and Developing](sessions#t254) (Mark Thomas)<br>[[]Introduction to Wicket](sessions#t258) (Martijn Dashorst) |
+| 13:00 | Lunch Break |
+| 14:30 | [[]High Performance CouchDB](sessions#t195) (J. Chris Anderson)<br>[[]Intermediate Media & Analyst Training](sessions#t199) (Sally Khudairi)<br>[[]Lucene Boot Camp](sessions#t203) (Grant Ingersoll)<br>[[]A Day of REST](sessions#t209) (J Aaron Farr)<br>[[]Apache HTTP Server - Nuts to Bolts](sessions#t229) (Jim Jagielski)<br>[[]Hadoop Tools and Tricks for Data Processing Pipelines \(Part 2\)](sessions#t240) (Aaron Kimball)<br>[[]Everything Tomcat - Administering, Tuning, Troubleshooting and Developing](sessions#t255) (Mark Thomas)<br>[[]Introduction to Wicket](sessions#t259) (Martijn Dashorst) |
+
+## Tuesday, 24 March (Training Day 2)<a id="day24"></a>
+
+| Time | Sessions |
+|---|---|
+| 10:00 | [[]Solr Boot Camp](sessions#t201) (Erik Hatcher)<br>[[]Lucene Boot Camp](sessions#t204) (Grant Ingersoll)<br>[[]Workshop Maven](sessions#t212) (Zeger Hendrikse)<br>[[]Behavior-Driving Your Apache Wicket Application: Making the Most of Webdriver and JDave-Wicket](sessions#t214) (Timo Rantalaiho)<br>[[]Ajax on Struts 2: How a Second Generation Web Application Framework Meets the Demands of RIA](sessions#t216) (Chad Michael Davis)<br>[[]Apache HTTP Server - Nuts to Bolts](sessions#t232) (Jim Jagielski)<br>[[]Apache CXF - Developing and Deploying Open Source SOA Endpoints](sessions#t234) (Adrian Trenaman)<br>[[]Everything Tomcat - Administering, Tuning, Troubleshooting and Developing](sessions#t257) (Mark Thomas) |
+| 13:00 | Lunch Break |
+| 14:30 | [[]Solr Boot Camp](sessions#t202) (Erik Hatcher)<br>[[]Lucene Boot Camp](sessions#t205) (Grant Ingersoll)<br>[[]Workshop Maven](sessions#t213) (Zeger Hendrikse)<br>[[]Behavior-Driving Your Apache Wicket Application: Making the Most of Webdriver and JDave-Wicket](sessions#t215) (Timo Rantalaiho)<br>[[]Ajax on Struts 2: How a Second Generation Web Application Framework Meets the Demands of RIA](sessions#t217) (Chad Michael Davis)<br>[[]Apache HTTP Server - Nuts to Bolts](sessions#t233) (Jim Jagielski)<br>[[]Apache CXF - Developing and Deploying Open Source SOA Endpoints](sessions#t235) (Adrian Trenaman)<br>[[]Everything Tomcat - Administering, Tuning, Troubleshooting and Developing](sessions#t256) (Mark Thomas) |
+
+## Wednesday, 25 March (ApacheCon Day 1)<a id="day25"></a>
+
+| Time | Data Mining and Search Technologies<br>Matterhorn 1 | Geeks for Geeks (Hadoop) Sponsored by Cloudera<br>Matterhorn 2 | Business and Community<br>Matterhorn 3 | OSGi and Geronimo<br>St Gallen |
+|---|---|---|---|---|
+| 09:00 | [[]Opening Plenary & State of the Feather](sessions#a20)<br>Lars Eilebrecht | [[]Opening Plenary & State of the Feather](sessions#a20)<br>Lars Eilebrecht | [[]Opening Plenary & State of the Feather](sessions#a20)<br>Lars Eilebrecht | [[]Opening Plenary & State of the Feather](sessions#a20)<br>Lars Eilebrecht |
+| 09:30 | [[]Opening Keynote - Data Management in the Cloud](sessions#a21)<br>Raghu Ramakrishnan | [[]Opening Keynote - Data Management in the Cloud](sessions#a21)<br>Raghu Ramakrishnan | [[]Opening Keynote - Data Management in the Cloud](sessions#a21)<br>Raghu Ramakrishnan | [[]Opening Keynote - Data Management in the Cloud](sessions#a21)<br>Raghu Ramakrishnan |
+| 10:30 | [[]Introducing Mahout: Apache Machine Learning](sessions#t136)<br>Grant Ingersoll | [[]Introduction to Hadoop](sessions#t222)<br>Owen O'Malley | [[]Panel: The Business of Open Source - Power, Prestige, and Propulsion](sessions#t142)<br>Sally Khudairi | [[]Embrace OSGi - A Developer's Quickstart](sessions#t130)<br>Carsten Ziegeler |
+| 11:30 | [[]Lucene Case Studies](sessions#t137)<br>Erik Hatcher | [[]Hadoop Map-Reduce: Tuning and Debugging](sessions#t223)<br>Arun Murthy | [[]Adopting Open Source in the Enterprise](sessions#t143)<br>Adrian Trenaman | [[]Tales from the OSGi trenches](sessions#t189)<br>Bertrand Delacretaz |
+| 12:30 | Lunch Break | Lunch Break | Lunch Break | Lunch Break |
+| 13:00 | [[]Chew & Chat / Behind the Scenes of The Apache Software Foundation](sessions#t243)<br>Lars Eilebrecht |  |  |  |
+| 13:30 | Lunch Break | Lunch Break | Lunch Break | Lunch Break |
+| 14:00 | [[]Advanced Indexing Techniques with Apache Lucene](sessions#t138)<br>Michael Busch | [[]Pig - Making Hadoop Easy](sessions#t224)<br>Olga Natkovich | [[]Open Source for Interoperability](sessions#t144)<br>Paul Fremantle | [[]OSGi as Framework for Building a Product Line: Experience and Best Practices](sessions#t132)<br>Ruwan Linton |
+| 15:00 | [[]HBasics: An introduction to Hadoop's Big Data database](sessions#t252)<br>Michael Stack | [[]Running Hadoop in the Cloud](sessions#t225)<br>Tom White | [[]Sustainable software: the community way](sessions#t145)<br>Gianugo Rabellino | [[]Administering Apache Geronimo 2.x](sessions#t134)<br>David Jencks |
+| 16:00 | Coffee Break | Coffee Break | Coffee Break | Coffee Break |
+| 16:30 | [[]Content storage with Apache Jackrabbit](sessions#t140)<br>Jukka Zitting | [[]Configuring Hadoop for Grid Services](sessions#t226)<br>Allen Wittenauer | [[]Apache license as a business model: Challenges and opportunities](sessions#t146)<br>Paul Fremantle | [[]Administering Apache Geronimo through Custom Server Assemblies](sessions#t135)<br>David Jencks |
+| 17:30 | [[]Rapid JCR applications development with Sling](sessions#t190)<br>Bertrand Delacretaz | [[]Dynamic Hadoop Clusters](sessions#t227)<br>Steve Loughran | [[]Distributed Team building](sessions#t147)<br>Andreas Gies | [[]Apache Felix on Androids](sessions#t131)<br>Marcel Offermans |
+| 18:30 | [[]Welcome Reception & ASF Anniversary Kickoff](sessions#a25) | [[]Welcome Reception & ASF Anniversary Kickoff](sessions#a25) | [[]Welcome Reception & ASF Anniversary Kickoff](sessions#a25) | [[]Welcome Reception & ASF Anniversary Kickoff](sessions#a25) |
+
+## Thursday, 26 March (ApacheCon Day 2)<a id="day26"></a>
+
+| Time | Tomcat for Developers and Administrators<br>Matterhorn 1 | Service-Oriented Architecture<br>Matterhorn 2 | Business and Community<br>Matterhorn 3 | Geeks for Geeks<br>St Gallen |
+|---|---|---|---|---|
+| 09:00 | [[]Securing Apache Tomcat for your Environment](sessions#t148)<br>Mark Thomas | [[]Achieving Scalability and High Availability for clustered Web Services using Apache Synapse](sessions#t154)<br>Ruwan Linton | [[]Open Source Collaboration Tools are Good For You!](sessions#t160)<br>Bertrand Delacretaz |  |
+| 10:00 | [[]What's new in Servlet 3.0](sessions#t149)<br>Filip Hanik | [[]Event Driven Architectures with Apache Synapse](sessions#t155)<br>Paul Fremantle | [[]Putting it All Together](sessions#t238)<br>Justin Erenkrantz | [[]Architectures for the cloud](sessions#t139)<br>Steve Loughran |
+| 11:00 | Coffee Break | Coffee Break | Coffee Break | Coffee Break |
+| 11:30 | [[]Performance Tuning Apache Tomcat for Production](sessions#t150)<br>Filip Hanik | [[]Tales from the Front Line: how ServiceMix, ActiveMQ & CXF are being used to solve real problems.](sessions#t156)<br>Adrian Trenaman | [[]Documentation: get it right!](sessions#t162)<br>Niels van Kampenhout | [[]Django - giving your webapp a pony!](sessions#t164)<br>Nick Burch |
+| 12:30 | Lunch Break | Lunch Break | Lunch Break | Lunch Break |
+| 13:00 | [[]Chew & Chat / Sponsoring the ASF at the Corporate and Individual Level](sessions#t244)<br>Jim Jagielski |  |  |  |
+| 14:00 | [[]mod_proxy versus mod_jk. Clustering with HTTP Server as front-end.](sessions#t151)<br>Jean-Frederic Clere | [[]Tooling for Service Mix 4](sessions#t157)<br>Andreas Gies | [[]How to become a project at the ASF](sessions#t271)<br>Martijn Dashorst | [[]Apache Droids - an intelligent standalone robot framework](sessions#t165)<br>Thorsten Scherler |
+| 15:00 | [[]Introduction to NIO.2 \(Asynchronous I/O\) and how you can benefit from being asynchronous!](sessions#t152)<br>Jeanfrancois Arcand | [[]Service Mix 4 topologies](sessions#t158)<br>Andreas Gies | [[]Eclipse IAM, Maven integration for Eclipse](sessions#t185)<br>Carlos Sanchez | [[]Best of Breed - HTTP Server, Forrest, Solr and Droids](sessions#t250)<br>Thorsten Scherler |
+| 16:00 | Coffee Break | Coffee Break | Coffee Break | Coffee Break |
+| 16:30 | [[]What the Bayeux? Understanding, Using and Developing with the Bayeux Protocol](sessions#t153)<br>Filip Hanik | [[]Apache Solr - A Case Study](sessions#t251)<br>Uri Boness | [[]Munging URLs with mod_rewrite](sessions#t248)<br>Rich Bowen | [[]Using MINA 2.0 in Real Life](sessions#t167)<br>Emmanuel lecharny |
+| 17:30 | [[]Keynote: Open sourcing the analyst business – turning proprietary knowledge inside out. Or... how and why we became OSI-compliant.](sessions#a48)<br>James Governor | [[]Keynote: Open sourcing the analyst business – turning proprietary knowledge inside out. Or... how and why we became OSI-compliant.](sessions#a48)<br>James Governor | [[]Keynote: Open sourcing the analyst business – turning proprietary knowledge inside out. Or... how and why we became OSI-compliant.](sessions#a48)<br>James Governor | [[]Keynote: Open sourcing the analyst business – turning proprietary knowledge inside out. Or... how and why we became OSI-compliant.](sessions#a48)<br>James Governor |
+| 18:30 | [[]Lightning Talks](sessions#a31)<br>Rich Bowen | [[]Lightning Talks](sessions#a31)<br>Rich Bowen | [[]Lightning Talks](sessions#a31)<br>Rich Bowen | [[]Lightning Talks](sessions#a31)<br>Rich Bowen |
+
+## Friday, 27 March (ApacheCon Day 3)<a id="day27"></a>
+
+| Time | HTTP Server Administration<br>Matterhorn 1 | Builds and Clouds<br>Matterhorn 2 | Java Development<br>Matterhorn 3 | Geeks for Geeks<br>St Gallen |
+|---|---|---|---|---|
+| 09:00 | Security Topics in Apache HTTP Server 2.2 Configuration<br>William A. Rowe, Jr. | [[]AntUnit Your Functional Test](sessions#t168)<br>Jimmy Zhao | [[]Wicket in Action](sessions#t180)<br>Martijn Dashorst | [[]Becoming a Tomcat super user](sessions#t186)<br>Mark Thomas |
+| 10:00 | [[]Advanced Topics in Apache HTTP Server 2.2](sessions#t175)<br>Jim Jagielski | [[]Managing Your Repositories With Archiva](sessions#t169)<br>Maria Odea Ching | [[]Scripting your Java Application with BSF 3.0](sessions#t181)<br>Felix Meschberger | [[]High Availability != High cost](sessions#t187)<br>Norman Maurer |
+| 11:00 | Coffee Break | Coffee Break | Coffee Break | Coffee Break |
+| 11:30 | [[]Apache Pioneer's Panel - 10 years of The Apache Software Foundation](sessions#a33)<br>Danese Cooper | [[]Apache Pioneer's Panel - 10 years of The Apache Software Foundation](sessions#a33)<br>Danese Cooper | [[]Apache Pioneer's Panel - 10 years of The Apache Software Foundation](sessions#a33)<br>Danese Cooper | [[]Apache Pioneer's Panel - 10 years of The Apache Software Foundation](sessions#a33)<br>Danese Cooper |
+| 12:30 | Lunch Break | Lunch Break | Lunch Break | Lunch Break |
+| 13:00 | [[]Chew & Chat / The Apache Way](sessions#t246)<br>J Aaron Farr |  |  |  |
+| 13:30 | Lunch Break | Lunch Break | Lunch Break | Lunch Break |
+| 14:30 | [[]New in HTTP Server 2.4: Session support with mod_session](sessions#t176)<br>Graham Leggett | [[]Apache Continuum - Build, Test, and Release](sessions#t170)<br>Wendy Smoak | [[]What's new with Apache POI](sessions#t182)<br>Nick Burch | [[]Improving mod_proxy : Example of an "home made" balancer: Mod_cluster](sessions#t191)<br>Jean-Frederic Clere |
+| 15:30 | [[]On-the-fly Subversion replication](sessions#t177)<br>Norman Maurer | [[]Enterprise build and test in the cloud](sessions#t171)<br>Carlos Sanchez | [[]Apache DS 2.0 : What's new ?](sessions#t183)<br>Emmanuel lecharny | [[]Introduction to CouchDB](sessions#t276)<br>J. Chris Anderson |
+| 16:30 | [[]Deciphering mod_ssl: Using SSL with the Apache HTTP Server](sessions#t178)<br>Joe Orton | [[]Autoscaling Axis2 Web services on Amazon EC2](sessions#t172)<br>Afkham Azeez | [[]Shindig for Blogs and Wikis](sessions#t184)<br>Dave Johnson | [[]Deploying to the Edge with CouchDB](sessions#t253)<br>J. Chris Anderson |
+| 17:30 | [[]Closing Event & Raffle](sessions#a37)<br>Ross Gardler | [[]Closing Event & Raffle](sessions#a37)<br>Ross Gardler | [[]Closing Event & Raffle](sessions#a37)<br>Ross Gardler | [[]Closing Event & Raffle](sessions#a37)<br>Ross Gardler |
