@@ -346,13 +346,14 @@ events:
   - name: ApacheCon EU 2009
     nav:
     ref: apachecon-eu-2009
-    href: http://archive.apachecon.com/c/aceu2009/
+    href: /events/apachecon-eu-2009
     registrationHref:
     startDate: 2009-03-23
     endDate: 2009-03-27
     displayDate: March 23-27, 2009
     year: 2009
     location: Amsterdam, Netherlands
+    image: /images/events/event-card-apachecon-eu-2009.webp
   - name: Apache Meet Up Beijing 2008
     nav:
     ref: apachecon-cn-2008
