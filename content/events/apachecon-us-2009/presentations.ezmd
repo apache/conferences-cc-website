@@ -1,0 +1,18 @@
+title: Presentations
+template: page-event-default
+ref: apachecon-us-2009
+
+Slides and handouts that speakers provided to the conference, recovered from the Internet Archive copy of the original site and from the archived site files.
+
+| Session | Speaker | Slides |
+|---|---|---|
+| [[]Apache Solr Day](sessions#t375) | [[]Erik Hatcher](speakers#s32) | [[]SolrBootCamp.pdf](/slides/us-2008/SolrBootCamp.pdf) |
+| [[]Apache Solr: Out of the Box](sessions#t331) | [[]Chris Hostetter](speakers#s16) | [[]apache-solr-out-of-the-box.pdf](/slides/us-2008/apache-solr-out-of-the-box.pdf) |
+| [[]Empowering the social web with Apache Shindig](sessions#t281) | [[]Paul Lindner](speakers#s394) | [[]Apache_Shindig_US08.pdf](/slides/us-2008/Apache_Shindig_US08.pdf) |
+| [[]How 10 years of Apache has changed my life](sessions#t296) | [[]Ted Leung](speakers#s308) | [[]How_10_years_of_Apache_has_changed_my_life.pdf](/slides/us-2009/How_10_years_of_Apache_has_changed_my_life.pdf) |
+| [[]Introduction to Apache Hadoop](sessions#t222) | [[]Owen O'Malley](speakers#s45) | [[]Hadoop-Yahoo.pdf](/slides/us-2009/Hadoop-Yahoo.pdf) |
+| [[]Rapid JCR applications development with Sling](sessions#t284) | [[]Felix Meschberger](speakers#s57) | [[]sling-rad-apachecon-us-2008.pdf](/slides/us-2008/sling-rad-apachecon-us-2008.pdf) |
+| [[]SCA, Java EE, Spring and Web 2.0 Come Together - Service assembly with Apache Tuscany SCA](sessions#t312) | [[]Luciano Resende](speakers#s287) | [[]ApacheCon_2008_-_Building_Composite_Applications_with_SCA_and_Apache_Tuscany.pdf](/slides/us-2008/ApacheCon_2008_-_Building_Composite_Applications_with_SCA_and_Apache_Tuscany.pdf) |
+| [[]Securing your Tomcat installation](sessions#t319) | [[]Tim Funk](speakers#s396) | [[]2009-11-04-SecuringApacheTomcat.pdf](/slides/us-2009/2009-11-04-SecuringApacheTomcat.pdf) |
+
+Some sessions reused decks from ApacheCon US 2008; those links point at the US 2008 copies already on this site.
