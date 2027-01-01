@@ -1,0 +1,137 @@
+title: Schedule
+template: page-event-default
+ref: apachecon-us-2009
+
+The schedule as shown on the original site. Select a session title for its abstract and speaker. The five days are Monday and Tuesday (trainings, BarCamp and Hackathon), then Wednesday to Friday (conference tracks). Repeated keynotes and breaks are shown once.
+
+## Monday, 2 November 2009<a id="day02"></a>
+
+| Time | Session | Speaker | Track |
+|---|---|---|---|
+| 09:00-10:30, 10:45-12:15, 13:45-15:15, 15:30-17:00 | [[]Apache HTTP Server - Nuts to Bolts](sessions#t363) | [[]Jim Jagielski](speakers#s11) | Monday Trainings |
+| 09:00-10:30, 10:45-12:15 | [[]Media & Analyst Training](sessions#t371) | [[]Sally Khudairi](speakers#s49) | Monday Trainings |
+| 09:00-10:30, 10:45-12:15, 13:45-15:15, 15:30-17:00 | [[]Apache Solr Day](sessions#t375) | [[]Erik Hatcher](speakers#s32) | Monday Trainings |
+| 09:00-10:30, 10:45-12:15, 13:45-15:15, 15:30-17:00 | [[]Apache Maven, End-to-end](sessions#t379) | [[]Brett Porter](speakers#s25) | Monday Trainings |
+| 09:00-10:30, 10:45-12:15, 13:45-15:15, 15:30-17:00 | [[]Introductory Workshop on OSGi Development](sessions#t387) | [[]Noel Bergman](speakers#s72) | Monday Trainings |
+| 09:00-10:30, 10:45-12:15, 13:45-15:15, 15:30-17:00 | [[]Basic Apache Hadoop Training](sessions#t391) | [[]Aaron Kimball](speakers#s255) | Monday Trainings |
+| 09:00-10:30, 10:45-12:15, 13:45-15:15, 15:30-17:00 | [[]Lucene Boot Camp](sessions#t437) | [[]Grant Ingersoll](speakers#s8) | Monday Trainings |
+| 09:00-10:30, 10:45-12:15, 13:45-15:15, 15:30-17:00 | [[]Everything Tomcat - Administering, Tuning, Troubleshooting and Developing](sessions#t452) | [[]Filip Hanik](speakers#s310) | Monday Trainings |
+| 10:30-10:45 | Break |  | Monday Trainings |
+| 12:15-13:45 | Lunch |  | Monday Trainings |
+| 13:45-15:15, 15:30-17:00 | [[]Intermediate Media & Analyst Training](sessions#t373) | [[]Sally Khudairi](speakers#s49) | Monday Trainings |
+
+## Tuesday, 3 November 2009<a id="day03"></a>
+
+| Time | Session | Speaker | Track |
+|---|---|---|---|
+| 09:00-10:30, 10:45-12:15, 13:45-15:15, 15:30-17:00 | [[]Apache HTTP Server - Nuts to Bolts](sessions#t367) | [[]Jim Jagielski](speakers#s11) | Tuesday Trainings |
+| 09:00-10:30, 10:45-12:15 | [[]Web Application Security Boot Camp](sessions#t395) | [[]Christian Wenz](speakers#s314) | Tuesday Trainings |
+| 09:00-10:30, 10:45-12:15, 13:45-15:15, 15:30-17:00 | [[]Wicket Core Principles](sessions#t399) | [[]Jeremy Thomerson](speakers#s346) | Tuesday Trainings |
+| 09:00-10:30, 10:45-12:15, 13:45-15:15, 15:30-17:00 | [[]ActiveMQ & Camel Tutorial](sessions#t415) | [[]Rich Newcomb](speakers#s416) | Tuesday Trainings |
+| 09:00-10:30, 10:45-12:15, 13:45-15:15, 15:30-17:00 | [[]Hands-On Development of Portlets using JSR-286](sessions#t419) | [[]Noel Bergman](speakers#s72) | Tuesday Trainings |
+| 09:00-10:30, 10:45-12:15, 13:45-15:15, 15:30-17:00 | [[]Advanced Apache Hadoop Training](sessions#t423) | [[]Aaron Kimball](speakers#s255) | Tuesday Trainings |
+| 09:00-10:30, 10:45-12:15, 13:45-15:15, 15:30-17:00 | [[]Lucene Boot Camp](sessions#t441) | [[]Grant Ingersoll](speakers#s8) | Tuesday Trainings |
+| 09:00-10:30, 10:45-12:15, 13:45-15:15, 15:30-17:00 | [[]Everything Tomcat - Administering, Tuning, Troubleshooting and Developing](sessions#t445) | [[]Filip Hanik](speakers#s310) | Tuesday Trainings |
+| 10:30-10:45, 15:15-15:30 | Break |  | Tuesday Trainings |
+| 12:15-13:45 | Lunch |  | Tuesday Trainings |
+
+## Wednesday, 4 November 2009<a id="day04"></a>
+
+| Time | Session | Speaker | Track |
+|---|---|---|---|
+| 09:00-09:30 | Opening Plenary |  | Apache Tuscany & Apache Synapse |
+| 09:30-10:30 | [[]Pioneers' Panel](sessions#a67) | [[]Brian Behlendorf](speakers#s424) | Apache Tuscany & Apache Synapse |
+| 10:30-11:00, 15:30-16:00 | Break |  | Apache Tuscany & Apache Synapse |
+| 11:00-12:00 | [[]Panel: The Business of Open Source - Power, Prestige, and Propulsion](sessions#t287) | [[]Sally Khudairi](speakers#s49) | Apache Tuscany & Apache Synapse |
+| 11:00-12:00 | [[]Tomcat community overview](sessions#t318) | [[]Mladen Turk](speakers#s217) | Apache Tuscany & Apache Synapse |
+| 11:00-12:00 | [[]Tapestry 5: Java Power, Scripting Ease!](sessions#t277) | [[]Howard M. Lewis Ship](speakers#s283) | Apache Tuscany & Apache Synapse |
+| 11:00-11:30 | [[]Introduction to Apache Hadoop](sessions#t222) | [[]Owen O'Malley](speakers#s45) | Apache Tuscany & Apache Synapse |
+| 11:00-12:00 | [[]SCA, Java EE, Spring and Web 2.0 Come Together - Service assembly with Apache Tuscany SCA](sessions#t312) | [[]Luciano Resende](speakers#s287) | Apache Tuscany & Apache Synapse |
+| 11:30-12:00 | [[]2009 State of the Elephant](sessions#t337) | [[]Christophe Bisciglia](speakers#s296) | Apache Tuscany & Apache Synapse |
+| 12:00-13:30 | Lunch |  | Apache Tuscany & Apache Synapse |
+| 13:30-14:30 | [[]Apache License as a Business Model - Challenges and Opportunities](sessions#t291) | [[]Sanjiva Weerawarana](speakers#s223) | Apache Tuscany & Apache Synapse |
+| 13:30-14:30 | [[]Introduction to Apache Tomcat 7](sessions#t297) | [[]Mark Thomas](speakers#s64) | Apache Tuscany & Apache Synapse |
+| 13:30-14:30 | [[]An Introduction to Apache Velocity 1.6](sessions#t278) | [[]Henning Schmiedehausen](speakers#s24) | Apache Tuscany & Apache Synapse |
+| 13:30-14:30 | [[]Becoming a Pig Developer](sessions#t324) | [[]Alan Gates](speakers#s349) | Apache Tuscany & Apache Synapse |
+| 13:30-14:30 | [[]Distributed OSGi with SCA using Apache Tuscany](sessions#t316) | [[]Raymond Feng](speakers#s398) | Apache Tuscany & Apache Synapse |
+| 14:30-15:30 | [[]Building a Company on Distributed Computing with Apache Hadoop and Friends.](sessions#t431) | [[]Bradford Stephens](speakers#s320) | Apache Tuscany & Apache Synapse |
+| 14:30-15:30 | [[]Asynchronous servlet processing in Apache Tomcat 7.0](sessions#t298) | [[]Filip Hanik](speakers#s310) | Apache Tuscany & Apache Synapse |
+| 14:30-15:30 | [[]Introduction to Wicket](sessions#t279) | [[]Jeremy Thomerson](speakers#s346) | Apache Tuscany & Apache Synapse |
+| 14:30-15:30 | [[]Apache Hadoop in the Cloud](sessions#t323) | [[]Tom White](speakers#s51) | Apache Tuscany & Apache Synapse |
+| 14:30-15:30 | [[]Event Driven Architectures with Apache Synapse](sessions#t313) | [[]Supun Kamburugamuwa](speakers#s430) | Apache Tuscany & Apache Synapse |
+| 16:00-17:00 | [[]Open Source Business for Hackers](sessions#t290) | [[]Ross Turk](speakers#s420) | Apache Tuscany & Apache Synapse |
+| 16:00-17:00 | [[]Securing your Tomcat installation](sessions#t319) | [[]Tim Funk](speakers#s396) | Apache Tuscany & Apache Synapse |
+| 16:00-17:00 | [[]What's new in Roller 5.0](sessions#t280) | [[]Dave Johnson](speakers#s175) | Apache Tuscany & Apache Synapse |
+| 16:00-17:00 | [[]Practical HBase](sessions#t341) | [[]Michael Stack](speakers#s400) | Apache Tuscany & Apache Synapse |
+| 16:00-17:00 | [[]Integration made simple with the Synapse ESB](sessions#t314) | [[]Asankha C. Perera](speakers#s335) | Apache Tuscany & Apache Synapse |
+| 17:00-18:00 | [[]Apache in the Enterprise](sessions#t288) | [[]Debbie Moynihan](speakers#s353) | Apache Tuscany & Apache Synapse |
+| 17:00-18:00 | [[]mod_jk / mod_proxy and others](sessions#t320) | [[]Jean-Frederic Clere](speakers#s133) | Apache Tuscany & Apache Synapse |
+| 17:00-18:00 | [[]Empowering the social web with Apache Shindig](sessions#t281) | [[]Paul Lindner](speakers#s394) | Apache Tuscany & Apache Synapse |
+| 17:00-18:00 | [[]Apache Hive: SQL and Data warehousing on Apache Hadoop](sessions#t322) | [[]Ashish Thusoo](speakers#s364) | Apache Tuscany & Apache Synapse |
+| 17:00-18:00 | [[]Apache Stonehenge and Qpid - Interoperability through Community](sessions#t468) | [[]Kent Brown](speakers#s419) | Apache Tuscany & Apache Synapse |
+
+## Thursday, 5 November 2009<a id="day05"></a>
+
+| Time | Session | Speaker | Track |
+|---|---|---|---|
+| 09:00-10:00 | [[]Making Sense of Open Source Licenses](sessions#t292) | [[]J Aaron Farr](speakers#s55) | Apache Web Services |
+| 09:00-10:00 | [[]Munging URLs with mod_rewrite](sessions#t301) | [[]Rich Bowen](speakers#s12) | Apache Web Services |
+| 09:00-10:00 | [[]Content Driven Portals with Jetspeed and Jackrabbit](sessions#t282) | [[]David S Taylor](speakers#s185) | Apache Web Services |
+| 09:00-10:00 | [[]Introduction to the Apache Lucene Ecosystem](sessions#t428) | [[]Grant Ingersoll](speakers#s8) | Apache Web Services |
+| 09:00-10:00 | [[]Apache Web Services Flyover \(A Bird's Eye View\)](sessions#t327) | [[]Glen Daniels](speakers#s395) | Apache Web Services |
+| 10:00-11:00 | [[]Life in Open Source communities](sessions#t293) | [[]Bertrand Delacretaz](speakers#s26) | Apache Web Services |
+| 10:00-11:00 | [[]Hardening Enterprise Apache Installations Against Attacks](sessions#t302) | [[]Sander Temme](speakers#s35) | Apache Web Services |
+| 10:00-11:00 | [[]JCR in Action - Content-based Applications with Jackrabbit](sessions#t283) | [[]Carsten Ziegeler](speakers#s78) | Apache Web Services |
+| 10:00-11:00 | [[]Apache Lucene Basics and New Features](sessions#t461) | [[]Michael Busch](speakers#s44) | Apache Web Services |
+| 10:00-11:00 | [[]The Axis2 Landscape](sessions#t325) | [[]Eran Chinthaka](speakers#s326) | Apache Web Services |
+| 11:00-11:30, 16:00-16:30 | Break |  | Apache Web Services |
+| 11:30-12:30 | [[]Standing Out in the Crowd](sessions#a66) | [[]Kirrily Robert](speakers#s421) | Apache Web Services |
+| 12:30-14:00 | Lunch |  | Apache Web Services |
+| 14:00-15:00 | [[]How 10 years of Apache has changed my life](sessions#t296) | [[]Ted Leung](speakers#s308) | Apache Web Services |
+| 14:00-16:00 | [[]Scalable Internet Architectures](sessions#t305) | [[]Theo Schlossnagle](speakers#s53) | Apache Web Services |
+| 14:00-15:00 | [[]Rapid JCR applications development with Sling](sessions#t284) | [[]Felix Meschberger](speakers#s57) | Apache Web Services |
+| 14:00-15:00 | [[]Apache Solr: Out of the Box](sessions#t331) | [[]Chris Hostetter](speakers#s16) | Apache Web Services |
+| 14:00-15:00 | [[]Web Services in the Real World](sessions#t328) | [[]Afkham Azeez](speakers#s214) | Apache Web Services |
+| 15:00-16:00 | [[]Teaching and Learning About Open Development](sessions#t295) | [[]Ross Gardler](speakers#s250) | Apache Web Services |
+| 15:00-16:00 | [[]CouchDB from 10,000 feet](sessions#t285) | [[]J. Chris Anderson](speakers#s171) | Apache Web Services |
+| 15:00-16:00 | [[]Introduction to Apache Nutch](sessions#t427) | [[]Andrzej Bialecki](speakers#s402) | Apache Web Services |
+| 15:00-16:00 | [[]Axis2 Quickstart](sessions#t326) | [[]Deepal Jayasinghe](speakers#s303) | Apache Web Services |
+| 16:30-17:30 | [[]Great Code comes from Great Community: Meritocracy in Action](sessions#t294) | [[]Chris J. Davis](speakers#s14) | Apache Web Services |
+| 16:30-17:30 | [[]Recent Developments in SSL and Browsers](sessions#t330) | [[]Rick Andrews](speakers#s370) | Apache Web Services |
+| 16:30-17:30 | [[]Apache POI recipes](sessions#t286) | [[]Paolo Mottadelli](speakers#s31) | Apache Web Services |
+| 16:30-17:30 | [[]Apache Lucene and Apache Solr Performance Tuning](sessions#t430) | [[]Mark Miller](speakers#s218) | Apache Web Services |
+| 16:30-17:30 | [[]Securing Web Services with Apache WS](sessions#t329) | [[]Nandana Mihindukulasooriya](speakers#s107) | Apache Web Services |
+
+## Friday, 6 November 2009<a id="day06"></a>
+
+| Time | Session | Speaker | Track |
+|---|---|---|---|
+| 09:00-10:00 | [[]Getting Started with Apache OFBiz in 5 Easy Steps](sessions#t463) | [[]Ruth Hoffman](speakers#s414) | Apache Felix - OSGi |
+| 09:00-10:00 | [[]Welcome to the Future!](sessions#t336) | [[]William A. Rowe Jr.](speakers#s38) | Apache Felix - OSGi |
+| 09:00-10:00 | [[]ApacheDS: what's in the box?](sessions#t299) | [[]Emmanuel Lecharny](speakers#s179) | Apache Felix - OSGi |
+| 09:00-10:00 | [[]Implementing an Information Retrieval Framework for an Organizational Repository](sessions#t332) | [[]Sithu D Sudarsan](speakers#s276) | Apache Felix - OSGi |
+| 09:00-10:00 | [[]Embrace OSGi - A Developer's Quickstart](sessions#t307) | [[]Carsten Ziegeler](speakers#s78) | Apache Felix - OSGi |
+| 10:00-11:00 | [[]Collaboration on Requirements and Designs for Apache OFBiz](sessions#t464) | [[]David E Jones](speakers#s362) | Apache Felix - OSGi |
+| 10:00-11:00 | [[]Deciphering mod_ssl: Using SSL with the Apache HTTP Server](sessions#t321) | [[]Joe Orton](speakers#s178) | Apache Felix - OSGi |
+| 10:00-11:00 | [[]The OpenLDAP/Apache Directory Project Alliance](sessions#t300) | [[]Alex Karasulu](speakers#s371) | Apache Felix - OSGi |
+| 10:00-11:00 | [[]Apache Mahout - Going from raw data to information](sessions#t333) | [[]Isabel Drost](speakers#s288) | Apache Felix - OSGi |
+| 10:00-11:00 | [[]Apache Felix iPOJO - OSGi Made Simple](sessions#t308) | [[]Karl Pauls](speakers#s337) | Apache Felix - OSGi |
+| 11:00-11:15 | Break |  | Apache Felix - OSGi |
+| 11:15-12:15 | [[]Selling Open Source E-commerce and ERP](sessions#t467) | [[]Mike Bates](speakers#s76) | Apache Felix - OSGi |
+| 11:15-12:15 | [[]mod_lua in Apache 2.4](sessions#t306) | [[]Brian McCallister](speakers#s56) | Apache Felix - OSGi |
+| 11:15-12:15 | [[]Apache Geronimo 2.2](sessions#t338) | [[]David Jencks](speakers#s196) | Apache Felix - OSGi |
+| 11:15-12:15 | [[]MIME Magic with Apache Tika](sessions#t334) | [[]Jukka Zitting](speakers#s289) | Apache Felix - OSGi |
+| 11:15-12:15 | [[]Tuscany: Applying OSGi modularity after the fact](sessions#t309) | [[]Luciano Resende](speakers#s287) | Apache Felix - OSGi |
+| 12:15-13:15 | [[]How Open Source Developers Can \(Still!\) Save The World](sessions#a72) | [[]Brian Behlendorf](speakers#s424) | Apache Felix - OSGi |
+| 13:15-14:00 | Lunch |  | Apache Felix - OSGi |
+| 14:00-15:00 | [[]Functional Testing Apache OFBiz Applications with Selenium XML](sessions#t465) | [[]Brett Palmer](speakers#s91) | Apache Felix - OSGi |
+| 14:00-15:00 | [[]Writing modules for Apache httpd](sessions#t344) | [[]Jim Jagielski](speakers#s11) | Apache Felix - OSGi |
+| 14:00-15:00 | [[]OSGi Blueprint Container Specification and Geronimo](sessions#t345) | [[]Jarek Gawor](speakers#s399) | Apache Felix - OSGi |
+| 14:00-15:00 | [[]Building Intelligent Search Applications with the Lucene Ecosystem](sessions#t335) | [[]Ted Dunning](speakers#s403) | Apache Felix - OSGi |
+| 14:00-15:00 | [[]Dynamic Deployment with Apache Felix](sessions#t311) | [[]Marcel Offermans](speakers#s167) | Apache Felix - OSGi |
+| 15:00-16:00 | [[]Roundtable Discussion: Usability, Content Management, Current Areas of Apache OFBiz Activity](sessions#t466) | [[]David E Jones](speakers#s362) | Apache Felix - OSGi |
+| 15:00-16:00 | [[]Testing Apache Modules with Python and Ctypes](sessions#t304) | [[]Markus Litz](speakers#s162) | Apache Felix - OSGi |
+| 15:00-16:00 | [[]Apache Geronimo 3.0: OSGi and Java EE6](sessions#t346) | [[]David Jencks](speakers#s196) | Apache Felix - OSGi |
+| 15:00-16:00 | [[]Realtime Search](sessions#t462) | [[]Jason Rutherglen](speakers#s406) | Apache Felix - OSGi |
+| 15:00-16:00 | [[]OSGi and SOA](sessions#t310) | [[]Afkham Azeez](speakers#s214) | Apache Felix - OSGi |
+| 16:00-17:30 | Break & Closing Plenary |  | Apache Felix - OSGi |

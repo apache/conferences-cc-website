@@ -1,0 +1,33 @@
+title: MeetUps
+template: page-event-default
+ref: apachecon-us-2009
+
+### Join us Monday, Tuesday, and Thursday evenings for FREE [[]MeetUps!](http://wiki.apache.org/apachecon/ApacheMeetupsUs09)
+
+![[]sponsors](/images/events/apachecon-us-2009/att-338-MeetUp_sponsor_group.gif)
+
+Sponsored by: [[]Cloudera](http://www.cloudera.com/), [[]Day,](https://web.archive.org/web/20091105114030/http://www.day.com/day/en.html) [[]Facebook](http://www.facebook.com/), [[]LinkedIn](http://www.linkedin.com/), [[]Lucid Imagination](http://www.lucidimagination.com/), [[]Mark Logic](https://web.archive.org/web/20091104010728/http://www.marklogic.com/) and [[]OSS Watch](http://www.oss-watch.ac.uk)
+
+Meetups give projects the chance to organize their own events, and talk about what they're interested in. MeetUps cover everything from developers attacking a bug list, to user stories and sample applications, to introductory nights to introduce new users to a project.
+
+Meetups start at 8pm on Monday, Tuesday and Thursday nights. Currently planned Meetups include:
+
+**Monday**
+
+- [[]NoSQL](https://web.archive.org/web/20091025094158/http://www.nosqloakland.org/)
+- [[]Tomcat](http://wiki.apache.org/tomcat/TomcatAtApacheConUs2009)
+
+**Tuesday**
+
+- [[]Lucene](https://web.archive.org/web/20091019041755/http://wiki.apache.org/lucene-java/LuceneAtApacheConUs2009)
+- [[]OSGi/Felix](http://wiki.apache.org/apachecon/FelixMeetup)
+- Traffic Server Podling
+- Qpid
+- Maven
+
+**Thursday**
+
+- Content Technologies
+- [[]Shindig/SocialSite/Wookie](http://wiki.apache.org/apachecon/SocialAndWidgetsMeetup)
+- Hadoop
+- Subversion

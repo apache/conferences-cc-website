@@ -1,0 +1,741 @@
+title: Sessions and Trainings
+template: page-event-default
+ref: apachecon-us-2009
+
+Sessions, trainings and keynotes as published on the original site. Select a speaker name for the bio.
+
+## Monday, 2 November 2009
+
+### Apache HTTP Server - Nuts to Bolts<a id="t363"></a><a id="t364"></a><a id="t365"></a><a id="t369"></a><a id="t366"></a><a id="t367"></a><a id="t368"></a><a id="t370"></a>
+
+- **Speaker:** [[]Jim Jagielski](speakers#s11)
+- **When:** Mon, 02 November 2009 09:00; Mon, 02 November 2009 11:00; Mon, 02 November 2009 14:00; Mon, 02 November 2009 15:30; Tue, 03 November 2009 09:00; Tue, 03 November 2009 10:45; Tue, 03 November 2009 14:00; Tue, 03 November 2009 15:30
+- **Tags:** httpd
+
+Similar to the training at AC US 08 in New Orleans, this training provides a Nuts to Bolts Guide to Apache HTTP Server 2.2. This includes the basic design and architecture of the server, an overview of the API, deep dives into various useful modules. It also looks at some of the deficiencies of the current design and what is on the horizon for 2.4/3.0.
+
+### Media & Analyst Training<a id="t371"></a><a id="t372"></a>
+
+- **Speaker:** [[]Sally Khudairi](speakers#s49)
+- **When:** Mon, 02 November 2009 09:00; Mon, 02 November 2009 10:45
+- **Tags:** prc/community
+
+Prepare yourself for a variety of media opportunities with communication skills that resonate with editors and analysts and help generate positive coverage. Learn how to craft, control, and bridge messages and gain confidence during the interviewing process. Present your position clearly and become more persuasive to effectively target editors and influence the analyst community. Hone your presentation techniques -- from public speaking to analyst briefings -- through group coaching, individual interviews, and breakout practice sessions. Takeaways include identifying common mistakes and tips on how to avoid them, press do's and don'ts, analyst relationship management, developing thought campaigns, positioning previews and launch tactics, and more. A must-attend for those interested in promoting their Open Source project and becoming a resource for the media community at large.
+
+### Apache Solr Day<a id="t375"></a><a id="t376"></a><a id="t377"></a><a id="t378"></a>
+
+- **Speaker:** [[]Erik Hatcher](speakers#s32)
+- **When:** Mon, 02 November 2009 09:00; Mon, 02 November 2009 10:45; Mon, 02 November 2009 13:45; Mon, 02 November 2009 15:30
+- **Slides:** [[]SolrBootCamp.pdf](/slides/us-2008/SolrBootCamp.pdf)
+
+Apache Solr has emerged as THE way to add search services to applications written in any language. Apache Lucene powers Solr's lightweight HTTP web services. This all-day tutorial will begin with a Solr overview, and moves through installation and configuration. The bulk of session will be spent diving into integrating Solr with various technologies. Solr features caching, replication support for load balancing, faceting, highlighting, more-like-this, simple HTTP protocol supporting XML, JSON, and other formats. Erik will also discuss his Solr experiences on the applications he has built with it.
+
+### Apache Maven, End-to-end<a id="t379"></a><a id="t382"></a><a id="t380"></a><a id="t381"></a>
+
+- **Speaker:** [[]Brett Porter](speakers#s25)
+- **When:** Mon, 02 November 2009 09:00; Mon, 02 November 2009 10:45; Mon, 02 November 2009 13:45; Mon, 02 November 2009 16:00
+- **Tags:** Maven
+
+This training session will walk through the lifecycle of developing a typical Java application from creation to deployment, and show how to use Apache Maven most effectively to manage the build and development process. In addition to the fundamental building blocks of the project, the session will cover testing, day-to-day development in the IDE, application of Maven best practices, effective dependency management, establishing a release process, using profiles effectively, setting up documentation, tracking development reports and practices. Effective use of continuous integration (illustrated with Apache Continuum) and repository management (using Apache Archiva) as a part of development infrastructure for team and enterprise environments will be demonstrated. This course will be suitable both for those that are looking to get the most out of their existing Maven projects, and those that are looking to use Maven for the first time. Time is reserved for addressing specific situations that attendees have encountered in existing projects.
+
+### Basic Apache Hadoop Training<a id="t391"></a><a id="t392"></a><a id="t393"></a><a id="t394"></a>
+
+- **Speaker:** [[]Aaron Kimball](speakers#s255)
+- **When:** Mon, 02 November 2009 09:00; Mon, 02 November 2009 10:45; Mon, 02 November 2009 13:45; Mon, 02 November 2009 15:30
+
+This basic training session, designed for programmers and data analysts who have never worked with Apache Hadoop before, will help you to figure out the answers to the following questions: * What must our organization do differently to effectively use large-scale data? * What tools help us analyze large-scale data and extract meaningful results, and how do we use them? * How can I become more proficient with these tools? Hear Aaron talk about this tutorial on [[]FeatherCast](https://web.archive.org/web/20090929025423/http://feathercast.org/?p=82)!
+
+### Lucene Boot Camp<a id="t437"></a><a id="t438"></a><a id="t439"></a><a id="t440"></a><a id="t441"></a><a id="t442"></a><a id="t443"></a><a id="t444"></a>
+
+- **Speaker:** [[]Grant Ingersoll](speakers#s8)
+- **When:** Mon, 02 November 2009 09:00; Mon, 02 November 2009 10:45; Mon, 02 November 2009 13:45; Mon, 02 November 2009 15:30; Tue, 03 November 2009 09:00; Tue, 03 November 2009 10:45; Tue, 03 November 2009 13:45; Tue, 03 November 2009 15:30
+- **Slides:** not preserved in the archive
+
+Apache Lucene is a high-performance, cross-platform search API, in production use in a large number of applications. This tutorial will be an in-depth, hands-on class targeted at developers who want to integrate Lucene Java into their applications. The two day tutorial will cover the key concepts behind Lucene, along with code examples, documentation and resources. Concepts covered include: Lucene setup; indexing content, indexing customization; searching, including how to use the many Lucene Query APIs to achieve better search results. Additionally, we will cover advanced topics like Lucene performance and threading issues, Span Queries, filters, term vectors, and sorting. These topics can help solve most common problems in search applications. The class will gain hands-on experience with Lucene and leave with the know-how to build a Lucene-based application. Concepts learned can also be applied to Solr. No prior Lucene knowledge is required, but participants must be able to code in the Java programming language, and come prepared to code. Students are encouraged to bring their own content to index/search. Please refer to the Lucene Boot Camp website (http://www.lucenebootcamp.com) for more information on the class.
+
+### Everything Tomcat - Administering, Tuning, Troubleshooting and Developing<a id="t445"></a><a id="t452"></a><a id="t451"></a><a id="t450"></a><a id="t449"></a><a id="t446"></a><a id="t447"></a><a id="t448"></a>
+
+- **Speaker:** [[]Filip Hanik](speakers#s310)
+- **When:** Mon, 02 November 2009 09:00; Mon, 02 November 2009 10:45; Mon, 02 November 2009 13:45; Mon, 02 November 2009 15:30; Tue, 03 November 2009 09:00; Tue, 03 November 2009 10:45; Tue, 03 November 2009 13:45; Tue, 03 November 2009 15:30
+
+The fastest way for you to learn everything you need to know about Tomcat. If you are an administrator, developer, release engineer, or perhaps a bit of all, then this training is for you. Whether you are an expert or a beginner, you are guaranteed to learn something new in this class. The curriculum spans from basic Tomcat configuration to advanced tuning of both Tomcat and the JVM. We'll go over several different deployment methodologies, with and without web server connectors, load balanced or not, and how to maximize the performance of Tomcat in your infrastructure. You'll learn how to troubleshoot Tomcat, how to classify different types of error messages and how to correctly reconfigure your server based on the actual error. Towards the end we will take a deep dive into the core of Tomcat, learning both architecture and code, and how to write your own Tomcat components.
+
+### Introductory Workshop on OSGi Development<a id="t387"></a><a id="t388"></a><a id="t389"></a><a id="t390"></a>
+
+- **Speaker:** [[]Noel Bergman](speakers#s72)
+- **When:** Mon, 02 November 2009 09:00; Mon, 02 November 2009 10:45; Mon, 02 November 2009 13:45; Mon, 02 November 2009 15:30
+
+*The session page and abstract were not preserved in the archive. Title, speaker and time are from the schedule.*
+
+### Intermediate Media & Analyst Training<a id="t373"></a><a id="t374"></a>
+
+- **Speaker:** [[]Sally Khudairi](speakers#s49)
+- **When:** Mon, 02 November 2009 13:45; Mon, 02 November 2009 15:30
+
+*The session page and abstract were not preserved in the archive. Title, speaker and time are from the schedule.*
+
+## Tuesday, 3 November 2009
+
+### Web Application Security Boot Camp<a id="t395"></a><a id="t396"></a>
+
+- **Speaker:** [[]Christian Wenz](speakers#s314)
+- **When:** Tue, 03 November 2009 09:00; Tue, 03 November 2009 10:45
+- **Tags:** asf/dev
+
+According to a recent study, 9 out of 10 web sites have security vulnerabilities. Try to be website #10 and come to this half-day tutorial which covers common and not-so-common (but still dangerous) security vulnerabilities, how they are exploited today, and which countermeasures are feasible. Topics covered include XSS (Cross-site scripting), CSRF (Cross-site request forgery), SQL injection, attacks on Ajax-y websites, protection against automated HTTP requests, and more. You will also hear war stories from real-world security audits, and get an overview of suitable development processes and testing tools.
+
+### Wicket Core Principles<a id="t399"></a><a id="t402"></a>
+
+- **Speaker:** [[]Jeremy Thomerson](speakers#s346)
+- **When:** Tue, 03 November 2009 09:00; Tue, 03 November 2009 15:30
+
+You go to classes because you want to learn something, and leave with a new skill. Even in a one-day class, you will have coded a working application and been introduced to the fundamentals of developing applications with Wicket. The class will consist of fast-moving explanations of core design principles, Wicket components, and "The Wicket Way", and each section will be followed by a coding practice where you can put into use what you just learned. We will focus on laying a foundation: how to use Wicket, create pages, organize your application, and create a Wicket application. We will cover the fundamentals of Wicket, from handling data / working with objects and models, through standard components provided by the framework, to effective code reuse strategies
+
+### ActiveMQ & Camel Tutorial<a id="t415"></a><a id="t418"></a>
+
+- **Speaker:** [[]Rich Newcomb](speakers#s416)
+- **When:** Tue, 03 November 2009 09:00; Tue, 03 November 2009 15:30
+
+This one day tutorial will start with an overview of ActiveMQ and Camel. It will walk through the architecture of these projects and then delve into hands-on exercises. This course will provide you with the knowledge you need to configure and run ActiveMQ and Camel for your messaging and integration needs.
+
+### Hands-On Development of Portlets using JSR-286<a id="t419"></a><a id="t420"></a><a id="t421"></a><a id="t422"></a>
+
+- **Speaker:** [[]Noel Bergman](speakers#s72)
+- **When:** Tue, 03 November 2009 09:00; Tue, 03 November 2009 11:00; Tue, 03 November 2009 14:00; Tue, 03 November 2009 16:00
+- **Tags:** Portals
+
+Just as SOA and OSGi applications are assembled from components, many enterprises find that they are also building Web UIs using a component model that provides maximum flexibility to dynamic assemble and tweak the UI during normal runtime operations.
+Built from the on-screen assembly of Portlet components, Portals provide for the standardized delivery of aggregated, personalized, content. JSR-286, the successor to JSR-168, is the standard Portlet API for Java developers.
+This hands-on workshop assumes that you are a Java programmer with no experience in developing or using Portlets, and will introduce you to core ideas using both lectures and hands-on labs. You will develop, package, deploy and run Portlet-based applications using the Portlet API, including new features in JSR-286, such as Events, Resource Serving, Portlet Filters, etc. Even if you will later develop Portlet applications using frameworks such as JSF or Wicket, the concepts and techniques that you learn here will be invaluable.
+Note: This will be an interactive training. Attendees should be prepared to develop Portlet code throughout the course of the workshop. A VMware VM will be provided, hosting a development environment and sample code. Java, Intermediate, Developer
+
+### Advanced Hadoop Training<a id="t423"></a>
+
+- **Speaker:** [[]Aaron Kimball](speakers#s255)
+- **When:** Tue, 03 November 2009 09:00
+- **Tags:** hadoop
+
+Designed for users already familiar with Hadoop, and building on the basic training session offered on Monday, this advanced training session will answer the following questions: * How can we reorient our data generation and collection processes to enable more powerful analysis later? * What's different about high-scalability algorithms for large data analysis, and how are they employed? * How do I write custom logic to extend Hadoop to deal with data from diverse sources?
+A detailed agenda follows in the "additional comments" section.
+Aaron Kimball will deliver this session.
+
+### Advanced Apache Hadoop Training<a id="t425"></a><a id="t426"></a><a id="t424"></a>
+
+- **Speaker:** [[]Aaron Kimball](speakers#s255)
+- **When:** Tue, 03 November 2009 10:45; Tue, 03 November 2009 13:45; Tue, 03 November 2009 15:30
+
+Designed for users already familiar with Apache Hadoop, and building on the basic training session offered on Monday, this advanced training session will help you to figure out the answers to the following questions: * How can we reorient our data generation and collection processes to enable more powerful analysis later? * What's different about high-scalability algorithms for large data analysis, and how are they employed? * How do I write custom logic to extend Hadoop to deal with data from diverse sources? Hear Aaron talk about this tutorial on [[]FeatherCast](https://web.archive.org/web/20090929025423/http://feathercast.org/?p=82)!
+
+### Wicket Core Principles - Full Day Training<a id="t400"></a><a id="t401"></a>
+
+- **Speaker:** [[]Jeremy Thomerson](speakers#s346)
+- **When:** Tue, 03 November 2009 11:00; Tue, 03 November 2009 14:00
+- **Tags:** wicket
+
+You go to classes because you want to learn something, and leave with a new skill. Even in a one-day class, you will have coded a working application and been introduced to the fundamentals of developing applications with Wicket. The class will consist of fast-moving explanations of core design principles, Wicket components, and "The Wicket Way", and each section will be followed by a coding practice where you can put into use what you just learned. We will focus on laying a foundation - how to use Wicket, create pages, organize your application, and create a Wicket application. We will cover the following: - The fundamentals of Wicket - Handling data / working with objects and models - Standard components provided by framework - Containers / Application / Session / Page - Effective code reuse strategies
+
+### ActiveMQ & Camel Tutorial<a id="t416"></a><a id="t417"></a>
+
+- **Speaker:** [[]Rob Davies](speakers#s356)
+- **When:** Tue, 03 November 2009 11:00; Tue, 03 November 2009 14:00
+- **Tags:** couchdb
+
+This one day tutorial will start with an overview of ActiveMQ and Camel. It will walk through the architecture of these projects and then delve into hands-on exercises. This course will provide you with the knowledge you need to configure and run ActiveMQ and Camel for your messaging and integration needs.
+
+## Wednesday, 4 November 2009
+
+### Panel: The Business of Open Source - Power, Prestige, and Propulsion<a id="t287"></a>
+
+- **Speaker:** [[]Sally Khudairi](speakers#s49)
+- **When:** Wed, 04 November 2009 11:00
+
+The ApacheCon Business Track has expanded over the past eight conferences, addressing an array of key business, marketing and legal/licensing issues in Open Source. Our panel of influencers --Hewlett-Packard's Scott Lamons, Progress Software's Debbie Moynihan, Microsoft's Sandy Gupta, and RedMonk's Michael Coté-- will answer your questions on The Business of Open Source, that includes customer requirements, application opportunities, deployment challenges, best practices, product development, standards compliance, business model disruptors, and more. Moderator [[]Sally Khudairi](speakers#s49) will create a lively, interactive dialogue by inviting comments from the audience throughout the 50-minute session.
+
+About the Panelists:
+
+- [[]Debbie Moynihan](speakers#s353), director of Progress Software's FUSE Community.
+
+- [[]Michael Coté](http://www.redmonk.com/cote/) analyzes myriad technologies at Open Source-focused analyst firm RedMonk.
+
+- Scott Lamons is responsible for running HP's Open Source review process and working with partners, such as Apache, in the Open Source Community. A big part of his role includes working with various product teams from across HP, from small home media servers to the largest enterprise applications. He also serves as the main focal point and champion for HP's sponsorship of the ASF and Apachecon and continues to encourage HP teams to get involved and contribute to the Apache community.
+
+- Sandy Gupta is the Director of the Platform Strategy Team in Microsoft's Server and Tools organization, where he leads strategic initiatives for the Server platform. Sandy's primary focus is to drive Mission Critical workloads on Windows Server and also enable key Open Source software like Java, AMQP, Linux/Unix virtualized guests, and others on the Windows Server and Virtualization platform by working together with Microsoft development teams, strategic partners and open source communities. Prior to joining Microsoft in 2008, Sandy spent more than 16 years in the Unix industry, starting his career as developer for Unix kernel and device drivers at ICL. Subsequently Sandy worked as a senior executive at other Unix companies, where he drove their technology architectures and product roadmaps. Sandy holds a Bachelor Degree of Computer Engineering from the University of Delhi and is an alumni of Kellogg School of Management.
+
+About the Panelists:
+
+- [[]Debbie Moynihan](speakers#s353), director of Progress Software's FUSE Community.
+
+- [[]Michael Coté](http://www.redmonk.com/cote/) analyzes myriad technologies at Open Source-focused analyst firm RedMonk.
+
+- Scott Lamons is responsible for running HP's Open Source review process and working with partners, such as Apache, in the Open Source Community. A big part of his role includes working with various product teams from across HP, from small home media servers to the largest enterprise applications. He also serves as the main focal point and champion for HP's sponsorship of the ASF and Apachecon and continues to encourage HP teams to get involved and contribute to the Apache community.
+
+- Sandy Gupta is the Director of the Platform Strategy Team in Microsoft's Server and Tools organization, where he leads strategic initiatives for the Server platform. Sandy's primary focus is to drive Mission Critical workloads on Windows Server and also enable key Open Source software like Java, AMQP, Linux/Unix virtualized guests, and others on the Windows Server and Virtualization platform by working together with Microsoft development teams, strategic partners and open source communities. Prior to joining Microsoft in 2008, Sandy spent more than 16 years in the Unix industry, starting his career as developer for Unix kernel and device drivers at ICL. Subsequently Sandy worked as a senior executive at other Unix companies, where he drove their technology architectures and product roadmaps. Sandy holds a Bachelor Degree of Computer Engineering from the University of Delhi and is an alumni of Kellogg School of Management.
+
+### Tomcat community overview<a id="t318"></a>
+
+- **Speaker:** [[]Mladen Turk](speakers#s217)
+- **When:** Wed, 04 November 2009 11:00
+- **Tags:**
+
+The presentation gives current overview of the Apache Tomcat Project and directions it is heading. It explains how we work as a community of developers and how we interact with our community of users. It gives brief overview of each technology Apache Tomcat Project is developing and maintaining - Tomcat versions - Connectors - Security - Bugzilla - Development
+
+### Tapestry 5: Java Power, Scripting Ease!<a id="t277"></a>
+
+- **Speaker:** [[]Howard M. Lewis Ship](speakers#s283)
+- **When:** Wed, 04 November 2009 11:00
+- **Tags:**
+
+The Apache Tapestry web framework has been making a name for itself in terms of innovative features and ease of use. In this session, we'll introduce the goals of the Tapestry framework: Simplicity, Consistency, Efficiency and Feedback. We'll discuss the challenges of building modern, Web 2.0 applications and the two main approaches: action-oriented and component-oriented. We'll show the advantages of the component-oriented approach, especially as implemented in Tapestry. Tapestry includes many developer productivity features, including live class reloading and convention over configuration: we'll show how these result in minute amounts of code to accomplish big goals, and how Tapestry brings scripting language productivity within reach of Java developers without sacrificing any of Java's inherent speed and power.
+
+### Introduction to Apache Hadoop<a id="t222"></a>
+
+- **Speaker:** [[]Owen O'Malley](speakers#s45)
+- **When:** Wed, 04 November 2009 11:00
+- **Slides:** [[]Hadoop-Yahoo.pdf](/slides/us-2009/Hadoop-Yahoo.pdf)
+
+Apache Hadoop provides a framework for running applications that process large amounts of data (hundreds of terabytes), on large clusters (thousands of computers), of commodity hardware. The Hadoop framework transparently provides both reliability and data motion to applications. Hadoop implements MapReduce, and provides a distributed file system similar to GFS. This presentation looks at the motivation and approach for Hadoop, an overview of the components and architecture, and an overview of the tools built on top of Hadoop, such as Apache Pig and Apache Hive.
+
+### SCA, Java EE, Spring and Web 2.0 Come Together - Service assembly with Apache Tuscany SCA<a id="t312"></a>
+
+- **Speaker:** [[]Luciano Resende](speakers#s287)
+- **When:** Wed, 04 November 2009 11:00
+- **Slides:** [[]ApacheCon_2008_-_Building_Composite_Applications_with_SCA_and_Apache_Tuscany.pdf](/slides/us-2008/ApacheCon_2008_-_Building_Composite_Applications_with_SCA_and_Apache_Tuscany.pdf)
+
+Apache Tuscany provides an easy-to-use, open source, services infrastructure for building, assembling, deploying and running SOA solutions based on the Service Component Architecture (SCA) specifications from OASIS. The Apache Tuscany project goes beyond the SCA specification and is an environment for innovative ideas around SOA. For example, it extends SCA to work with Web 2.0 and OSGI. Apache Tuscany is integrated with other Apache technologies such as Apache Tomcat, Apache Axis2, Apache Geronimo, Apache BSF, Apache Ode, Apache XMLBeans and Apache Abder.a This talk will provide a short overview of SCA and the Apache Tuscany project, and will mainly focus on an enterprise integration example to demonstrate how to take advantage of SCA and Tuscany to describe, assemble and deploy an end-to-end SOA solution. The talk is directed at those who are building distributed solutions from connected services, and who want to understand how SCA can help. The presenters will use their experience of working with the Apache Tuscany project and its users to illustrate partitioning of the application into components and services, exploitation of a variety technologies to implement components including Java EE, Spring and Web2.0, and use of different communication technologies. They will also look at configuration of policy to control consistent quality of service across the distributed application, as well as deployment to distributed runtimes with varying capabilities.
+
+### 2009 State of the Elephant<a id="t337"></a>
+
+- **Speaker:** [[]Christophe Bisciglia](speakers#s296)
+- **When:** Wed, 04 November 2009 11:30
+- **Tags:**
+
+Speakers: Christophe Bisciglia and Tom White In this talk, we will look at how the Hadoop community has grown and changed over the past year. Ever wonder how many clusters there are out there? How big are they on average? How much data are they processing? Where does your cluster fit in the mix, and what can you learn from others? We'll share some aggregate data we have gathered over the year, and walk through a few interesting case studies based on companies that have made a big difference in their business/operations with Hadoop. We'll also provide a summary of the last year's development, and outline what users (and developers) can expect to see in 2010.
+
+### Introduction to Apache Tomcat 7<a id="t297"></a>
+
+- **Speaker:** [[]Mark Thomas](speakers#s64)
+- **When:** Wed, 04 November 2009 13:30
+- **Tags:**
+
+In addition to implementing version 3.0 of the Servlet 3.0 specification, Apache Tomcat 7 has a number of new features and improvements to old favourites. This presentation will provide both system administrators and web application developers with the information they need to get the most out of Tomcat 7. The topics covered will include: - an brief overview of Servlet 3.0 features with an emphasis on configuration - improvements to management and monitoring via JMX - security enhancements to the Manager application - logging enhancements
+
+### Becoming a Pig Developer<a id="t324"></a>
+
+- **Speaker:** [[]Alan Gates](speakers#s349)
+- **When:** Wed, 04 November 2009 13:30
+- **Tags:**
+
+Pig is a sub-project of Hadoop. It provides a high level language, Pig Latin, that enables the programmer to describe parallel data flows and the Pig engine to execute these data flows. It provides the standard relational operators (group, join, etc.) and allows users to plug in their own code at any point in the data flow. Developing a high level language that supports arbitrary data flow graphs while maintaining a performance close to that of java map reduce code is challenging. This talk will discuss the architecture of pig, review the design of some of the performance improvements that have been added recently, and discuss future work and directions the pig team is considering. It will be a great starting point for those interested in contributing to the Pig project, as well as informative for advanced Pig users who want to understand more about the system and its possible future directions.
+
+### Distributed OSGi with SCA using Apache Tuscany<a id="t316"></a>
+
+- **Speaker:** [[]Raymond Feng](speakers#s398)
+- **When:** Wed, 04 November 2009 13:30
+- **Tags:**
+
+OSGi goes beyond service invocations in a single JVM with the introduction of RFC 119 - Distributed OSGi. It will enable an OSGi bundle deployed in a JVM to invoke a service (either OSGi or non-OSGi) in another JVM or process, potentially on a remote computer accessed via a network protocol. Meanwhile, an OSGi service deployed in another JVM or a non-OSGi program such as Web Service client, potentially on a remote computer, to find and access a service running in the "local" OSGi JVM (i.e. an OSGi deployment can accept service invocations from remote OSGi bundle or external environments). The distributed computing functionality is added to the OSGi programming model without additional APIs or concepts as the distribution layer will be mostly transparent to OSGi developers by configuration. SCA (Service Component Architecture) provides a technology-neutral approach to abstract business logic into components and assemble them into composite applications. It greatly simplifies the component communications using declarative bindings. QoS requirements can be uniformly declared as SCA intents which can be mapped and realized using different stacks. SCA is a great fit to be a distribution provider for distributed OSGi. Apache Tuscany is an open source project that implements the SCA specifications. It provides integrations of implementation types (such as Java, Scripting, BPEL, Spring, OSGi and JEE) and binding types (such as Web Service, JMS, EJB, CORBA, RMI, JSONRPC, and ATOM) as the infrastructure for SCA programming. The latest version of Tuscany runtime is fully built on top of OSGi as the foundation. We recently added the OSGi RFC 119 support. In this session, we will teach you how to develop a distributed OSGi application to leverage the SCA capabilities using Apache Tuscany. A calculator scenario will be used to demonstrate the distributed OSGi service invocations using RMI and Web Service protocols. We will also explain how to model an OSGi bundle as an SCA component and configure the SCA composite to provide communications between services. The readers will understand the basic ideas behind distributed OSGi in the concrete example and the power of Tuscany SCA for service composition.
+
+### Asynchronous servlet processing in Apache Tomcat 7.0<a id="t298"></a>
+
+- **Speaker:** [[]Filip Hanik](speakers#s310)
+- **When:** Wed, 04 November 2009 14:30
+- **Tags:**
+
+Apache Tomcat 7.0 is a Servlet container for the Servlet 3.0 specification. One of the more exiciting features in this new specification is the standard support for asynchronous servlet processing. In this session we will take a look at the asynchronous servlet API, the reasoning behind, its benefits and short falls. We will also take a look at the extensions and different methods Apache Tomcat 7 provides to meet some of these short falls.
+
+### Introduction to Wicket<a id="t279"></a>
+
+- **Speaker:** [[]Jeremy Thomerson](speakers#s346)
+- **When:** Wed, 04 November 2009 14:30
+
+Apache Wicket is a component-oriented Java web application framework that brings object oriented programming back to the Web. With just HTML and Java, Wicket gives designers and programmers a tool they can work in together. In this session you'll be introduced to Wicket's programming model, and we'll quickly go from simple components, form processing and providing feedback to integrating with Spring and Guice, as well as securing, testing and deploying your application. A lot of ground to cover but the best way to learn everything you wanted to know about Wicket.
+
+### Hadoop in the Cloud<a id="t323"></a>
+
+- **Speaker:** [[]Tom White](speakers#s51)
+- **When:** Wed, 04 November 2009 14:30
+- **Tags:**
+
+Hadoop is particularly well suited to take advantage of the cloud, but not all "clouds" are equally well suited to take advantage of Hadoop. In this talk, we will compare various options for running Hadoop in the Cloud. We will compare cost, performance, elasticity, etc for various cloud platforms. We'll also go over tools that make Hadoop deployment in the cloud easier - things like Amazon EC2 images for Hadoop. Following this talk, participants will understand how the cost structures and performance characteristics of various clouds align with their work loads, and have the data to make deployment decisions that are right for them.
+
+### Building a Company on Distributed Computing with Apache Hadoop and Friends.<a id="t431"></a>
+
+- **Speaker:** [[]Bradford Stephens](speakers#s320)
+- **When:** Wed, 04 November 2009 14:30
+
+*The session page and abstract were not preserved in the archive. Title, speaker and time are from the schedule.*
+
+### Event Driven Architectures with Apache Synapse<a id="t313"></a>
+
+- **Speaker:** [[]Supun Kamburugamuwa](speakers#s430)
+- **When:** Wed, 04 November 2009 14:30
+
+*The session page and abstract were not preserved in the archive. Title, speaker and time are from the schedule.*
+
+### Securing your Tomcat installation<a id="t319"></a>
+
+- **Speaker:** [[]Tim Funk](speakers#s396)
+- **When:** Wed, 04 November 2009 16:00
+- **Tags:**
+- **Slides:** [[]2009-11-04-SecuringApacheTomcat.pdf](/slides/us-2009/2009-11-04-SecuringApacheTomcat.pdf)
+
+Whether you are new to Tomcat or used it for a long time, we'll walk through ways to make your installation more secure. Even though we make Tomcat secure out of the box, you will make configuration changes. In this talk, we'll give you hints to make sure your changes don't expose you to security issues. We'll also cover items developers should and should not do in their code to keep the installation secure. Out of scope in this discussion: SSL.
+
+### What's new in Roller 5.0<a id="t280"></a>
+
+- **Speaker:** [[]Dave Johnson](speakers#s175)
+- **When:** Wed, 04 November 2009 16:00
+- **Tags:**
+
+We'll cover the features of Apache Roller 5.0 (to be released Summer 2009) and how it compares to other blog server options, typical deployment architectures and examples of Roller sites in production today. Ongoing student-driven work on OpenID and better Media Blogging support will be disucssed in detail. And, you'll learn how blog software is changing and adapting to incorporate Social Networking features such as profiles, friend relationships and social gadgets and how you can use Apache Shindig and Project SocialSite to add these features to Roller.
+
+### Practical HBase<a id="t341"></a>
+
+- **Speaker:** [[]Michael Stack](speakers#s400)
+- **When:** Wed, 04 November 2009 16:00
+
+Apache HBase is the Apache Hadoop database. It is an open-source, distributed, column-oriented store, modeled after Google's Bigtable. This talk will offer practical tips on getting the most out of your HBase install. Topics covered will include performance tuning, migrating your data from an RDBMS, and description of production HBase deployments.
+
+### Integration made simple with the Synapse ESB<a id="t314"></a>
+
+- **Speaker:** [[]Asankha C. Perera](speakers#s335)
+- **When:** Wed, 04 November 2009 16:00
+- **Tags:**
+
+The Apache Synapse Enterprise Service Bus (ESB) is a lightweight and high performance ESB, which is designed to be simple to use and manage. The ESB is configured via a simple human readable configuration file, and can be managed via JMX for management and monitoring. It provides support for fully non-blocking http/s based on the Java NIO extensions of the Apache HttpComponents project, and thus can manage thousands of concurrent connections with standard hardware. It also support transactional JMS, File systems based on Apache VFS, Mail, FIX etc, and supports multiple message formats, with support for extension. This presentation introduces the Synapse ESB, and how one can immediately make use of it to fulfill integration requirements of an enterprise. We will look at some sample scenarios and how they are made possible with ease, using the Synapse ESB
+
+### mod_jk / mod_proxy and others<a id="t320"></a>
+
+- **Speaker:** [[]Jean-Frederic Clere](speakers#s133)
+- **When:** Wed, 04 November 2009 17:00
+- **Tags:**
+
+Tomcat is often used as a cluster and/or is the back-end server of a front-end reserve proxy. Several front-end can be used, mod_jk, mod_proxy, mod_serf and mod_cluster, quick presentation of each of them, featuring: loadbalancing, failover, QoS etc. "Inktomi Traffic Server" if incubated will be presented too.
+
+### Empowering the social web with Apache Shindig<a id="t281"></a>
+
+- **Speaker:** [[]Paul Lindner](speakers#s394)
+- **When:** Wed, 04 November 2009 17:00
+- **Slides:** [[]Apache_Shindig_US08.pdf](/slides/us-2008/Apache_Shindig_US08.pdf)
+
+The social web is already reality! It makes applications available to more users, by providing common APIs that can be used in many different contexts. OpenSocial is an API that can be used by developers to create applications using standard JavaScript and HTML. These applications run on social websites that have implemented the OpenSocial APIs. Known as OpenSocial containers, these websites allow developers to access their social information. In return, they receive a large suite of applications for their users. Apache Shindig is a brand new incubator podling implementing the OpenSocial APIs. This talk describes Shindig in depth, and shows how it can be embedded into a larger web application to enable the web-app to host OpenSocial apps.
+
+### Apache Hive: SQL and Data warehousing on Apache Hadoop<a id="t322"></a>
+
+- **Speaker:** [[]Ashish Thusoo](speakers#s364)
+- **When:** Wed, 04 November 2009 17:00
+
+Apache Hive is a data warehouse built on top of Apache Hadoop, that provides tools to enable easy data summarization, adhoc querying and analysis of large datasets data stored in Hadoop files. It provides a mechanism to put structure on this data and it also provides a simple query language called QL which is based on SQL and which enables users familiar with SQL to query this data. QL also allows traditional MapReduce programmers to be able to plug in their custom mappers and reducers to do more sophisticated analysis which may not be supported by the built in capabilities of the language. Hive is used extensively in Facebook for all of its data processing needs. Currently the Hive installation at Facebook contains over 1 PB of data, and processes thousands of jobs daily on a 3200 core cluster. In this presentation we will talk about Hive, the new capabilities and optimizations that it has incorporated over the last year, how its developer community is growing, the various applications that are being served by it, and our plans for the future.
+
+### Apache Stonehenge and Qpid - Interoperability through Community<a id="t468"></a>
+
+- **Speaker:** [[]Kent Brown](speakers#s419)
+- **When:** Wed, 04 November 2009 17:00
+- **Tags:**
+
+Apache Stonehenge is a community-driven solution to the challenges of web services interoperability. There is now strong support for the WS-* standards in several open-source and proprietary web services stacks. However, it sometimes requires fiddling with the bits or playing around with config files to achieve interop for specific scenarios. The goal of Stonehenge is make web services interoperability easier, by serving as a forum for resolving interop questions and by sharing the solutions as documents and samples. Stonehenge started with a sample application contributed by WSO2 and Microsoft. It has grown to add implementations on three more web services stacks (including Sun Metro). And the future direction promises to attract even more web services vendors and users. This talk is directed at those who are interested in building distributed cross-vendor solutions. The presenters will review Stonehenge goals and activities to date, and announce the latest vendors to participate in Stonehenge. We will also demo the latest version of the StockTrader sample application, using Claims-based security (WS-Federation), and discuss the future direction of Stonehenge as a forum for interoperability testing.
+
+### Apache in the Enterprise<a id="t288"></a>
+
+- **Speaker:** [[]Debbie Moynihan](speakers#s353)
+- **When:** Wed, 04 November 2009 17:00
+
+*The session page and abstract were not preserved in the archive. Title, speaker and time are from the schedule.*
+
+## Thursday, 5 November 2009
+
+### Content Driven Portals with Jetspeed and Jackrabbit<a id="t282"></a>
+
+- **Speaker:** [[]David S Taylor](speakers#s185)
+- **When:** Thu, 05 November 2009 09:00
+- **Tags:**
+
+If you are looking for a solution that provides end to end content management and portal based delivery, all under a business friendly, open source Apache license, this presentation is for you. Target audience is for software developers, system integrators and managers interested in Apache's offerings of Open Source Portal and Enterprise Content technologies. This one hour presentation will be short on theory and high on live demonstrations of the Jetspeed and Jackrabbit projects. (Jetspeed is the portal, Jackrabbit is the Java Content Repository (JCR)). Features discussed and demonstrated include: * Content Creation - A look at how to create content with Jackrabbit and a CMS * Portal Site Management - navigating over content in Jetspeed * Content Management - managing content with an advanced, open source Content Management System * Content Delivery - delivering enterprise content in Java standard portlets alongside enterprise applications * Tools - working with a JCR Site Toolkit to rapidly develop content-based applications that run transparently in a portal and in plain websites Using Jetspeed + Jackrabbit + Site Toolkit, a demo will be given showing how to rapidly develop a collaborative enterprise application.
+
+### Introduction to the Apache Lucene Ecosystem<a id="t428"></a>
+
+- **Speaker:** [[]Grant Ingersoll](speakers#s8)
+- **When:** Thu, 05 November 2009 09:00
+
+Apache Lucene has grown immensely from its early days as a pure search library within Apache Jakarta, to an Apache top level project. The project encompasses a variety of tools aimed at solving problems related to structured and unstructured data. In this overview talk, we'll introduce each of the tools and provide use cases and information on getting started using the Lucene ecosystem.
+
+### Apache Web Services Flyover (A Bird's Eye View)<a id="t327"></a>
+
+- **Speaker:** [[]Glen Daniels](speakers#s395)
+- **When:** Thu, 05 November 2009 09:00
+- **Tags:**
+
+In this session we'll introduce the Apache Web Services project, and cover the many subprojects and how they all fit together. You'll learn not only the purpose and uses of each piece, but also who's involved, the current status, and what plans are in store for the future. We'll also talk about some of the broader goals for the project itself. You'll come away from this talk fully up-to-speed on all the activity in this busy project.
+
+### Munging URLs with mod_rewrite<a id="t301"></a>
+
+- **Speaker:** [[]Rich Bowen](speakers#s12)
+- **When:** Thu, 05 November 2009 09:00
+
+*The session page and abstract were not preserved in the archive. Title, speaker and time are from the schedule.*
+
+### Life in Open Source communities<a id="t293"></a>
+
+- **Speaker:** [[]Bertrand Delacretaz](speakers#s26)
+- **When:** Thu, 05 November 2009 10:00
+
+Open Source communities often seem to have their own unwritten rules of operation and communication, their own jargon and their own etiquette, which sometimes make them appear obscure and closed to outsiders. In this talk, we'll provide recommendations on how to get touch with, and how to join, Open Source communities. Based on ten years of experience in various Open Source projects, we will provide practical information on how to communicate effectively on mailing lists, how to formulate questions in an effective way, how to contribute in ways that add value to the project, and generally how to interact with Open Source communities in ways that are mutually beneficial. This talk will help Open Source beginners get closer to the communities that matter to them, and help more experienced community members understand how to welcome and guide newcomers.
+
+### JCR in Action - Content-based Applications with Jackrabbit<a id="t283"></a>
+
+- **Speaker:** [[]Carsten Ziegeler](speakers#s78)
+- **When:** Thu, 05 November 2009 10:00
+
+The Java Content Repository API (JCR) is the ideal solution to store hierarchical structured content, and to develop content-oriented applications. This session provides a practical introduction to help you get started using JCR in your own application. To demonstrate the basic architecture of such applications, a sample content-based application will be developed during the session. Basic techniques will be explained, including navigation, searching, and observations, using the Apache Jackrabbit project.
+
+### Apache Lucene Basics and New Features<a id="t461"></a>
+
+- **Speaker:** [[]Michael Busch](speakers#s44)
+- **When:** Thu, 05 November 2009 10:00
+
+In the first half of this presentation we will talk about the fundamental concepts of Apache Lucene. We'll provide a technical overview, as well as tips about how to get started with Lucene Java. In the second half, we'll introduce the major new features coming with the 2.9/3.0 releases of Lucene, and briefly look at the enhancements that the Lucene developers are currently working on.
+
+### The Axis2 Landscape<a id="t325"></a>
+
+- **Speaker:** [[]Eran Chinthaka](speakers#s326)
+- **When:** Thu, 05 November 2009 10:00
+
+*The session page and abstract were not preserved in the archive. Title, speaker and time are from the schedule.*
+
+### How 10 years of Apache has changed my life<a id="t296"></a>
+
+- **Speaker:** [[]Ted Leung](speakers#s308)
+- **When:** Thu, 05 November 2009 14:00
+- **Slides:** [[]How_10_years_of_Apache_has_changed_my_life.pdf](/slides/us-2009/How_10_years_of_Apache_has_changed_my_life.pdf)
+
+This talk will be a tour through my involvement with the ASF starting back in 1999 with the Apache XML project. Along the way, we'll visit major milestones in the history of the foundation, reflect on the ways that the organization and community have changed, and try to look ahead at some of the challenges facing us in the next 10 years.
+
+### Scalable Internet Architectures<a id="t305"></a>
+
+- **Speaker:** [[]Theo Schlossnagle](speakers#s53)
+- **When:** Thu, 05 November 2009 14:00
+- **Tags:**
+
+We will dive deep into traditional web architectures and discuss what makes them go. Looking are real-life architectures, we’ll analyze weak points and discuss what will happen to them under the intense pressure of a prolonged exposure on Digg, the NYTimes or even MSN (or when traffic jumps from 15Mbits/second to over 1Gbit/second inside 30 seconds). In a friendly atmosphere, you will enjoy a mix of anecdotes, war stories, good and bad design principles and more tips and tricks than you could use in a year. Topics will include: • the importance of visualizing data • web protocols (HTTP/HTTPS) and browser behavior • firewalls and load balancers • HTTP requests, sizes, pipelining and what that means in packets • remedial queue theory and why apps just “stop working” • solid caching techniques for correctness and performance • scary caching techniques for emergencies • techniques for service isolation (quality of service protection) • databases, caching and their torrid love affair • service queues, how they work and why they usually don’t
+
+### Rapid JCR applications development with Sling<a id="t284"></a>
+
+- **Speaker:** [[]Felix Meschberger](speakers#s57)
+- **When:** Thu, 05 November 2009 14:00
+- **Slides:** [[]sling-rad-apachecon-us-2008.pdf](/slides/us-2008/sling-rad-apachecon-us-2008.pdf)
+
+Apache Sling is an OSGi-based, scriptable applications layer, using REST principles, that runs on top of a JCR content repository. In this talk, we'll see how Sling enables rapid development of JCR-based content applications, by leveraging the JSR 223 scripting framework. We'll also look at the rich set of OSGi components provided by Sling. We will create a simple application from scratch in a few minutes, and explain a more complex multimedia application that does a lot with just a few lines of code. This talk will help you get started with Sling and understand how the different components fit together.
+
+### Apache Solr: Out of the Box<a id="t331"></a>
+
+- **Speaker:** [[]Chris Hostetter](speakers#s16)
+- **When:** Thu, 05 November 2009 14:00
+- **Slides:** [[]apache-solr-out-of-the-box.pdf](/slides/us-2008/apache-solr-out-of-the-box.pdf)
+
+Apache Solr is an HTTP-based enterprise search server, built on top of the Lucene Java search library. In this session, we will see how quick and easy it can be to install Solr, and configure it to provide full-text searching of structured data. There's no need to write any custom code for this! We will cover various built-in features including data loading from CSV files, tolerant parsing of user input, faceted searching, highlighting matched text in results, and retrieving search results in a variety of formats (XML, JSON, etc....). We will also look at Solr's Administrative interface during the session. This interface can help us understand how different text analysis configuration options affect our results, and why various results score the way they do against different searches. No previous Solr experience is expected.
+
+### Great Code comes from Great Community: Meritocracy in Action<a id="t294"></a>
+
+- **Speaker:** [[]Chris J. Davis](speakers#s14)
+- **When:** Thu, 05 November 2009 14:00
+- **Tags:** Presentation,Technical,Novice,NONE,Community
+
+This presentation covers leveraging the meritocracy model to foster community participation in open source and free software. We will take a look at the dynamic community that can be built around a project or idea, and how this inclusive model can accelerate devlopment, draw, and most importantly, keep quality people.
+
+### Web Services in the Real World<a id="t328"></a>
+
+- **Speaker:** [[]Afkham Azeez](speakers#s214)
+- **When:** Thu, 05 November 2009 14:00
+
+*The session page and abstract were not preserved in the archive. Title, speaker and time are from the schedule.*
+
+### Teaching and Learning About Open Development<a id="t295"></a>
+
+- **Speaker:** [[]Ross Gardler](speakers#s250)
+- **When:** Thu, 05 November 2009 15:00
+
+The management structure of open source software projects is unlike the management structures found in most workplaces. Similarly, the process of open source software development is unlike the process taught in almost all universities and colleges, or the processes practiced in many organisations. A newcomer to an open source project is faced with seemingly insurmountable barriers, including the need to engage openly with a wide community. Exposing your weaknesses to an unknown public body, and having those weaknesses recorded in public archives or indexed by search engines, is a scary prospect for even the most confident of developers. Even after this initial fear is conquered, a contributor must face the fear of exposing unfinished, and potentially buggy, code to peers for public review. In this presentation, Ross Gardler summarises his experiences as a Google Summer of Code administrator for Apache since 2005. He will present his experiences in the context of his role as manager of OSS Watch, an open source advisory service to the UK education sector. Ross will also look at various approaches to teaching open source. Finally, he will go on to suggest ways in which the mentoring model can be more widely applied, to ensure that open source projects are better equipped to guide newcomers in the art of open development.
+
+### Introduction to Apache Nutch<a id="t427"></a>
+
+- **Speaker:** [[]Andrzej Bialecki](speakers#s402)
+- **When:** Thu, 05 November 2009 15:00
+
+Introduction to Apache Nutch - the future of Open Source web search. Nutch is a framework for building web-scale crawlers and search applications. This talk will present the challenges related to Web search, solutions to these challenges implemented in Nutch, and how Nutch is used in vertical search. The talk will also outline future directions of the project.
+
+### CouchDB from 10,000 feet<a id="t285"></a>
+
+- **Speaker:** [[]J. Chris Anderson](speakers#s171)
+- **When:** Thu, 05 November 2009 15:00
+
+*The session page and abstract were not preserved in the archive. Title, speaker and time are from the schedule.*
+
+### Axis2 Quickstart<a id="t326"></a>
+
+- **Speaker:** [[]Deepal Jayasinghe](speakers#s303)
+- **When:** Thu, 05 November 2009 15:00
+
+*The session page and abstract were not preserved in the archive. Title, speaker and time are from the schedule.*
+
+### Recent Developments in SSL and Browsers<a id="t330"></a>
+
+- **Speaker:** [[]Rick Andrews](speakers#s370)
+- **When:** Thu, 05 November 2009 16:30
+- **Tags:**
+
+Certificate Authorities have developed variations on SSL server certificates with degrees of identity verification and authentication, necessitating changes to browser security UIs. This talk will survey and explain the many changes that have occurred in this space, describing the types of attacks that have been successful in the past, and the changes that have been made to mitigate those attacks.
+
+### Apache POI recipes<a id="t286"></a>
+
+- **Speaker:** [[]Paolo Mottadelli](speakers#s31)
+- **When:** Thu, 05 November 2009 16:30
+
+The Apache POI project provides Open Source Java APIs for the manipulation of Microsoft Office format files. It was developed to provide OLE2 Compound Document format support. POI support for the new format was necessitated by the proliferation of new Office Open XML (OOXML) documents, due to its standardization. As a result, a common challenge emerged for projects that leverage POI to read and write Excel, Word, and PowerPoint documents: supporting the new format while maintaining backward compatibility with the earlier one. This session provides an overview of how the new POI architecture makes that challenge easier, using the common interfaces package and their double implementation. Participants will also learn about the main new features provided by POI towards support of the new OOXML format. To demonstrate POI's features, this session will also drive through a collection of practical recipes to solve the tough problems of integrating Office documents in your enterprise applications.
+
+### Apache Lucene and Apache Solr Performance Tuning<a id="t430"></a>
+
+- **Speaker:** [[]Mark Miller](speakers#s218)
+- **When:** Thu, 05 November 2009 16:30
+
+Apache Lucene and Apache Solr are known to be quite fast out of the box, but some insider knowledge can still lead to big gains. In this talk, Mark Miller will cover many of the factors at play when tuning Lucene/Solr performance and how to configure them for maximum speed. The talk will also cover Lucene's role in Solr, as well as tips on setting up Solr's schema and solrconfig settings.
+
+### Securing Web Services with Apache WS<a id="t329"></a>
+
+- **Speaker:** [[]Nandana Mihindukulasooriya](speakers#s107)
+- **When:** Thu, 05 November 2009 16:30
+- **Tags:**
+
+Securing web services is one of the challenges of adopting web services in the industry. Despite the well thought security model defined in WS – Sec* specifications, lack of knowledge about web services security concepts prevents the wide use of web services security. In this session, we will cover the web services security concepts and how we can use web services security to fulfill security requirements like Authentication, Authorization, Confidentiality, Integrity and Non – repudiation. Apache Rampart is the security module of Axis2 web services framework. It is a web services security implementation build on top of Apache security projects including Apache WSS4J and Apache XML Security. This session will also cover how to deploy and configure Rampart to secure an Axis2 web service with examples. Further it will introduce WS Security Policy language and Rampart configuration language which is used to configure Apache Rampart. In this session we will cover, * Introduction Web Services Security * Security requirements: Authentication, Authorization, Confidentiality, Integrity and Non – repudiation. * Optimizing WS Security with WS Secure Conversation * Brokering trust relationships with WS Trust * Introduction to Apache Rampart and Apache WS security projects * Deploying and configuring Apache Rampart * Introduction to WS Security Policy and Rampart Configuration language
+
+## Friday, 6 November 2009
+
+### Getting Started with Apache OFBiz in 5 Easy Steps<a id="t463"></a>
+
+- **Speaker:** [[]Ruth Hoffman](speakers#s414)
+- **When:** Fri, 06 November 2009 09:00
+
+Apache OFBiz brings Enterprise Resource Planning (ERP) to the masses, with a no cost, Open Source, enterprise-ready suite of business automation applications. Built on best-of-breed technology, the database-agnostic OFBiz ERP platform makes cost-effective, reliable and secure business automation a reality. No longer are ERP systems beyond the reach of the small and medium sized business owner. In this session, we'll discuss getting OFBiz up and running quickly, to maximize return on investment and minimize upfront costs. Using a real life example, we'll demonstrate that it is possible for any organization to build a sound business using the Apache OFBiz Open Source ERP platform.
+
+### Welcome to the Future!<a id="t336"></a>
+
+- **Speaker:** [[]Rich Bowen](speakers#s12)
+- **When:** Fri, 06 November 2009 09:00
+- **Tags:**
+
+This panel will cover all the latest and greatest new features scheduled for Apache httpd 2.4 An unmissable round-up of all the ways httpd 2.4 will make your life easier, presented by the people who wrote the code.
+
+### ApacheDS: what's in the box?<a id="t299"></a>
+
+- **Speaker:** [[]Emmanuel Lecharny](speakers#s179)
+- **When:** Fri, 06 November 2009 09:00
+- **Tags:**
+
+Apache Directory Server is the ASF LDAP server, written in Java. This presentation will expose the features and improvements we have done since the last versions, and we also will compare ADS to other LDAP servers.
+ Here is a short list of those features : - Java based, and embeddable server - Support LDAP and Kerberos - Multi-Master replication - Stored-Procedures and triggers - ChangeLog for rollbacking operations at will - Multi-backend support - Replication with OpenLDAP - Better performances - OpenGroup certified as a LDAP compliant server
+ This version comes hand to hand with a set of graphical tools, Apache Directory Studio, which is not specifically dedicated to ApacheDS, but is a complete LDAP GUI.
+
+### Implementing an Information Retrieval Framework for an Organizational Repository<a id="t332"></a>
+
+- **Speaker:** [[]Sithu D Sudarsan](speakers#s276)
+- **When:** Fri, 06 November 2009 09:00
+
+Successful Information Retrieval (IR) frameworks for large repositories have been reported in recent times. Invariably, all of them have used machine readable repositories, where plain text availability is the norm. However, organizations with legacy archives need to develop a framework which first converts the non-electronic archive to an electronic archive, and then extracts machine readable text with an acceptable error rate. The Food and Drug Administration (FDA) has electronic images of their document repository. These documents were collected as part of their charter to approve and monitor products related to health care. The documents date back multiple decades, and are in formats ranging from microfiche through early optical character recognition to recent electronic formats. We believe that a large knowledge base hidden in the FDAs document repository could be mined. To mine this knowledge base, we are developing a semantic-mining framework using open source tools such as Apache Lucene, Apache PDFBox, Apache Solr, Apache Poi, and Java. Challenges include determining the quality of text being extracted and the ability to handle documents containing formatted text in part. The text itself may contain specific vocabularies from medical, legal, engineering and scientific domains, and terminology that evolves over time. Careful thought needs to be given to selecting analyzers for indexing and retrieval and implementing a framework for heuristics useful to domain experts as well as novices. An initial prototype, with a sample size of over 100,000 documents and 70GB of data, is currently being evaluated for different extractors, analyzers and search heuristics, with multiple indices for each document stored in a distributed fashion.
+
+### Embrace OSGi - A Developer's Quickstart<a id="t307"></a>
+
+- **Speaker:** [[]Carsten Ziegeler](speakers#s78)
+- **When:** Fri, 06 November 2009 09:00
+- **Slides:** not preserved in the archive
+
+In theory, the first choice for highly modular, dynamic, and extensible applications is OSGi technology. The theory sounds very tempting, but what about the real world? Starting with the basics of OSGi, this session is focused on practical examples, tools, and procedures for a rapid adoption of OSGi in your own projects. Learn how to avoid the typical traps and how to get the most out of OSGi.
+
+### The OpenLDAP, Apache Directory Project Alliance<a id="t300"></a>
+
+- **Speaker:** [[]Alex Karasulu](speakers#s371)
+- **When:** Fri, 06 November 2009 10:00
+- **Tags:**
+
+Presenters: Alex Karasulu (maybe head of OpenLDAP too) Bus/Community Track The Apache Directory Project and the OpenLDAP Community both have BSD derived licenses. Both projects are conducted with the same spirit of collaboration to produce IP free open source software that benefits our down stream users. Both are dedicated to the increased and proper utilization of directories, while looking towards new advances that improve ease of use and adoption. Recently the projects have been working together to enable a high degree of interoperability between both ApacheDS and OpenLDAP. The award winning Apache Directory Studio has been altered to serve as the a tooling platform for OpenLDAP in as much a capacity as it does for ApacheDS. A powerful alliance has formed between the two organizations that will impact LDAP users, the market, and how we utilize LDAP in this modern age, decades after it's inception. We will discuss this alliance, the changes it's brought about, it's impact you, our users, and what it means to other LDAP vendors.
+
+### Apache Mahout - Going from raw data to information<a id="t333"></a>
+
+- **Speaker:** [[]Isabel Drost](speakers#s288)
+- **When:** Fri, 06 November 2009 10:00
+
+It has become very easy to create, publish, and collect data in digital form. The volume of structured and unstructured data is increasing at a tremendous pace. This has led to a whole new set of applications that can be build to solve the problem of turning raw data into valuable information. Possible applications include everything from discovering new trends out of a stream of weblog entries, to automatic learning approaches that supplementing market research processes for new products. Machine learning provides tools for building these applications. A large community of researchers has been working on the topic of learning from data. Although solutions to common problems are publicly available, scaling these solutions into the range of terabytes and petabytes is an open issue. To scale algorithms to such dimensions it is vital to distribute data as well as computation. The mission of the Apache Mahout project is to build a suite of scalable machine-learning algorithms that can cope with today's quantities of data. Mahout is built on top of Apache Hadoop. This talk provides a beginner-friendly introduction to the topic of machine learning. It presents a broad set of applications that benefit machine learning, as well as a high-level overview of Mahout. It also covers the types of tasks that can be solved with each algorithm, and the pitfalls to look out for along the way.
+
+### Apache Felix iPOJO - OSGi Made Simple<a id="t308"></a>
+
+- **Speaker:** [[]Karl Pauls](speakers#s337)
+- **When:** Fri, 06 November 2009 10:00
+- **Tags:**
+
+The OSGi Service Platform provides an excellent foundation for building dynamically extensible Java-based applications. However, such power and flexibility does not come without cost. In addition to new APIs and packaging formats, OSGi developers must shift their thinking to be able to design highly dynamic applications. Early efforts, such as the Service Binder and Service Tracker, attempted to alleviate some of these issues, as well as more recent efforts, such as Declarative Services and Spring Dynamic Modules. Another such effort in this area, called iPOJO, is a service-oriented component model created specifically for the OSGi Service Platform. The purpose behind iPOJO is two-fold. The first goal is to simplify OSGi development to the bare necessities. This means that providing services, using services, and dealing with dynamism should require as little effort as possible from the developer. The second goal is to push beyond support for basic OSGi mechanisms and try to more seamlessly incorporate advanced features, including component configuration, synchronization, and composition. This presentation will briefly discuss how iPOJO achieves these goals, with the main focus being on how iPOJO looks from the perspective of the developer. Particular emphasis will be placed on features that are unique to or more easily achieved in iPOJO.
+
+### Collaboration on Requirements and Designs for Apache OFBiz<a id="t464"></a>
+
+- **Speaker:** [[]David E Jones](speakers#s362)
+- **When:** Fri, 06 November 2009 10:00
+
+*The session page and abstract were not preserved in the archive. Title, speaker and time are from the schedule.*
+
+### MIME Magic with Apache Tika<a id="t334"></a>
+
+- **Speaker:** [[]Jukka Zitting](speakers#s289)
+- **When:** Fri, 06 November 2009 11:15
+- **Tags:**
+
+Apache Tika aims to make it easier to extract metadata and structured text content from all kinds of files. Tika is a subproject of Apache Lucene, and leverages libraries like Apache POI and Apache PDFBox to provide a powerful yet simple interface for parsing dozens of document formats. This makes Tika an ideal companion for Apache Lucene, or for any search engine that needs to be able to index metadata and content from many different types of files. This presentation introduces Apache Tika and shows how it's being used in projects like Apache Solr and Apache Jackrabbit. You will learn how to integrate Tika with your application and how to configure and extend Tika to best suit your needs. The presentation also summarizes the key characteristics of the more widely used file formats and metadata standards, and shows how Tika can help deal with that complexity. The audience is expected to have basic understanding of Java programming and MIME media types.
+
+### Tuscany: Applying OSGi modularity after the fact<a id="t309"></a>
+
+- **Speaker:** [[]Luciano Resende](speakers#s287)
+- **When:** Fri, 06 November 2009 11:15
+
+Apache Tuscany is an open source project that simplifies the development, deployment and management of distributed applications built as compositions of service components. It is based on the Service Component Architecture specifications being defined by the OASIS Open SCA Collaboration. Tuscany was built with a modular architecture, using a different approach from that of OSGi. In 2008 an effort was started to integrate Tuscany with OSGi. As part of this we undertook an investigation into how to apply OSGi modularity to the Tuscany runtime, so that clean boundaries between modules are enforced and different versions of the same library can coexist. We started by analyzing the existing Tuscany modularity, which turned up lots of interesting information about the linkages between the various sub-components! This understanding was then used to determine how to map Tuscany into a suitable form for use as OSGi bundles, including prototyping various levels of decomposition granularity. This presentation will share the experiences of analyzing and modularizing an existing project using OSGi. It will discuss what to expect when approaching modularization for existing projects, the tools (and caveats) for aiding analysis, as well as best practices for applying OSGi modularity. Beyond enabling OSGi for the runtime, we are also going to cover how to integrate OSGi and SCA at the application level.
+
+### mod_lua in Apache 2.4<a id="t306"></a>
+
+- **Speaker:** [[]Brian McCallister](speakers#s56)
+- **When:** Fri, 06 November 2009 11:30
+- **Tags:**
+
+Mod_lua lets you write efficient and fast modules in Lua for the multi-threaded Worker and Event MPMs. Lua is a very fast scripting language specifically designed for embedding and extension -- making it a perfect match for the Apache HTTP Server. Learn how to setup, write a module, optimize it, and easily move from Lua to C and back again with mod_lua!
+
+### Apache Geronimo 2.2<a id="t338"></a>
+
+- **Speaker:** [[]David Jencks](speakers#s196)
+- **When:** Fri, 06 November 2009 11:30
+- **Tags:**
+
+This talk will provide an overview of the Geronimo 2.2 release. Along with providing an overview of the new features found in 2.2, the talk will also discuss Geronimo Custom Assemblies and Application Security. Geronimo makes it easy to assemble a custom server around your applications, including only those features needed to run your apps. We'll see how to use maven to integrate this into your build process. This session will also discuss the clustering options available with Geronimo and configuring load-balancing and failover of web applications using mod_jk & Apache HTTP Server. After completing this session, the audience will be familiar with the clustering and farming features provided by Geronimo, running multiple instances of Geronimo server from the same installation, preparing their applications for deployment on the cluster and know how to configure Geronimo clusters to suit their needs.
+
+### Writing modules for Apache httpd<a id="t344"></a>
+
+- **Speaker:** [[]Jim Jagielski](speakers#s11)
+- **When:** Fri, 06 November 2009 14:00
+- **Tags:**
+
+This session will provide an overview of the Apache HTTP server API and its interaction with the Apache Portable Runtime (APR) library. The concepts of hooks, providers and optional functions will be discussed as it relates to the Apache startup and request-response cycle. In addition, filters and bucket-brigades will be introduced, all to provide the attendees with a basic understanding of how Apache and modules interact. With this information, people will be able to understand how current modules work and will have the necessary information to write their own Apache httpd modules.
+
+### OSGi Blueprint Container Specification and Geronimo<a id="t345"></a>
+
+- **Speaker:** [[]Jarek Gawor](speakers#s399)
+- **When:** Fri, 06 November 2009 14:00
+
+This talk will provide a general overview of the Blueprint Container Specification and demonstrate some of its core features using Apache Geronimo's Blueprint Container implementation. The talk will also describe some more advanced features of the Geronimo implementation such as Configuration Admin Service support and custom namespace handlers. Future plans will be discussed, including how the Blueprint Container might be used and integrated within the existing Geronimo Kernel.
+
+### Building Intelligent Search Applications with the Lucene Ecosystem<a id="t335"></a>
+
+- **Speaker:** [[]Ted Dunning](speakers#s403)
+- **When:** Fri, 06 November 2009 14:00
+
+Apache Lucene has evolved in recent years beyond a core search library, into a top level project that contains a whole suite of tools for working with content. Starting with Solr, which builds on the core Lucene search library, we can add in open source libraries like Tika, Mahout, and Droids to build intelligent search applications. This talk will focus on how to leverage the various components of the Lucene Stack, to build out intelligent search applications. These applications can better enable users to find what they are looking for, in today's sea of content.
+
+### Dynamic Deployment with Apache Felix<a id="t311"></a>
+
+- **Speaker:** [[]Marcel Offermans](speakers#s167)
+- **When:** Fri, 06 November 2009 14:00
+- **Tags:**
+
+The OSGi framework allows you to build your applications out of dynamically updatable components, giving you a lot of possibilities to automatically install, update and remove these components without restarting your applications. In this talk we will show how standard OSGi services can be used to implement a system to install and update software components as well as configuration and other data. Apache Felix, which implements the OSGi specification, includes deployment and resource processing components that will be used as part of an application that demonstrates the installation of both OSGi and non-OSGi applications onto various target devices.
+
+### Functional Testing Apache OFBiz Applications with Selenium XML<a id="t465"></a>
+
+- **Speaker:** [[]Brett Palmer](speakers#s91)
+- **When:** Fri, 06 November 2009 14:00
+
+*The session page and abstract were not preserved in the archive. Title, speaker and time are from the schedule.*
+
+### Testing Apache Modules with Python and Ctypes<a id="t304"></a>
+
+- **Speaker:** [[]Markus Litz](speakers#s162)
+- **When:** Fri, 06 November 2009 15:00
+- **Tags:**
+
+Writing tests for your Apache module is, together with writing documentation, one of the things developers disregard most, especially if you don't like Perl (e.g., using the Perl Apache Testing Framework). One of the main reasons for this is that in most cases you cannot test your C code on-the-fly without a running Apache server. With ctypes, you can test your modules without a running Apache just by writing and using simple Python scripts!
+ In this Talk we will show: * How to compile the Apache server in a specific version (Apache 1.3 to Apache 2.2.X) for testing. * How to use a common Python unit testing framework to write and set up tests. * Examples for writing simple test cases for the Catacomb WebDAV Server module.
+
+### Apache Geronimo 3.0: OSGi and Java EE6<a id="t346"></a>
+
+- **Speaker:** [[]David Jencks](speakers#s196)
+- **When:** Fri, 06 November 2009 15:00
+
+This talk will provide a preview of the new features in Apache Geronimo 3.0. This will include the new OSGi support with the Geronimo kernel, and new Java EE 6 features: Profiles, JPA 2.0, Servlet 3.0, EJB 3.1, etc. We'll also include demonstration of current functionality and discuss the plans for further development.
+
+### Realtime Search<a id="t462"></a>
+
+- **Speaker:** [[]Jason Rutherglen](speakers#s406)
+- **When:** Fri, 06 November 2009 15:00
+
+What is near-realtime search in Apache Lucene? How can it be used to enhance your existing search applications? What are the limitations? We'll go over how near-realtime search is implemented in Lucene, include use cases for when to use it and when not to, and discuss how to replicate index changes with near-realtime performance in environments with a high volume of queries.
+
+### OSGi and SOA<a id="t310"></a>
+
+- **Speaker:** [[]Paul Fremantle](speakers#s372)
+- **When:** Fri, 06 November 2009 15:00
+- **Tags:**
+
+OSGi is changing the way we build Java applications and solutions. In this talk Paul Fremantle will examine how OSGi can help build better SOA applications and integration. The talk will explore how OSGi is changing the fundamental design of middleware and especially how open source SOA middleware is being re-engineered to avoid the pitfalls of large proprietary platforms. Looking at how OSGi is being used in Apache projects, this talk will examine the benefits and challenges of using OSGi to build large distributable enterprise systems. The speaker will also examine the real life experiences building an Open Source SOA platform - Carbon - based on the Eclipse Equinox, Apache Axis2 and Synapse. Looking at the challenges, benefits and lessons learnt, this session will be a practical introduction to developers on how to get the best out of OSGi and the systems that use it.
+
+### Roundtable Discussion: Usability, Content Management, Current Areas of Apache OFBiz Activity<a id="t466"></a>
+
+- **Speaker:** [[]David E Jones](speakers#s362)
+- **When:** Fri, 06 November 2009 15:00
+
+*The session page and abstract were not preserved in the archive. Title, speaker and time are from the schedule.*
+
+## , 99 November 2009
+
+### c__acus2009__sessions__291<a id="t291"></a>
+
+*The session page and abstract were not preserved in the archive. Title, speaker and time are from the schedule.*
+
+### c__acus2009__sessions__278<a id="t278"></a>
+
+*The session page and abstract were not preserved in the archive. Title, speaker and time are from the schedule.*
+
+### c__acus2009__sessions__290<a id="t290"></a>
+
+*The session page and abstract were not preserved in the archive. Title, speaker and time are from the schedule.*
+
+### c__acus2009__sessions__292<a id="t292"></a>
+
+*The session page and abstract were not preserved in the archive. Title, speaker and time are from the schedule.*
+
+### c__acus2009__sessions__302<a id="t302"></a>
+
+*The session page and abstract were not preserved in the archive. Title, speaker and time are from the schedule.*
+
+### c__acus2009__sessions__321<a id="t321"></a>
+
+*The session page and abstract were not preserved in the archive. Title, speaker and time are from the schedule.*
+
+### c__acus2009__sessions__467<a id="t467"></a>
+
+*The session page and abstract were not preserved in the archive. Title, speaker and time are from the schedule.*
+
+## Keynotes and plenary sessions
+
+### How Open Source Developers Can (Still!) Save The World<a id="a72"></a>
+
+- **Speaker:** [[]Brian Behlendorf](speakers#s424)
+- **When:** Fri, 06 November 2009
+
+Open Source communities like Apache have done far more than just create awesome, no-cost, flexible software - they have demonstrated a whole new way for communities of interest to band together and solve big problems. Beyond operating systems and web servers, Open Source software is now being used to organize disaster relief efforts, enable microfinance banks in the developing world, integrate electronic healthcare systems, and change the way citizens collaborate with their government. How well are these projects going? What should they emulate or attempt to inherit from the more "infrastructural" kinds of projects and organizations - such as Apache - and what new kinds of challenges emerge? And where can you help?
+
+### Standing Out in the Crowd<a id="a66"></a>
+
+- **Speaker:** [[]Kirrily Robert](speakers#s421)
+- **When:** Thu, 05 November 2009
+
+How far have we come in ten years? Kirrily Robert has been working as a web developer and Internet technologist for more than a decade. In that time, the world wide web -- driven by Apache -- has become ubiquitous, and with that ubiquity has come a broadening of the market: from geeks and specialists to anyone and everyone.
+
+ But while half of all web users are women, women make up only a tiny fraction of the open source developers whose work underpins most websites. A 2006 survey showed 1.5% of developers are female, compared to 24% in IT roles across the US. Many women in open source have had the experience of being the only one on their project or at an event. Kirrily will talk about the experiences of women in open source, and present two new open source projects that have 75% or more women contributors. What can we learn from these majority-female projects, and how can it improve open source overall?
+
+### Pioneers' Panel<a id="a67"></a>
+
+- **Speaker:** [[]Brian Behlendorf](speakers#s424)
+- **When:** Wed, 04 November 2009
+
+2009 marks the 10th Anniversary of The Apache Software Foundation. What started as a formalization of methods of collaboration for the world's most popular Web server has grown into a very popular watering hole on the savanna of Web-aware software development. Join several pioneering ASF members in this very special panel where we'll hear stories from the early days of the Apache Way.

@@ -336,7 +336,7 @@ events:
   - name: ApacheCon US 2009
     nav:
     ref: apachecon-us-2009
-    href: http://archive.apachecon.com/c/acus2009/
+    href: /events/apachecon-us-2009
     registrationHref:
     startDate: 2009-11-02
     endDate: 2009-11-06
